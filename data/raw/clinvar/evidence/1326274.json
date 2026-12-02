@@ -1,0 +1,86 @@
+{
+  "variant_id": "1326274",
+  "allele_info": {
+    "chromosome": "20",
+    "position_start": "4686456",
+    "position_stop": "4701588",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "20p13",
+    "dbsnp_rsid": "rs751882709"
+  },
+  "conditions": [
+    {
+      "name": "Gerstmann-Straussler-Scheinker syndrome",
+      "medgen_cui": "C0017495",
+      "omim_id": "137440",
+      "orphanet_id": "356",
+      "hpo_terms": []
+    },
+    {
+      "name": "Huntington disease-like 1",
+      "medgen_cui": "C1864112",
+      "omim_id": "603218",
+      "orphanet_id": "157941",
+      "hpo_terms": []
+    },
+    {
+      "name": "Fatal familial insomnia",
+      "medgen_cui": "C0206042",
+      "omim_id": "600072",
+      "orphanet_id": "466",
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": null,
+      "omim_id": "600072",
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "12590162",
+    "19543376",
+    "19680558",
+    "20583301",
+    "21616973",
+    "22788868",
+    "26000326",
+    "27649893",
+    "29092967",
+    "9786248"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "CENTOGENE GmbH and LLC - Guiding Precision Medicine",
+      "classification": "Likely pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-08-30"
+    },
+    {
+      "submitter_name": "Molecular Genetics, Royal Melbourne Hospital",
+      "classification": "Likely pathogenic",
+      "curator_notes": "This sequence change in PRNP is predicted to replace glutamine with proline at codon 212, p.(Gln212Pro). The glutamine residue is moderately conserved (100 vertebrates, UCSC), and is located in the Prion/Doppel protein beta-ribbon. There is a moderate physicochemical difference between glutamine and proline. The highest population minor allele frequency in the population database gnomAD v2.1 is 0.0035% (4/113,738 alleles) in the European (non-Finnish) population. The prevalence of the variant in individuals with prion disease is significantly increased compared with the prevalence in the population (PMID: 20583301 versus European [non-Finnish] population gnomAD v2.1). The variant is reported in individuals with phenotypes consistent with Gerstmann-Str\u00e4ussler-Scheinker (GSS) syndrome, including one homozygote (PMID: 9786248, 20583301, 29092967). The variant alters prion protein destabilisation and copper-binding in multiple in vitro functional assays with limited validation (PMID: 19543376, 22788868, 27649893). Computational evidence predicts a deleterious effect for the missense substitution (REVEL = 0.823). Based on the classification scheme RMH Modified ACMG/AMP Guidelines v1.6.1, this variant is classified as LIKELY PATHOGENIC. Following criteria are met: PS4, PP3, PS3_Supporting.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-01-05"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Uncertain significance",
+      "curator_notes": "In summary, the available evidence is currently insufficient to determine the role of this variant in disease. Therefore, it has been classified as a Variant of Uncertain Significance. Experimental studies have shown that this missense change affects PRNP function (PMID: 12590162, 19543376, 19680558). Algorithms developed to predict the effect of missense changes on protein structure and function are either unavailable or do not agree on the potential impact of this missense change (SIFT: \"Deleterious\"; PolyPhen-2: \"Possibly Damaging\"; Align-GVGD: \"Class C0\"). This missense change has been observed in individuals with PRNP-related conditions (PMID: 9786248, 21616973, 26000326, 29092967). This variant is present in population databases (rs751882709, gnomAD 0.004%). This sequence change replaces glutamine, which is neutral and polar, with proline, which is neutral and non-polar, at codon 212 of the PRNP protein (p.Gln212Pro).",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2021-11-28"
+    },
+    {
+      "submitter_name": "Variantyx, Inc.",
+      "classification": "Likely Pathogenic",
+      "curator_notes": "This is a nonsynonymous variant in the PRNP gene (OMIM: 176640). Pathogenic variants in this gene have been associated with autosomal dominant Gerstmann-Straussler disease. This variant has been reported in at least 5 unrelated affected individuals (PMID: 9786248, 21616973, 26000326, 29092967) (PS4_Moderate). Functional studies have shown that this variant alters PRNP protein function (PMID: 19680558, 19543376, 12590162, 22788868, 27649893) (PS3_Moderate), and multiple computational algorithms predict a deleterious effect for this variant (REVEL score: 0.823) (PP3). This variant has a 0.0042% maximum allele frequency in non-founder control populations (https://gnomad.broadinstitute.org/) (PM2). Based on the current evidence, this variant is classified as likely pathogenic for autosomal dominant Gerstmann-Straussler disease.",
+      "assertion_criteria": "Variantyx Assertion Criteria 2022",
+      "date_last_evaluated": "2025-04-03"
+    }
+  ]
+}

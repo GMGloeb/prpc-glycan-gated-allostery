@@ -1,0 +1,568 @@
+[
+  {
+    "pmid": "42833012",
+    "title": "Potential misclassification of probable sporadic Creutzfeldt-Jakob disease diagnosed without PRNP testing.",
+    "authors": [
+      "Kosami K",
+      "Hamaguchi T",
+      "Kishida H",
+      "Kuwabara M",
+      "Satoh K",
+      "Kitamoto T",
+      "Yamda M",
+      "Mizusawa H",
+      "Ae R"
+    ],
+    "journal": "Journal of the neurological sciences",
+    "pubdate": "2026 Dec 15",
+    "doi": "10.1016/j.jns.2026.126197",
+    "abstract": "BACKGROUND: Although probable sporadic Creutzfeldt-Jakob Disease (CJD) can be diagnosed without prion protein gene (PRNP) testing, some patients with genetic prion disease may meet the diagnostic criteria for sporadic CJD. We aimed to assess the potential for such misclassification in the absence of genetic information.\nMETHODS: We analyzed data from the nationwide prospective registry of prion diseases in Japan. For patients diagnosed with probable sporadic CJD, clinical characteristics were compared according to whether PRNP testing had been performed. In addition, patients with genetic prion diseases were reclassified to evaluate potential misclassification as sporadic CJD.\nRESULTS: A total of 3008 patients with sporadic CJD and 1143 with genetic prion diseases were analyzed. Tested and Not-Tested groups differed in age at onset (difference, -1\u00a0year; 95% CI, -3 to -1) and CSF RT-QuIC positivity (difference, 8.2%; 95% CI, 3.4 to 13.2). The median survival time was 11.9\u00a0months for the Tested group and 9.8\u00a0months for the Not-Tested group. The proportions of misclassification after reclassification of patients with genetic prion diseases (95% CI) were 82.9% (75.5, 88.5) for E200K, 24.1% (20.9, 27.6) for V180I, 72.7% (64.6, 79.6) for M232R, 12.3% (8.1, 18.2) for P102L, 0% (0, 13.8) for P105L, and 10% (1.8, 40.4) for D178N.\nCONCLUSIONS: A substantial proportion of patients with genetic prion disease may meet the clinical diagnostic criteria for sporadic CJD. Opportunities for PRNP testing may be limited in patients with rapidly progressive disease."
+  },
+  {
+    "pmid": "43100719",
+    "title": "Bivalent, Copper-Mediated Amyloid-\u03b2 Binding Disrupts the Prion Protein's Neuroprotective Conformation.",
+    "authors": [
+      "Smart A",
+      "Pavlovici F",
+      "Singewald K",
+      "Marshak C",
+      "Carollo C",
+      "Kaplan S",
+      "Millhauser GL"
+    ],
+    "journal": "bioRxiv : the preprint server for biology",
+    "pubdate": "2026 Nov 17",
+    "doi": "10.64898/2026.11.16.767124",
+    "abstract": "Emerging evidence shows that the cellular prion protein (PrP C ) is a major receptor for Amyloid-\u03b2 (A\u03b2) and that this aberrant interaction may influence the progression of Alzheimer's disease (AD). However, the molecular basis of this interaction remains poorly understood. Both proteins strongly bind Cu 2+ , and we previously discovered that PrP C , A\u03b230, and Cu 2+ form a ternary complex at equimolar ratios. Here, using electron paramagnetic resonance (EPR) and nuclear magnetic resonance (NMR) spectroscopy with isotopically labeled proteins, we characterize the stoichiometry, stability, and molecular interactions of this ternary complex. We show that the complex forms preferentially at substoichiometric to equimolar Cu 2+ concentrations yet remains stable at high Cu 2+ ratios. The formation of the ternary complex is bivalent, requiring the previously identified A\u03b2-binding domain on PrP C (residues 95-110) along with mutual Cu 2+ coordination to the N-terminal octapeptide repeat domain in PrP C . Line broadening observed in A\u03b230 NMR experiments identifies its negatively charged N-terminal residues and central hydrophobic core (residues 17-21) as the primary PrP C binding sites. Through histidine mutation studies, we determine A\u03b230 coordinates Cu 2+ primarily through His14. Critically, the ternary complex formation displaces Cu 2+ from a specific His residue on the C-terminal domain of PrP C , disrupting the neuroprotective cis interdomain interaction that otherwise regulates the toxic effector N-terminal domain. Using segmentally isotopically 15 N-labeled PrP C , we show that while the cis interaction is not fully eliminated by interaction with A\u03b2, it becomes a disfavored conformational state. Together, these findings demonstrate how Cu 2+ reinforces the PrP C -A\u03b2 interaction, in turn destabilizing PrP C 's neuroprotective fold, offering a molecular mechanism for A\u03b2 accumulation at-and potential trafficking across-the plasma membrane."
+  },
+  {
+    "pmid": "43016867",
+    "title": "Beyond the membrane: the overlooked nuclear localization of the prion protein.",
+    "authors": [
+      "Juliani Do Amaral M",
+      "Freire MH",
+      "Rodrigues MPMD",
+      "Cordeiro Y"
+    ],
+    "journal": "Biophysical reviews",
+    "pubdate": "2026 Oct",
+    "doi": "10.1007/s12551-026-01471-6",
+    "abstract": "Although the prion protein (PrP) is best known as a glycosylphosphatidylinositol-anchored cell surface glycoprotein lacking canonical nucleic acid-binding domains, accumulating evidence indicates that it can be localized in the cytosol and nucleus and exhibits a remarkable ability to interact with both RNA and DNA molecules. A wide range of nucleic acids have been identified as PrP interactors, including cellular and viral RNAs, genomic and mitochondrial DNA, as well as highly structured nucleic acid motifs. For instance, G-quadruplexes and DNA hairpin aptamers, often display particularly high affinity for PrP. These observations suggest that PrP's nucleic acid binding property is a potentially overlooked part of PrP biology, with possible implications for its physiological functions and pathological roles, including the formation of biomolecular condensates. While such condensates might participate in the spatiotemporal organization of PrP biological activities, their aging into less dynamic, gel- or solid-like assemblies could also contribute to pathological protein aggregation linked to prion disease pathogenesis. Herein, we review the literature about nuclear-associated PrP and discuss its molecular features relevant to nucleic-acid binding. Furthermore, we argue that PrP might harbor previously underappreciated nuclear functions as supported by microscopy and biochemical evidence reporting intranuclear and perinuclear PrP. We propose that this understudied nuclear localization of PrP might stem from the historical focus on membrane-associated PrP, and we call for renewed attention to its potential nuclear activities."
+  },
+  {
+    "pmid": "42662715",
+    "title": "Mortality of Individuals With ",
+    "authors": [
+      "Lian Y",
+      "Kotobelli K",
+      "Glisic K",
+      "Sprague DA",
+      "Vallabh SM",
+      "Appleby BS",
+      "Minikel EV"
+    ],
+    "journal": "Neurology. Genetics",
+    "pubdate": "2026 Oct",
+    "doi": "10.1212/NXG.0000000000200423",
+    "abstract": "BACKGROUND AND OBJECTIVES: To characterize the survival of individuals with pathogenic PRNP variants-including to estimate annual hazards, to judge the accuracy of previously reported survival data, and to evaluate the utility of public record searches in determining vital status.\nMETHODS: In this single-center cohort study, we gathered data on individuals who received positive antemortem PRNP genetic tests at the US National Prion Disease Pathology Surveillance Center (NPDPSC), including both diagnostic tests in symptomatic individuals, and predictive tests in asymptomatic individuals. Genetic test and autopsy results were queried from the NPDPSC database, and public record searches were conducted using online tools.\nRESULTS: Four hundred four individuals received positive genetic test results. Of 206 cases symptomatic at the time of genetic testing, 188 are likely now deceased based on typical disease duration for their genetic variants. Combined autopsy and public record searches in combination confirmed 174 of these deaths, for an estimated 92.6% sensitivity. We evaluated the age-dependent penetrance of the reportedly highly penetrance variants D178N and E200K and the reportedly low-penetrance variant V210I. Among 99 initially asymptomatic individuals with the pathogenic E200K variant, more than 936 person-years of follow-up, 18 deaths were observed, significantly fewer than 27.4 expected according to life tables based on retrospective data. The age-dependent penetrance of E200K calculated from these longitudinal data was significantly lower than that from retrospective data, with 69% penetrance by age 80 and a median age at death of 75. For the pathogenic D178N variant, the median age at death was 57, which was numerically later, but not significantly different from, that seen in retrospective data. For V210I, just 2 deaths occurred, both after age 90, consistent with minimal penetrance.\nDISCUSSION: Our data support high penetrance of PRNP D178N and E200K variants and low penetrance of V210I. For E200K, the age at onset distribution appears to be shifted slightly later, and lifetime risk slightly lower, than previously reported. Autopsy data and public death records in combination were sensitive and concordant for determining long-term outcomes, but additional prospective data should be gathered to support future preventive trials."
+  },
+  {
+    "pmid": "42857031",
+    "title": "",
+    "authors": [
+      "Wei W",
+      "Nan H",
+      "Chen Z",
+      "Li J"
+    ],
+    "journal": "Frontiers in neuroscience",
+    "pubdate": "2026",
+    "doi": "10.3389/fnins.2026.1950003",
+    "abstract": "BACKGROUND: The PRNP p.Asp178Asn (D178N) mutation on a methionine-bearing codon-129 allele is classically associated with fatal familial insomnia (FFI), but some carriers develop a Creutzfeldt-Jakob disease (CJD)-like phenotype.\nCASE PRESENTATION AND FINDINGS: We report a 59-year-old woman with two months of rapidly progressive cognitive-language decline, caregiver-observed nocturnal sitting-up and sleep talking, weight loss, extensive cortical diffusion-weighted imaging (DWI) ribboning, positive cerebrospinal fluid 14-3-3, and positive multisite skin real-time quaking-induced conversion. Electroencephalography showed diffuse slowing without periodic sharp-wave complexes. PRNP sequencing identified D178N with methionine homozygosity at codon 129. A focused literature review identified six previously reported individual D178N-129MM cases with prion-compatible cortical or cortical-striatal DWI abnormalities. Because these reports were selectively ascertained by imaging and used heterogeneous clinical assessments, they were not treated as a clinical series or compared numerically with MRI-negative cohorts. Other D178N-129MM reports show normal DWI in non-insomnia cognitive or motor presentations, objective sleep abnormalities preceding insomnia, and occasional cortical DWI hyperintensity in FFI cohorts.\nCONCLUSION: D178N-129MM disease shows substantial phenotypic and imaging heterogeneity. Marked CJD-like cortical ribboning can occur in an initially non-sleep-dominant presentation and should not exclude an FFI-associated genotype. MRI pattern alone should not be used to infer a specific clinical phenotype; PRNP sequencing and objective sleep assessment remain important when clinically appropriate."
+  },
+  {
+    "pmid": "42372977",
+    "title": "Leveraging the dominant-negative effect of the kuru-protective G127V prion protein variant as a novel therapeutic strategy.",
+    "authors": [
+      "Gatdula JRP",
+      "Mirza-Romero NA",
+      "Orbe IC",
+      "Saunders LM",
+      "Tolton SG",
+      "Vultaggio JS",
+      "Mercer RCC",
+      "Bartz JC",
+      "Telling GC",
+      "Era\u00f1a H",
+      "Castilla J",
+      "Harris DA"
+    ],
+    "journal": "Neurobiology of disease",
+    "pubdate": "2026 Sep",
+    "doi": "10.1016/j.nbd.2026.107506",
+    "abstract": "Prion diseases are fatal neurodegenerative disorders with no approved therapies that halt or reverse disease progression. Given that cellular prion protein (PrPC) expression is required for prion propagation and neurotoxicity, reducing its expression is a promising therapeutic strategy. However, complete PrP ablation, as seen in knockout models that do not artifactually upregulate the adjacent Doppel gene, causes subtle developmental and behavioral abnormalities, leaving the long-term safety profile of PrPC reduction in humans incompletely resolved. Here, we explore a complementary strategy that harnesses the dominant-negative effect of the naturally protective G127V PrP variant found in kuru-resistant individuals in Papua New Guinea. In CAD5 cell lines, we demonstrate that inducible expression of G126V PrP (the mouse equivalent of human G127V) along with WT PrP prevents and suppresses prion infection in a dose-dependent manner. Extending this approach to CAD5 cells that express bank vole PrP, we further show that the protective effect of G127V spans a wide range of naturally and artificially derived prion strains, highlighting the generality of the dominant-negative approach. We also demonstrate that this dominant-negative effect can be recapitulated in primary cultures of cerebellar astrocytes. Remarkably, prion resistance persists even after G126V expression had ceased, indicating a sustained protective effect that could obviate the need for continuous transgene expression in a therapeutic setting. Finally, we find that anchorless, recombinant G127V PrP retains a potent dominant-negative activity, suggesting the use of this protein as a biological therapeutic. Together, these findings define a framework for development of G127V, a naturally protective and evolutionarily selected PrP variant, as a therapeutic agent to treat or prevent prion diseases."
+  },
+  {
+    "pmid": "42645584",
+    "title": "Distinctive properties of the prion protein in the brain and retina in the amyloidosis associated with the PRNP F198S mutation.",
+    "authors": [
+      "Ghetti B",
+      "Glazier BS",
+      "Fiorini M",
+      "Newell KL",
+      "Bonnin JM",
+      "Murrell JR",
+      "Varner LR",
+      "Jacobsen M",
+      "Striebel JF",
+      "Priola SA",
+      "Zanusso G"
+    ],
+    "journal": "Acta neuropathologica",
+    "pubdate": "2026 Aug 26",
+    "doi": "10.1007/s00401-026-03060-z",
+    "abstract": "Prion protein (PrP) deposits in the form of diffuse and cored plaques occur in most gray matter areas of the brain of individuals affected by Gerstmann-Str\u00e4ussler-Scheinker disease (GSS) associated with the F198S mutation in PRNP; however, the PrP deposits in the retina have not been characterized. Furthermore, a comparative analysis of PrP deposits occurring in the brain and in the retina in GSS has not been carried out. We hypothesize that the PrP aggregation and seeding properties in the brain and retina differ. The aim of this study was to analyze PrP from brains and retinas of individuals affected by GSS, all carriers of the PRNP F198S mutation from the same pedigree. Postmortem tissues from these patients were analyzed using neuropathologic and biochemical methods including Real-Time Quaking Induced Conversion assay. PrP deposits in the retina were found only in the outer plexiform layer, did not have tinctorial property of amyloid and were immunopositive using nine antibodies recognizing epitopes throughout the PrP sequence. Biochemical analysis showed that PrP_F198S in the retina is partially detergent-insoluble, is assembled in large-size aggregates, and has seeding property. In addition, the glycosylation of full-length PrP in the retina was more complex than that of control PrP. Furthermore, the homogenates of retina did not contain the 8\u00a0kDa PrP internal fragments (PrPIF) as brain homogenates do; however, a PrPIF was experimentally generated using proteinase K. In conclusion, we report for the first time the neuropathologic and biochemical properties of PrP in the retina of individuals carrying PRNP\u00a0F198S and compare them with those in the brain of the same individuals. The fact that in GSS F198S, PrPIF is constitutive only in the brain points to the need of identifying whether there is a difference in proteolytic mechanisms between retina and brain."
+  },
+  {
+    "pmid": "42699553",
+    "title": "Prion protein (PrP) profiles in blood and CSF: insights into pre-symptomatic and symptomatic prion disease.",
+    "authors": [
+      "Laginha I",
+      "Schmitz M",
+      "da Silva Correia \u00c2",
+      "Saleem T",
+      "da Silva Correia S",
+      "Zafar S",
+      "Younas N",
+      "Canaslan S",
+      "G\u00f6bel S",
+      "Root E",
+      "Breitbarth M",
+      "Fischer AL",
+      "Dittmar K",
+      "\u017dakova D",
+      "Hermann P",
+      "Zerr I"
+    ],
+    "journal": "Brain communications",
+    "pubdate": "2026",
+    "doi": "10.1093/braincomms/fcag321",
+    "abstract": "The conversion of native prion protein (PrP) into its misfolded isoform, scrapie (PrPSc) and its intracellular accumulation represent central events in the pathogenesis of prion diseases. Reduction of native PrP in the central nervous system (CNS) has emerged as a promising strategy for treatment and prevention of prion diseases in humans. To facilitate translation into clinical practice, it is essential to identify at-risk individuals through biomarker development and to elucidate PrP behaviour across prion disease subtypes and biological fluids. Measurements of PrP in accessible biofluids, such as plasma and cerebrospinal fluid (CSF), may provide a pharmacodynamic readout and enable monitoring for PrP-targeted therapies. This study systematically quantifies PrP in plasma and CSF of individuals with sporadic and genetic prion diseases, healthy controls (HC), patients with non-neurodegenerative neurological conditions (ND) and Alzheimer's disease (AD). We analysed 136 plasma and 84 CSF samples, including HC, AD, sporadic Creutzfeldt-Jakob disease (sCJD), as well as symptomatic patients and asymptomatic carriers of the mutations D178N, E200K and P102L. Quantification of PrP was performed using a BetaPrion Human ELISA. Statistical analyses assessed differences between diagnostic groups, associations with demographic factors and PRNP codon 129 polymorphism, and diagnostic accuracy via ROC curves. Plasma PrP was significantly reduced in patients with sCJD (P = 0.043), in symptomatic patients with the E200K (P = 0.0078) and in both symptomatic and asymptomatic D178N carriers (P = 0.0002) compared to HC. Furthermore, symptomatic and asymptomatic D178N carriers had significantly lower plasma PrP levels than patients with AD (P = 0.0025 and P = 0.0041, respectively). In CSF, PrP concentrations were notably lower in D178N symptomatic patients (P = 0.0026) versus non-neurodegenerative (ND) controls. Plasma PrP levels showed no association with age, sex or disease onset and were lower in genetic prion disease patients with the methionine/valine (MV) genotype at PRNP codon 129. The diagnostic accuracy for PrP quantification in plasma as a biomarker discriminated D178N asymptomatic carriers [area under the curve (AUC) = 0.96] and D178N symptomatic patients (AUC = 0.90) from HC with excellent accuracy. In CSF, PrP quantification discriminated D178N symptomatic patients from ND with good accuracy (AUC = 0.64). Taken together, this study defines a characteristic profile of persistently low plasma and CSF PrP in D178N symptomatic and asymptomatic mutation carriers. Low plasma levels in sCJD and E200K, in contrast to P102L, are puzzling. Mutation-specific patterns of PrP need to be considered for monitoring purposes in clinical trials."
+  },
+  {
+    "pmid": "42619012",
+    "title": "Estimating the Penetrance of PRNP Mutations in Chinese Prion Disease Patients based on the Genome Databases.",
+    "authors": [
+      "A R",
+      "Jia XX",
+      "Zhou DH",
+      "Wu YZ",
+      "Wang Y",
+      "Zhang WW",
+      "Xiao K",
+      "Liang DL",
+      "Gao LP",
+      "Zhou W",
+      "Chen C",
+      "Shi Q",
+      "Dong XP"
+    ],
+    "journal": "Genomics, proteomics & bioinformatics",
+    "pubdate": "2026 Aug 19",
+    "doi": "10.1093/gpbjnl/qzag054",
+    "abstract": "Genetic prion diseases (gPrDs) are directly caused by mutations in the prion protein gene (PRNP). Although several mutations have been strongly linked to disease manifestation, the penetrance of many variants remains uncertain. This study aimed to clarify the penetrance of PRNP variants by analyzing data from the Chinese surveillance system and comparing them to large genome databases representing East Asian and global genetic backgrounds. Our analysis included 301 gPrD cases with PRNP point mutations alongside 96,462 individuals of East Asian genetic descent and 784,714 from a global cohort. Notably, the D178N, E200K, and P102L mutations exhibited high penetrance irrespective of genetic background, underscoring their pathogenic potential. T188K, the most frequent variant in Chinese gPrD cases, also showed high penetrance across all cohorts despite its regional specificity. Conversely, estimates of E196A penetrance were low, particularly in the Chinese and East Asian cohorts. Variants such as S97N and R148H showed extremely low penetrance across all cohorts, while V180I and V210I displayed distinct regional and ethnic variations in both prevalence and penetrance. However, the penetrance of rare mutations could not be reliably estimated due to insufficient case numbers. These insights highlight the complex interplay between genetic variation and disease risk, necessitating further investigation into the genetic epidemiology of gPrD."
+  },
+  {
+    "pmid": "42655104",
+    "title": "BoDV-1 Infection Is Associated with Altered Prion Protein Glycoform Maturation and Reduced ETS1-MGAT5/GnTV Pathway Activity in Rat C6 Astroglial Cells.",
+    "authors": [
+      "Sakudo A",
+      "Ikuta K"
+    ],
+    "journal": "Microorganisms",
+    "pubdate": "2026 Aug 10",
+    "doi": "10.3390/microorganisms14081759",
+    "abstract": "Borna disease virus 1 (BoDV-1) is a noncytolytic, neurotrophic virus that causes neurological disorders, where astrocytes contribute to neuropathology. Cellular prion protein (PrPC) is involved in pro-survival signaling and antioxidative defense. Using rat astroglial C6 cells as an in vitro model, we investigated whether persistent BoDV-1 infection alters N-glycan maturation of PrPC. Western blotting showed that PrPC shifted toward lower-molecular-weight glycoforms as cell density increased. This tendency was more evident in BoDV-1-infected C6 cells without detectable changes in total surface PrPC expression. Two-dimensional polyacrylamide gel electrophoresis showed a shift of PrPC toward lower molecular weight and more basic isoelectric points. Conventional RT-PCR detected reduced signals of MGAT5, which encodes N-acetylglucosaminyltransferase V (GnTV), whereas MGAT1-4 signals were not markedly altered. In addition, GnTV overexpression induced a higher-molecular-weight shift of PrPC. PHA-L4 precipitation followed by anti-PrP immunoblotting showed reduced \u03b21-6-branched complex N-glycan signals associated with PrPC. BoDV-1 infection also decreased the RT-PCR signal of E26 transformation-specific 1 (ETS1) as well as reduced ETS-dependent promoter activity and superoxide dismutase activity. These findings suggest that persistent BoDV-1 infection may impair PrPCN-glycan maturation through suppression of the ETS1-MGAT5/GnTV pathway activity, thereby potentially affecting astroglial antioxidative capacity."
+  },
+  {
+    "pmid": "42550881",
+    "title": "A self-complementary recombinant adeno-associated virus vector coding for an anchorless prion protein carrying the G127V mutation extends survival in a rodent prion disease model.",
+    "authors": [
+      "Zerbes T",
+      "Verkuyl C",
+      "Zhang C",
+      "Grunnesjoe S",
+      "Eid S",
+      "Arshad H",
+      "Zhao W",
+      "Nasser Z",
+      "O'Shea T",
+      "Bel A",
+      "Lamoureux L",
+      "Frost KL",
+      "Myskiw J",
+      "Li LY",
+      "Stuart E",
+      "Wille H",
+      "Booth S",
+      "Watts JC",
+      "Schmitt-Ulms G"
+    ],
+    "journal": "PLoS pathogens",
+    "pubdate": "2026 Aug",
+    "doi": "10.1371/journal.ppat.1014124",
+    "abstract": "The replacement of a single codon in the human prion gene, causing the substitution of glycine with valine at position 127 (G127V) of the prion protein (PrP), prevents development of prion disease. We set out to explore if prion disease survival extension manifests in mice if the V127 mutant is delivered through a recombinant adeno-associated virus (rAAV) packaged as a self-complementary DNA. The notorious delivery limitations of rAAV vectors were designed to be overcome using a cross-correction approach that relied on the expression of the mutation in the context of glycosylphosphatidylinositoI-anchorless (\u0394GPI) PrP. In this proof-of-concept study, we inoculated Rocky Mountain Laboratory (RML) prions into knock-in mice, in which the endogenous murine prion protein gene (Prnp) was replaced with the bank vole prion protein gene (BvPrnp). Prion-inoculated mice that were retro-orbitally transduced with a protective rAAV vector encoding BvPrnpV127\u0394GPI survived ~50 days longer than control mice that were unprotected. A deep proteomic analysis revealed that BvPrnpV127\u0394GPI was protective by slowing perturbations to the proteome observed in late-stage RML prion disease. In addition to capturing details of synaptic decay and depletion of proteins in proximity to PrP, the proteomic dataset revealed the identity of proteins of potential diagnostic value that may be central to the brain's attempt to fight prion disease by contributing to astrocytosis or microgliosis, by coping with calcium influx, or by enhancing the endoplasmic reticulum processing of essential proteins. Taken together, our results demonstrate that a gene therapy based on a GPI-anchorless PrP containing the G127V mutation can delay the onset of prion disease in mice, providing a framework for development of a corresponding therapy in humans."
+  },
+  {
+    "pmid": "42475593",
+    "title": "Correction for Sabzehei et al., Exploring PrP",
+    "authors": [],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pubdate": "2026 Jul 28",
+    "doi": "10.1073/pnas.2623376123",
+    "abstract": null
+  },
+  {
+    "pmid": "42523468",
+    "title": "Distinctive properties of the prion protein in the brain and retina in the amyloidosis associated with the PRNP F198S Mutation.",
+    "authors": [
+      "Ghetti B",
+      "Glazier BS",
+      "Fiorini M",
+      "Newell KL",
+      "Bonnin JM",
+      "Murrell JR",
+      "Varner LR",
+      "Jacobsen M",
+      "Striebel JF",
+      "Priola SA",
+      "Zanusso G"
+    ],
+    "journal": "Research square",
+    "pubdate": "2026 Jul 16",
+    "doi": "10.21203/rs.3.rs-9441514/v1",
+    "abstract": "Prion protein (PrP) deposits in the form of diffuse and cored plaques occur in most gray matter areas of the brain of individuals affected by Gerstmann-Str\u00e4ssler-Scheinker disease (GSS) associated with the F198S mutation in PRNP; however, the PrP deposits in the retina have not been characterized. Furthermore, a comparative analysis of PrP deposits occurring in the brain and in the retina in GSS has not been carried out. We hypothesize that the PrP aggregation and seeding properties in the brain and retina differ. The aim of this study was to analyze PrP from brains and retinas of individuals affected by GSS, all carriers of the PRNP F198S mutation from the same pedigree. Postmortem tissues from these patients were analyzed using neuropathologic and biochemical methods including Real-Time Quaking Induced Conversion assay. PrP deposits in the retina were found only in the outer plexiform layer, did not have tinctorial property of amyloid and were immunopositive using nine antibodies of epitopes throughout the PrP sequence. The biochemical analysis showed that PrP-F198S in the retina is partially detergent-insoluble, is assembled in large-size aggregates, and has seeding property. In addition, the glycosylation of full-length PrP in the retina was more complex than that of control PrP. Furthermore, the homogenates of retina did not contain the 8 kDa PrP internal fragments (PrPIF) as brain homogenates do; however, a PrPIF was experimentally generated using proteinase K. In conclusion, we report for the first time the neuropathologic and biochemical properties of PrP in the retina of individuals carrying F198S and compare them with those in the brain of the same individuals. The fact that in GSS F198S, PrPIF is constitutive only in the brain points to the need of identifying whether there is a difference in proteolytic mechanisms between the retina and brain."
+  },
+  {
+    "pmid": "42523558",
+    "title": "Identification and initial characterization of novel prion protein gene (",
+    "authors": [
+      "Seerley AL",
+      "Rothfuss MT",
+      "Gray BM",
+      "Sebogo MA",
+      "Manakelew BA",
+      "Pounder JI",
+      "Bowler BE",
+      "Leavens MJ",
+      "Grindeland Panter AL"
+    ],
+    "journal": "Frontiers in veterinary science",
+    "pubdate": "2026",
+    "doi": "10.3389/fvets.2026.1861004",
+    "abstract": "Chronic Wasting Disease (CWD) is a transmissible spongiform encephalopathy (TSE) of cervids (elk, deer, moose, and reindeer) that is increasing in prevalence and expanding to new geographical areas. TSEs, commonly referred to as prion diseases, are fatal neurodegenerative diseases that occur in a variety of mammals, including humans, and typically exhibit species-specific characteristics. This study reports the sequencing of the prion protein gene (PRNP) in retropharyngeal lymph node samples from 358 Montana mule deer (Odocoileus hemionus) and the identification of 36 PRNP genetic variants, many of which have not been reported previously. Further investigations tracked spatiotemporal characteristics of variants to hunting districts, year of harvest, and CWD status. PRNP polymorphisms V12F, D20G, R40Q, and S225F were examined with EmCAST computational predictions to determine the relationship between sequence and structural variations providing further insights into mechanisms affecting CWD outcomes. EmCAST predictions suggest the novel variant V12F phenotype is attributable to functional changes such as altered protein-protein interactions that might be linked to the CWD positive status of the samples. Notably, the analysis of S225F by EmCAST predicted that S225F is a neutral variation for folded PrP and incompatible with fibril PrP, suggesting a potential structural mechanism for reduced fibril PrP formation, which is consistent with the previously proposed protective role of this variant. The CWD-positive samples harboring PRNP variants were examined with the prion RT-QuIC assay, including the novel variant V12F, which resulted in prion seeding activity."
+  },
+  {
+    "pmid": "41247310",
+    "title": "PRNP variant frequencies in Roosevelt and Rocky Mountain elk (Cervus canadensis) from Oregon and their implications for chronic wasting disease.",
+    "authors": [
+      "Ishida Y",
+      "Hamlin BC",
+      "Green RL",
+      "Schmidt EC",
+      "Freeman B",
+      "Gillin CM",
+      "Roca AL"
+    ],
+    "journal": "The Journal of heredity",
+    "pubdate": "2026 May 06",
+    "doi": "10.1093/jhered/esaf096",
+    "abstract": "Chronic wasting disease (CWD) is a fatal disease in cervids caused by abnormally folded proteins known as prions. Since its identification in 1967, CWD has spread to wild cervid populations in 36\u00a0US states. Some variants in the prion protein gene (PRNP) are known to confer advantages against prion diseases in many species including cervids. In elk (Cervus canadensis), a non-synonymous mutation in PRNP is associated with CWD susceptibility and/or progression. PRNP codon 132\u00a0L, which encodes leucine rather than methionine (132\u00a0M), is relatively less frequent among CWD positive elk than among CWD negative elk. In 2021, CWD was detected in Idaho near the Oregon border, heightening concerns about potential spread into Oregon's cervid populations. We therefore sequenced the complete coding region of PRNP in 183 elk collected across their range in Oregon, to assess PRNP variation. PRNP sequences have not previously been examined in the Roosevelt elk (Cervus canadensis roosevelti) subspecies. We assessed 101 Roosevelt elk in western Oregon, finding that 42% carried at least one copy of 132\u00a0L. Among Rocky Mountain elk (n\u2009=\u200982; Cervus elaphus nelsoni) in Oregon, 49% carried at least one copy of the advantageous allele 132\u00a0L. Oregon elk carry a relatively high proportion of 132\u00a0L compared with previously examined elk populations nationwide. Despite this high frequency, Oregon elk populations remain at substantial risk from CWD. These findings can inform management strategies aimed at mitigating CWD risk in Oregon's cervid populations."
+  },
+  {
+    "pmid": "42054361",
+    "title": "Exploring PrP",
+    "authors": [
+      "Sabzehei S",
+      "Rigoli M",
+      "Cacheiro R",
+      "D\u00edaz-Arias I",
+      "Era\u00f1a H",
+      "Lago RP",
+      "Guerra A",
+      "Rezaei H",
+      "Castilla J",
+      "Biasini E",
+      "S\u00e1nchez-Pedregal VM",
+      "Mart\u00edn-Pastor M",
+      "Requena JR"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pubdate": "2026 May 05",
+    "doi": "10.1073/pnas.2529837123",
+    "abstract": "It might have been believed that elucidation of the atomistic structure of PrPSc would lead to an immediate understanding of the mechanism of prion propagation. However, PrPSc, now known to be a \"simple\" amyloid, can only template a previously unfolded polypeptide chain. Therefore, PrPSc can easily template the disordered ~90-120 domain of an incoming PrPC molecule, but not its ~121-231 folded domain (FD). The FD needs to accommodate into the ~121-230 PrPSc surface, an inert \"procrustean bed\". Thus, a mechanism for concerted unfolding/refolding of the FD must exist, with FD unfolding as a key element. To explore how this might happen, we performed thermal unfolding of recombinant bank vole PrPC(90-231), a universal PrPSc propagator, tracking changes at the residue level with solution NMR to pinpoint early unfolding propensity. Our data suggest that a key early event is the destabilization of the short \u03b21-\u03b22 assembly and that the segment contiguous to the disordered tail, ~121-140, encompassing \u03b21 and its adjacent coils, is the most likely region to unfold first. Spectroscopic data obtained at higher temperatures suggest that portions of alpha helix \u03b12 are likely the last elements of the FD to unfold and refold into the PrPSc conformation. Molecular Dynamics simulations assisted the interpretation of these changes and suggest separation of \u03b11 from the rest of the FD ensemble. Our data provide a conceivable timeline of the early events in PrPSc-assisted conversion of PrPC and should serve as a starting framework to develop a future atomistic model of PrPSc propagation."
+  },
+  {
+    "pmid": "41860118",
+    "title": "Cellular Prion Protein Engages the ",
+    "authors": [
+      "Mayfield JE",
+      "Wang J",
+      "Tovell H",
+      "Taylor SS",
+      "Gonias SL",
+      "Sigurdson CJ"
+    ],
+    "journal": "Biochemistry",
+    "pubdate": "2026 Apr 07",
+    "doi": "10.1021/acs.biochem.6c00011",
+    "abstract": "Nonpathogenic cellular prion protein (PrPC) is expressed by neurons and other cells, regulating neurite outgrowth, cell survival, myelin maintenance, and immunity, yet the PrPC-protein interaction network and signaling pathways that underlie PrPC function remain incompletely understood. PrPC is glycophosphatidylinositol-anchored in lipid rafts and reportedly interacts with membrane-bound proteins at the cell surface, including the N-methyl-d-aspartate receptor (NMDA-R), triggering cell-signaling responses. PrPC may also be glycosylphosphatidylinositol (GPI)-anchored in extracellular vesicles or released from cells by proteases to interact with plasma membrane proteins in target cells. To identify PrPC binding sites for the NMDA-R in an unbiased manner, we generated extracts from HEK293T cells transfected with the GluN1 and GluN2B NMDA-R subunits and performed a targeted series of co-immunoprecipitation experiments, peptide arrays, and protein structure analyses. We identified two sites in PrPC that bind to the NMDA-R. One site was located in the N-terminal disordered region of PrPC. This site is in a lysine-rich segment that incorporates the sequence previously identified as the biologically active PrPC-derived peptide, P3. The second site was located in the C-terminal structured region of PrPC within the \u03b11 helix and \u03b21 strand. PrPC bound GluN1-GluN2B complexes as well as GluN1 in isolation. Notably, the N-linked glycans in PrPC inhibited binding to GluN1. Mutation of PrPC to incorporate a third glycosylation site further inhibited binding to GluN1. These results demonstrate binding sites in PrPC that may mediate interaction with the NMDA-R when PrPC is membrane-anchored to the cell of origin, released in extracellular vesicles, or shed from the cell surface by proteases."
+  },
+  {
+    "pmid": "41929092",
+    "title": "A self-complementary recombinant adeno-associated virus vector coding for an anchorless prion protein carrying the G127V mutation extends survival in a rodent prion disease model.",
+    "authors": [
+      "Zerbes T",
+      "Verkuyl C",
+      "Zhang C",
+      "Grunnesjoe S",
+      "Eid S",
+      "Arshad H",
+      "Zhao W",
+      "Nasser Z",
+      "O'Shea T",
+      "Belotserkovsky A",
+      "Lamoureux L",
+      "Frost KL",
+      "Myskiw J",
+      "Li L",
+      "Stuart E",
+      "Wille H",
+      "Booth S",
+      "Watts JC",
+      "Schmitt-Ulms G"
+    ],
+    "journal": "bioRxiv : the preprint server for biology",
+    "pubdate": "2026 Mar 27",
+    "doi": "10.64898/2026.03.27.714700",
+    "abstract": "The replacement of a single codon in the human prion gene, causing the substitution of glycine with valine at position 127 (G127V) of the prion protein (PrP), prevents development of prion disease. We set out to explore if prion disease survival extension manifests in mice if the V127 mutant is delivered through a recombinant adeno-associated virus (rAAV) packaged as a self-complementary DNA. The notorious delivery limitations of rAAVs were overcome using a cross-correction approach that relied on the expression of the mutation in the context of glycosylphosphatidylinositoI-anchorless (\u0394GPI) PrP. In this proof-of-concept study, we inoculated Rocky Mountain Laboratory (RML) prions into knock-in mice, in which the endogenous murine prion protein gene (Prnp) was replaced with the bank vole prion protein gene (BvPrnp). Prion-inoculated mice that were retro-orbitally transduced with a protective rAAV vector encoding BvPrnp V127 \u0394GPI survived ~50 days longer than control mice that were unprotected. A deep proteomic analysis revealed that BvPrnp V127\u0394GPI was protective by slowing perturbations to the proteome observed in late-stage RML prion disease. In addition to capturing details of synaptic decay and depletion of proteins in proximity to PrP, the proteomic dataset revealed the identity of proteins of potential diagnostic value that may be central to the brain's attempt to fight prion disease by contributing to astrocytosis or microgliosis, by coping with calcium influx, or by enhancing the endoplasmic reticulum processing of essential proteins. Taken together, our results demonstrate that a gene therapy based on a GPI-anchorless PrP containing the G127V mutation can delay the onset of prion disease in mice, providing a framework for development of a corresponding therapy in humans."
+  },
+  {
+    "pmid": "41889842",
+    "title": "Novel Prion Protein Gene (",
+    "authors": [
+      "Seerley AL",
+      "Rothfuss MT",
+      "Gray BM",
+      "Sebogo MA",
+      "Manakelew BA",
+      "Pounder JI",
+      "Bowler BE",
+      "Leavens MJ",
+      "Panter ALG"
+    ],
+    "journal": "bioRxiv : the preprint server for biology",
+    "pubdate": "2026 Mar 19",
+    "doi": "10.64898/2026.03.17.711390",
+    "abstract": "Chronic Wasting Disease (CWD) is a transmissible spongiform encephalopathy (TSE) of cervids (elk, deer, moose, and reindeer) that is increasing in prevalence and expanding to new geographical areas. TSEs, commonly referred to as prion diseases, are fatal neurodegenerative diseases that occur in a variety of mammals, including humans, and typically exhibit species-specific characteristics. This study reports the sequencing of the prion protein gene (PRNP) in retropharyngeal lymph node samples from 358 Montana mule deer (Odocoileus hemionus) and the identification of 36 PRNP genetic variants, many of which have not been reported previously. Further investigations tracked spatiotemporal characteristics of variants to hunting districts, year of harvest, and CWD status. PRNP polymorphisms V12F, D20G, R40Q, and S225F were examined with EmCAST computational predictions to determine the relationship between sequence and structural variations providing further insights into mechanisms affecting CWD outcomes. EmCAST predictions suggest the novel variant V12F phenotype is attributable to functional changes such as altered protein-protein interactions that might be linked to the CWD positive status of the samples. Notably, the analysis of S225F by EmCAST predicted that S225F is a neutral mutation for folded PrP and incompatible with fibril PrP, suggesting a potential structural mechanism for why this previously known variant may provide protection against CWD based on reduced fibril PrP formation. The CWD-positive samples harboring PRNP variants were examined with the prion RT-QuIC assay, including the novel variant V12F, which resulted in prion seeding activity."
+  },
+  {
+    "pmid": "41757113",
+    "title": "Leveraging the dominant-negative effect of the kuru-protective G127V prion protein variant as a novel therapeutic strategy.",
+    "authors": [
+      "Gatdula JRP",
+      "Orbe IC",
+      "Tolton SG",
+      "Saunders LM",
+      "Vultaggio JS",
+      "Mercer RCC",
+      "Bartz JC",
+      "Telling GC",
+      "Era\u00f1a H",
+      "Castilla J",
+      "Harris DA"
+    ],
+    "journal": "bioRxiv : the preprint server for biology",
+    "pubdate": "2026 Feb 18",
+    "doi": "10.64898/2026.02.17.703887",
+    "abstract": "Prion diseases are fatal neurodegenerative disorders with no approved therapies that halt or reverse disease progression. Given that cellular prion protein (PrPC) expression is required for prion propagation and neurotoxicity, reducing its expression is a promising therapeutic strategy. However, complete PrP ablation, as seen in knockout models, causes subtle developmental and behavioral abnormalities, raising concerns about long-term safety. Here, we explore a complementary strategy that harnesses the dominant-negative effect of the naturally protective G127V PrP variant found in kuru-resistant individuals in Papua New Guinea. In CAD5 cell lines, we demonstrate that inducible expression of G126V PrP (the mouse equivalent of human G127V) along with WT PrP prevents and suppresses prion infection in a dose-dependent manner. Extending this approach to CAD5 cells that express bank vole PrP, we further show that the protective effect of G127V spans a wide range of naturally and artificially derived prion strains, highlighting the generality of the dominant-negative approach. Remarkably, prion resistance persists even after G126V expression had ceased, indicating a sustained protective effect that could obviate the need for continuous transgene expression in a therapeutic setting. Finally, we find that anchorless, recombinant G127V PrP retains a potent dominant-negative activity, suggesting the use of this protein as a biological therapeutic. Together, these findings define a framework for development of G127V, a naturally protective and evolutionarily selected PrP variant, as a therapeutic agent to treat or prevent prion diseases."
+  },
+  {
+    "pmid": "41665793",
+    "title": "D178N prion protein mutation endows RML prions with new strain properties that do not mimic human genetic prion diseases.",
+    "authors": [
+      "Masone A",
+      "Grasso A",
+      "Comerio L",
+      "Bruno R",
+      "Lavigna G",
+      "Vanni I",
+      "D'Agostino C",
+      "Orr\u00f9 CD",
+      "Caughey B",
+      "Altmeppen HC",
+      "Castilla J",
+      "Giaccone G",
+      "Tagliavini F",
+      "Di Bari MA",
+      "Nonno R",
+      "Chiesa R"
+    ],
+    "journal": "Acta neuropathologica",
+    "pubdate": "2026 Feb 10",
+    "doi": "10.1007/s00401-026-02976-w",
+    "abstract": "Genetic prion diseases are caused by mutant prion protein (PrP) misfolding, eventually leading to the formation of PrPSc, the infectious prion isoform that propagates by inducing misfolding of native PrP. Different mutations are thought to generate distinct prion strains with unique self-replicating and neurotoxic properties, contributing to the phenotypic diversity of genetic prion diseases. We previously showed that transgenic mice expressing the mouse PrP homologs of the D178N-M129 and D178N-V129 mutations linked to fatal familial insomnia (FFI) and genetic Creutzfeldt-Jakob disease (CJD178) accumulate misfolded, mildly proteinase-K (PK)-resistant PrP in their brains. These mice develop spontaneous neurological illnesses resembling FFI and CJD178, but their diseases have not been found to be transmissible to various mouse lines. In this study, we further assessed their prion propagation potential by inoculating bank voles-shown here to be susceptible to human FFI and CJD178 prions-and by using RT-QuIC. Negative results from both approaches corroborate the idea that these mice do not generate infectious prions. However, when brain homogenates from Tg(FFI) and Tg(CJD) mice were subjected to protein misfolding cyclic amplification with RML PrPSc as a seed, they generated highly PK-resistant mutant prions (RMLFFI and RMLCJD) able to propagate in Tga20 mice overexpressing wild-type PrP. To determine whether these in vitro-converted prions modeled the human diseases better, we examined their transmissibility, biochemical traits, and neuropathological features. Despite successful serial propagation in Tga20 mice, RMLFFI and RMLCJD displayed long incubation times, poor transmissibility to C57BL/6 mice, identical PK-resistant PrP fragments, and distinctive neuropathological changes including large submeningeal and perivascular plaques enriched in endogenous proteolytically shed PrP lacking membrane anchorage. These findings indicate that, regardless of the M129V polymorphism, the D178N mutation imparts novel, stable strain properties to RML that do not recapitulate the features of FFI and CJD178. Our results offer new insights into how genetic PrP mutations influence prion strain characteristics and suggest that spontaneous and templated prionogenesis may follow distinct mechanistic pathways."
+  },
+  {
+    "pmid": "41642644",
+    "title": "Mutant knock-in mice display enhanced susceptibility to pure prion protein fibrils.",
+    "authors": [
+      "Walsh DJ",
+      "Standke H",
+      "Kraus A",
+      "Watts JC",
+      "Supattapone S"
+    ],
+    "journal": "The Journal of general virology",
+    "pubdate": "2026 Feb",
+    "doi": "10.1099/jgv.0.002219",
+    "abstract": "Prion diseases manifest clinically in three different forms. Sporadic and infectious forms of prion disease are caused by the conversion of WT, cellular prion protein (PrPC) into its pathogenic conformer (PrPSc). In contrast, genetic forms of prion diseases are caused by mutations in the PrP sequence that promote mutant PrPSc formation. When reconstituted with either polyanionic or lipid cofactors, purified PrPC substrate can be converted in vitro into PrPSc products that display high levels of specific infectivity when inoculated in WT hosts. In contrast, various protein-only PrPSc molecules formed in the absence of cofactors display much lower levels of specific infectivity. Here, we report that protein-only PrPSc molecules with different sequences can induce the formation of proteinase K-resistant PrPSc molecules and spongiform degeneration in the brains of knock-in mice expressing PrP harbouring the pathogenic E200K mutation, but not in hosts expressing WT PrP. These results indicate that the E200K mutation enhances host susceptibility to various protein-only PrPSc fibrils, suggesting fundamental differences in the replication mechanisms of WT versus mutant prions."
+  },
+  {
+    "pmid": "41565761",
+    "title": "Genome-wide screens identify core regulators of cell surface prion protein expression.",
+    "authors": [
+      "Beauchemin KS",
+      "Supattapone S"
+    ],
+    "journal": "Scientific reports",
+    "pubdate": "2026 Jan 21",
+    "doi": "10.1038/s41598-026-37137-2",
+    "abstract": "Expression of the cellular prion protein, PrPC, on the surface of neurons plays an important role in the pathogenesis of prion disease. We performed genome-wide CRISPR/Cas9 knockout screens in prion-infectible cells of neuronal origin (CAD5) to identify regulators of cell surface PrPC expression. We identified and validated 46 positive and 21 negative regulators of cell surface PrPC expression in undifferentiated CAD5 cells. Pathway analysis of the screening dataset showed that genes involved in the glycophosphatidylinositol (GPI) anchor and N-glycosylation biosynthetic pathways were overrepresented as positive regulators of cell surface PrPC. We also sought to determine whether the same or different genes regulate cell surface PrPC in CAD5 cells that have been differentiated to a more neuronal state and validated 41 positive and 13 negative regulators of CAD5 cell surface PrPC expression in the differentiated state. We identified 23 core genes as shared between the undifferentiated and differentiated cell states, including many positive regulators involved in GPI anchor biosynthesis. Intriguingly, unique regulators were also identified in the undifferentiated and differentiated cell states, suggesting that some mechanisms regulating cell surface PrPC expression in CAD5 cells are dependent on cell state. This list of core genes involved in regulating cell surface PrPC expression in a prion-susceptible, neuron-like cell type offers a valuable guide for future research and may help identify potential therapeutic targets for prion disease and other neurodegenerative diseases."
+  },
+  {
+    "pmid": "41427295",
+    "title": "Genome-Wide Screens Identify Core Regulators of Cell Surface Prion Protein Expression.",
+    "authors": [
+      "Beauchemin KS",
+      "Supattapone S"
+    ],
+    "journal": "bioRxiv : the preprint server for biology",
+    "pubdate": "2025 Dec 09",
+    "doi": "10.64898/2025.12.07.692843",
+    "abstract": "Expression of the cellular prion protein, PrP C , on the surface of neurons plays an important role in the pathogenesis of prion disease. We performed genome-wide CRISPR/Cas9 knockout screens in prion-infectible cells of neuronal origin (CAD5) to identify regulators of cell surface PrP C expression. We identified and validated 46 positive and 21 negative regulators of cell surface PrP C expression in undifferentiated CAD5 cells. Pathway analysis of the screening dataset showed that genes involved in the glycophosphatidylinositol (GPI) anchor and N-glycosylation biosynthetic pathways were overrepresented as positive regulators of cell surface PrP C . We also sought to determine whether the same or different genes regulate cell surface PrP C in CAD5 cells that have been differentiated to a more neuronal state and validated 41 positive and 13 negative regulators of CAD5 cell surface PrP C expression in the differentiated state. We identified 23 core genes as shared between the undifferentiated and differentiated cell states, including many positive regulators involved in GPI anchor biosynthesis. Intriguingly, unique regulators were also identified in the undifferentiated and differentiated cell states, suggesting that some mechanisms regulating cell surface PrP C expression in CAD5 cells are dependent on cell state. This list of core genes involved in regulating cell surface PrP C expression in a prion-susceptible, neuron-like cell type offers a valuable guide for future research and may help identify potential therapeutic targets for prion disease and other neurodegenerative diseases."
+  },
+  {
+    "pmid": "40958206",
+    "title": "Differential pathology of P102L-associated Gerstmann-St\u00e4ussler-Scheinker disease: exclusive presence of 8-kDa protease-resistant prion protein vs. co-existence of 8-kDa and type-1 protease-resistant prion protein, with a focus on codon 129 polymorphism.",
+    "authors": [
+      "Noguchi H",
+      "Yoshimura M",
+      "Watanabe A",
+      "Koyama S",
+      "Sakurada N",
+      "Shijo M",
+      "Kanemaru T",
+      "Kai K",
+      "Aishima S",
+      "Koike H",
+      "Tsuboi Y",
+      "Sasagasako N",
+      "Honda H"
+    ],
+    "journal": "Prion",
+    "pubdate": "2025 Dec",
+    "doi": "10.1080/19336896.2025.2560823",
+    "abstract": "Gerstmann - Str\u00e4ussler - Scheinker disease (GSS) is a hereditary prion disease characterized by clinicopathological heterogeneity. In Japan, the most common mutation is P102L, typically associated with prion protein (PrP) plaques, spongiform changes, and synaptic PrP deposits. Two major protease-resistant PrP (PrPres) types occur: type-1 PrPres (21 kDa) and 8-kDa PrPres. The PRNP codon 129 polymorphism (methionine or valine) influences disease phenotype, but factors underlying exclusive 8-kDa PrPres expression remain unclear. We analysed two sibling P102L GSS cases exclusively exhibiting 8-kDa PrPres (Case 1: 129\u2009MM, haplotype: P102L-129\u2009M, treated with pentosan polysulfate; Case 2: 129\u2009MV, haplotype: P102L-129\u2009M, treated with quinacrine hydrochloride and quinine hydrochloride) and four P102L-129\u2009MM GSS cases exhibiting type-1 and 8-kDa PrPres (Cases 3-6) to elucidate the clinicopathological effect of 8-kDa PrPres and PRNP codon 129 polymorphisms. Case 1 predominantly exhibited amyloidogenic PrP plaques; Case 2 exhibited non-amyloidogenic cotton-wool PrP plaques, with minimal synaptic PrP deposits. Despite prolonged survival (\u2009>\u200920\u2009years), spongiform degeneration and neuronal loss were mild. Cases 3-6 showed numerous amyloidogenic PrP plaques, moderate-to-severe synaptic PrP deposits, and significant tissue damage. Homoeostatic microglial markers were preserved in Cases 1 and 2 but absent in Cases 3-6. Cotton-wool PrP plaques lacked amyloid cores and were associated with 8-kDa PrPres and codon 129\u2009V from the normal allele. Tissue damage was mild in P102L GSS cases exhibiting 8-kDa PrPres, suggesting lower pathogenicity. Cotton-wool PrP plaque formation likely involves 8-kDa PrPres and codon 129\u2009V. Further large-scale studies are warranted to elucidate these mechanisms."
+  },
+  {
+    "pmid": "41299034",
+    "title": "Structural and cellular properties of human prion protein oligomers.",
+    "authors": [
+      "Emendato A",
+      "Divisato G",
+      "Giannino E",
+      "Mansueto S",
+      "Zizolfi MC",
+      "Peltrini R",
+      "Parisi S",
+      "De Simone A"
+    ],
+    "journal": "Communications biology",
+    "pubdate": "2025 Nov 26",
+    "doi": "10.1038/s42003-025-09105-5",
+    "abstract": "The misfolding of the human prion protein (hPrP) and the consequent self-assembly into insoluble amyloid fibrils are associated with neurodegenerative diseases known as transmissible spongiform encephalopathies (TSEs). In this study, we investigated the stability and aggregation behaviour of the folded C-terminal domain of hPrP (hPrPC125-230) and observed that, under specific experimental conditions, this region of the protein rapidly aggregates into round-shaped oligomers. The isolated oligomers exhibited hallmarks properties of amyloid aggregates, including a \u03b2-sheet-rich structure, enhanced hydrophobic exposure, and Thioflavin T (ThT)-induced fluorescence. When incubated with neural precursor cells these hPrP oligomers, unlike monomeric species, induced mitochondrial fragmentation and network alterations, disrupted mitochondrial membrane potential, and reduced the cellular viability. Overall, these findings indicate that the C-terminal domain of hPrP can form toxic oligomers independently of the aggregation-prone 106-126 region, providing new insights on the hPrP-associated toxicity and highlighting the critical role of the C-terminal domain in PrP misfolding."
+  },
+  {
+    "pmid": "41014550",
+    "title": "Disassembly of Prion Protein Fragment 106-126 Aggregates Driven by an Organopalladium-Modified Polyoxometalate.",
+    "authors": [
+      "Lv Y",
+      "Zhang C",
+      "Fu Y",
+      "Wu Z",
+      "Li B",
+      "Xu X",
+      "Guo Y",
+      "He L",
+      "Song YF"
+    ],
+    "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+    "pubdate": "2025 Nov",
+    "doi": "10.1002/smll.202507590",
+    "abstract": "Prion disorders are characterized by the pathological misfolding of cellular prion proteins into the infectious and aggregated isoforms (PrPSc). Due to the dynamic folding-unfolding equilibrium of prion protein, therapeutic strategies targeting PrPSc often suffer from reversible binding and incomplete efficacy. Herein, an organopalladium-modified polyoxometalate (Pd-MnMo6)\u00a0is synthesized by covalently grafting [Pd(tpy)Cl] onto Mn-Anderson (denoted as MnMo6). The Pd-MnMo6 effectively disassembles 92.8% of preformed PrP106-126 fibrils and exhibits significant cytoprotection effect in SH-SY5Y cells. This protection effect is evidenced by the attenuation of PrP106-126 aggregates-induced cytotoxicity, suppression of excessive reactive oxygen species production, and mitigation of mitochondrial membrane depolarization.\u00a0Mechanism studies reveal that Pd-MnMo6 interacts with PrP106-126 through multiple interaction modes: electrostatic interaction, hydrogen bonding, \u03c0-\u03c0 stacking and metal coordination. Analysis of the dynamic binding between Pd-MnMo6 and a PrP106-126 decamer reveals that electrostatic attraction drives the initial approach of Pd-MnMo6 to the PrP106-126 N-terminus, enabling subsequent \u03c0-\u03c0 stacking (between the tpy ligand and histidine residues) and Pd coordination to methionine sites. This synergistic interaction network disrupts the dynamic folding equilibrium of PrP106-126, leading to irreversible binding and effective disassembly of PrP106-126 aggregates."
+  },
+  {
+    "pmid": "41045215",
+    "title": "Structure and Dynamics of the Misfolding Intermediate in the Pathogenic T183A Prion Protein Mutant.",
+    "authors": [
+      "Biancaniello C",
+      "Emendato A",
+      "De Simone A"
+    ],
+    "journal": "Journal of chemical theory and computation",
+    "pubdate": "2025 Oct 14",
+    "doi": "10.1021/acs.jctc.5c00742",
+    "abstract": "Characterizing high-energy conformations in protein molecules is crucial to delineate the nature of dynamic processes that underlie biological activity, as these elusive species often play critical roles in fundamental mechanisms of the cell, such as enzyme catalysis or protein folding and aggregation, among many others. In this context, the integration of molecular simulations with experimental biophysics represents a powerful strategy to delineate complex conformational landscapes, enabling the study of transient conformations at atomic resolution. Here, we characterized intermediate states along the misfolding pathway of the human prion protein (PrP) variant T183A, which is associated with familial Creutzfeldt-Jakob disease. Using replica-averaged molecular dynamics simulations, restrained with nuclear magnetic resonance chemical shifts, we obtained structural ensembles showing enhanced conformational heterogeneity for the T183A variant compared with the WT protein. The mutant ensemble was found to populate partially misfolded states characterized by disruption of the \u03b2-sheet and local unfolding of key helical regions of the protein. Additionally, dynamic cross-correlation analyses evidenced significant loss of cooperative fluctuations across secondary structure elements, delineating how structural destabilization in the T183A variant leads to the insurgence of misfolding intermediates. Collectively, these findings provide critical insights into the underlying mechanisms of T183A-induced PrP misfolding and its consequent aggregation into amyloid fibrils."
+  },
+  {
+    "pmid": "41256127",
+    "title": "Mortality of individuals with antemortem genetic testing for ",
+    "authors": [
+      "Lian Y",
+      "Kotobelli K",
+      "Glisic K",
+      "Sprague DA",
+      "Vallabh SM",
+      "Appleby BS",
+      "Minikel EV"
+    ],
+    "journal": "medRxiv : the preprint server for health sciences",
+    "pubdate": "2025 Oct 09",
+    "doi": "10.1101/2025.10.03.25337271",
+    "abstract": "OBJECTIVES: To characterize the survival of individuals with pathogenic PRNP variants - including to estimate annual hazards, to judge the accuracy of previously reported retrospective survival data, and to evaluate the utility of public record searches in determining vital status.\nMETHODS: In this single center cohort study, we gathered data on individuals who received positive antemortem PRNP genetic tests at the U.S. National Prion Disease Pathology Surveillance Center (NPDPSC). Genetic test results and autopsy status were queried from the NPDPSC database, and public record searches were conducted using online tools.\nRESULTS: 404 individuals received positive genetic test results. Of 206 cases symptomatic at the time of genetic testing, 188 are likely now deceased based on typical disease duration for their genetic variants. Combined autopsy and public record searches in combination confirmed 174 of these deaths, for an estimated sensitivity of 92.6%. Of 111 autopsied individuals, evidence of death was found in public record searches for 109, a sensitivity of 98.2%. Of 198 individuals who were asymptomatic at the time of testing, 32 since died of definite or possible prion disease. Among 20 of these who underwent autopsy, public record searches confirmed deaths of 18, for a sensitivity of 90%. Among 99 E200K individuals over 936 person-years of follow-up, 18 deaths were observed, significantly fewer than 27.4 expected according to life tables based on retrospective data. The age-dependent penetrance of E200K calculated from prospective data was significantly lower than that from retrospective data, with 69% penetrance by age 80 and a median age at death of 75. No significant difference was found for D178N, which appears highly penetrant, though the median age at death was numerically higher than seen in retrospective data. V210I was associated with just 2 deaths, both after age 90, consistent with minimal penetrance.\nDISCUSSION: These data support the accuracy of penetrance classifications for PRNP variants reported based on retrospective data, but may suggest an age of onset distribution shifted slightly later than that calculated retrospectively. Autopsy data and public death records in combination were sensitive and concordant, but additional prospective data should be gathered to support future preventive trials.\nCLINICAL TRIALS REGISTRATION: Not applicable."
+  },
+  {
+    "pmid": "40906409",
+    "title": "Partial Deletion of the Carboxyl-Terminal Signal Sequence of the Cellular Prion Protein Alters Protein Expression via Endoplasmic Reticulum-Associated Degradation.",
+    "authors": [
+      "Yoo M",
+      "Lee S",
+      "Kim J",
+      "Cha S",
+      "Lee MY",
+      "Hwang YJ",
+      "Ko WR",
+      "Kim T",
+      "Kim AR",
+      "Trinh THT",
+      "Kim YM",
+      "Cheon YP",
+      "Ryou C"
+    ],
+    "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+    "pubdate": "2025 Sep 15",
+    "doi": "10.1096/fj.202501227RR",
+    "abstract": "Cellular prion protein (PrPC) is a glycoprotein tethered to the plasma membrane via a GPI-anchor, and it plays a crucial role in prion diseases by undergoing conformational change to PrPSc. To generate a knock-in (KI) mouse model expressing bank vole PrPC (BVPrPC), a KI targeting construct was designed. However, a Prnp gene sequence that encodes PrPC lacking seven C-terminal amino acid residues of the GPI-anchoring signal sequence (GPI-SS) was unintentionally introduced into the construct. The resulting KIBVPrP248 mice exhibited very low PrPC expression and resistance to prion infection. To investigate the underlying mechanism of reduced PrPC expression, RK13 cells expressing either full-length GPI-SS (BVPrP255) or truncated GPI-SS (BVPrP248) and KIBVPrP248 mice were analyzed. In RK13-BVPrP248 cells, PrPC protein levels were nearly ten-fold lower than in RK13-BVPrP255 cells, mimicking the extremely low PrPC expression of the KIBVPrP248 mice. The abundance, stability, and translational efficiency of the Prnp mRNA were not the primary causes for the low PrPC expression in RK13-BVPrP248 cells. A pharmacological analysis revealed that BVPrP248 underwent enhanced degradation via the ER-associated degradation pathway, with increased PrP ubiquitination detected in both the cell and animal models. An immunofluorescence analysis showed that BVPrP248 was mislocalized to the ER, co-localizing with Grp78, an ER chaperone. Although mislocalization of BVPrP248 under the transient overexpression condition led to mild activation of the unfolded protein response in RK13-BVPrP248 cells, low-level chronic expression of BVPrP248 in stable transfectants and KIBVPrP248 mice did not facilitate such events. These findings suggested that the C-terminal GPI-SS of PrPC plays a critical role in PrPC biogenesis."
+  }
+]

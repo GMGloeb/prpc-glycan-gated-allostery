@@ -1,0 +1,420 @@
+{
+  "query_id" : "47e51333-fffe-4479-bd4a-d3ba04e2088c",
+  "result_type" : "entry",
+  "total_count" : 138,
+  "result_set" : [ {
+    "identifier" : "1QLX",
+    "score" : 1.0
+  }, {
+    "identifier" : "1QLZ",
+    "score" : 1.0
+  }, {
+    "identifier" : "6LNI",
+    "score" : 1.0
+  }, {
+    "identifier" : "4KML",
+    "score" : 0.9973474801061007
+  }, {
+    "identifier" : "7DWV",
+    "score" : 0.9973474801061007
+  }, {
+    "identifier" : "1DX0",
+    "score" : 0.9336870026525199
+  }, {
+    "identifier" : "1DX1",
+    "score" : 0.9336870026525199
+  }, {
+    "identifier" : "9DMY",
+    "score" : 0.9204244031830239
+  }, {
+    "identifier" : "9DMZ",
+    "score" : 0.9204244031830239
+  }, {
+    "identifier" : "7TD6",
+    "score" : 0.9018567639257294
+  }, {
+    "identifier" : "8EFU",
+    "score" : 0.9018567639257294
+  }, {
+    "identifier" : "1QM0",
+    "score" : 0.6445623342175066
+  }, {
+    "identifier" : "1QM1",
+    "score" : 0.6445623342175066
+  }, {
+    "identifier" : "2LEJ",
+    "score" : 0.6445623342175066
+  }, {
+    "identifier" : "2LSB",
+    "score" : 0.6445623342175066
+  }, {
+    "identifier" : "2LV1",
+    "score" : 0.6445623342175066
+  }, {
+    "identifier" : "4N9O",
+    "score" : 0.6445623342175066
+  }, {
+    "identifier" : "6DU9",
+    "score" : 0.6445623342175066
+  }, {
+    "identifier" : "1FKC",
+    "score" : 0.6419098143236074
+  }, {
+    "identifier" : "1FO7",
+    "score" : 0.6419098143236074
+  }, {
+    "identifier" : "2LFT",
+    "score" : 0.6419098143236074
+  }, {
+    "identifier" : "2M8T",
+    "score" : 0.6419098143236074
+  }, {
+    "identifier" : "3HAF",
+    "score" : 0.6419098143236074
+  }, {
+    "identifier" : "3HJ5",
+    "score" : 0.6419098143236074
+  }, {
+    "identifier" : "5YJ5",
+    "score" : 0.6419098143236074
+  }, {
+    "identifier" : "2KUN",
+    "score" : 0.6392572944297082
+  }, {
+    "identifier" : "3HEQ",
+    "score" : 0.6392572944297082
+  }, {
+    "identifier" : "2K1D",
+    "score" : 0.636604774535809
+  }, {
+    "identifier" : "3HES",
+    "score" : 0.636604774535809
+  }, {
+    "identifier" : "3HER",
+    "score" : 0.6339522546419099
+  }, {
+    "identifier" : "5YJ4",
+    "score" : 0.6339522546419099
+  }, {
+    "identifier" : "7FHQ",
+    "score" : 0.6339522546419099
+  }, {
+    "identifier" : "5L6R",
+    "score" : 0.6259946949602122
+  }, {
+    "identifier" : "4YX2",
+    "score" : 0.6021220159151194
+  }, {
+    "identifier" : "6FNV",
+    "score" : 0.5915119363395226
+  }, {
+    "identifier" : "1B10",
+    "score" : 0.5729442970822282
+  }, {
+    "identifier" : "4YXL",
+    "score" : 0.5729442970822282
+  }, {
+    "identifier" : "7LNA",
+    "score" : 0.5729442970822282
+  }, {
+    "identifier" : "29BR",
+    "score" : 0.5623342175066313
+  }, {
+    "identifier" : "2JOH",
+    "score" : 0.5623342175066313
+  }, {
+    "identifier" : "32NH",
+    "score" : 0.5623342175066313
+  }, {
+    "identifier" : "7QIG",
+    "score" : 0.5623342175066313
+  }, {
+    "identifier" : "8A00",
+    "score" : 0.5623342175066313
+  }, {
+    "identifier" : "9U0X",
+    "score" : 0.5623342175066313
+  }, {
+    "identifier" : "9U0Y",
+    "score" : 0.5623342175066313
+  }, {
+    "identifier" : "9U0Z",
+    "score" : 0.5623342175066313
+  }, {
+    "identifier" : "2FJ3",
+    "score" : 0.5570291777188329
+  }, {
+    "identifier" : "2JOM",
+    "score" : 0.5543766578249337
+  }, {
+    "identifier" : "2N53",
+    "score" : 0.5517241379310345
+  }, {
+    "identifier" : "9U0V",
+    "score" : 0.5517241379310345
+  }, {
+    "identifier" : "9U0W",
+    "score" : 0.5517241379310345
+  }, {
+    "identifier" : "9U10",
+    "score" : 0.5517241379310345
+  }, {
+    "identifier" : "9U11",
+    "score" : 0.5517241379310345
+  }, {
+    "identifier" : "9U12",
+    "score" : 0.5517241379310345
+  }, {
+    "identifier" : "9U13",
+    "score" : 0.5517241379310345
+  }, {
+    "identifier" : "7RL4",
+    "score" : 0.5358090185676393
+  }, {
+    "identifier" : "2MV9",
+    "score" : 0.519893899204244
+  }, {
+    "identifier" : "8WZX",
+    "score" : 0.5145888594164456
+  }, {
+    "identifier" : "2MV8",
+    "score" : 0.493368700265252
+  }, {
+    "identifier" : "1TPX",
+    "score" : 0.4880636604774536
+  }, {
+    "identifier" : "2W9E",
+    "score" : 0.4880636604774536
+  }, {
+    "identifier" : "1QM2",
+    "score" : 0.4854111405835544
+  }, {
+    "identifier" : "1QM3",
+    "score" : 0.4854111405835544
+  }, {
+    "identifier" : "4DGI",
+    "score" : 0.4827586206896552
+  }, {
+    "identifier" : "8DJA",
+    "score" : 0.4827586206896552
+  }, {
+    "identifier" : "6SV2",
+    "score" : 0.48010610079575594
+  }, {
+    "identifier" : "1H0L",
+    "score" : 0.46949602122015915
+  }, {
+    "identifier" : "1I4M",
+    "score" : 0.46949602122015915
+  }, {
+    "identifier" : "1DWY",
+    "score" : 0.46419098143236076
+  }, {
+    "identifier" : "1DWZ",
+    "score" : 0.46419098143236076
+  }, {
+    "identifier" : "1Y2S",
+    "score" : 0.4535809018567639
+  }, {
+    "identifier" : "1HJM",
+    "score" : 0.4509283819628647
+  }, {
+    "identifier" : "1HJN",
+    "score" : 0.4509283819628647
+  }, {
+    "identifier" : "1E1P",
+    "score" : 0.4482758620689655
+  }, {
+    "identifier" : "1E1S",
+    "score" : 0.4482758620689655
+  }, {
+    "identifier" : "1E1U",
+    "score" : 0.4482758620689655
+  }, {
+    "identifier" : "1E1W",
+    "score" : 0.4482758620689655
+  }, {
+    "identifier" : "1XYU",
+    "score" : 0.4482758620689655
+  }, {
+    "identifier" : "3HJX",
+    "score" : 0.4482758620689655
+  }, {
+    "identifier" : "1E1G",
+    "score" : 0.44562334217506633
+  }, {
+    "identifier" : "1E1J",
+    "score" : 0.44562334217506633
+  }, {
+    "identifier" : "3HAK",
+    "score" : 0.44297082228116713
+  }, {
+    "identifier" : "4MA7",
+    "score" : 0.44297082228116713
+  }, {
+    "identifier" : "4MA8",
+    "score" : 0.44297082228116713
+  }, {
+    "identifier" : "1XYW",
+    "score" : 0.4403183023872679
+  }, {
+    "identifier" : "6HER",
+    "score" : 0.4403183023872679
+  }, {
+    "identifier" : "6HHD",
+    "score" : 0.4376657824933687
+  }, {
+    "identifier" : "2L1H",
+    "score" : 0.4350132625994695
+  }, {
+    "identifier" : "2L39",
+    "score" : 0.4350132625994695
+  }, {
+    "identifier" : "2KFO",
+    "score" : 0.4323607427055703
+  }, {
+    "identifier" : "4HMM",
+    "score" : 0.4323607427055703
+  }, {
+    "identifier" : "4YXH",
+    "score" : 0.4323607427055703
+  }, {
+    "identifier" : "4YXK",
+    "score" : 0.4323607427055703
+  }, {
+    "identifier" : "1UW3",
+    "score" : 0.4297082228116711
+  }, {
+    "identifier" : "1XYJ",
+    "score" : 0.4297082228116711
+  }, {
+    "identifier" : "1XYX",
+    "score" : 0.4297082228116711
+  }, {
+    "identifier" : "2K56",
+    "score" : 0.4297082228116711
+  }, {
+    "identifier" : "2K5O",
+    "score" : 0.4297082228116711
+  }, {
+    "identifier" : "4HMR",
+    "score" : 0.4297082228116711
+  }, {
+    "identifier" : "1XYK",
+    "score" : 0.4270557029177719
+  }, {
+    "identifier" : "1XYQ",
+    "score" : 0.4270557029177719
+  }, {
+    "identifier" : "2L1D",
+    "score" : 0.4244031830238727
+  }, {
+    "identifier" : "2L1E",
+    "score" : 0.4244031830238727
+  }, {
+    "identifier" : "2L40",
+    "score" : 0.4244031830238727
+  }, {
+    "identifier" : "4H88",
+    "score" : 0.4244031830238727
+  }, {
+    "identifier" : "4HLS",
+    "score" : 0.4244031830238727
+  }, {
+    "identifier" : "1Y15",
+    "score" : 0.4217506631299735
+  }, {
+    "identifier" : "2KU4",
+    "score" : 0.4217506631299735
+  }, {
+    "identifier" : "2KU5",
+    "score" : 0.4217506631299735
+  }, {
+    "identifier" : "1Y16",
+    "score" : 0.41909814323607425
+  }, {
+    "identifier" : "2KFM",
+    "score" : 0.41909814323607425
+  }, {
+    "identifier" : "2KU6",
+    "score" : 0.41644562334217505
+  }, {
+    "identifier" : "1AG2",
+    "score" : 0.41379310344827586
+  }, {
+    "identifier" : "1TQB",
+    "score" : 0.40848806366047746
+  }, {
+    "identifier" : "1TQC",
+    "score" : 0.40848806366047746
+  }, {
+    "identifier" : "2L1K",
+    "score" : 0.40848806366047746
+  }, {
+    "identifier" : "6AQ7",
+    "score" : 0.40848806366047746
+  }, {
+    "identifier" : "6SUZ",
+    "score" : 0.40848806366047746
+  }, {
+    "identifier" : "3O79",
+    "score" : 0.4005305039787798
+  }, {
+    "identifier" : "2LH8",
+    "score" : 0.3925729442970822
+  }, {
+    "identifier" : "2KFL",
+    "score" : 0.3740053050397878
+  }, {
+    "identifier" : "6UUR",
+    "score" : 0.35809018567639256
+  }, {
+    "identifier" : "2KKG",
+    "score" : 0.32891246684350134
+  }, {
+    "identifier" : "2KTM",
+    "score" : 0.22015915119363394
+  }, {
+    "identifier" : "7UMQ",
+    "score" : 0.21485411140583555
+  }, {
+    "identifier" : "7UN5",
+    "score" : 0.21485411140583555
+  }, {
+    "identifier" : "1XU0",
+    "score" : 0.11671087533156499
+  }, {
+    "identifier" : "1U5L",
+    "score" : 0.11140583554376658
+  }, {
+    "identifier" : "1U3M",
+    "score" : 0.07427055702917772
+  }, {
+    "identifier" : "1G04",
+    "score" : 0.01856763925729443
+  }, {
+    "identifier" : "1M25",
+    "score" : 0.01856763925729443
+  }, {
+    "identifier" : "2LBG",
+    "score" : 0.015915119363395226
+  }, {
+    "identifier" : "2RMV",
+    "score" : 0.015915119363395226
+  }, {
+    "identifier" : "2RMW",
+    "score" : 0.013262599469496022
+  }, {
+    "identifier" : "2IV5",
+    "score" : 0.010610079575596816
+  }, {
+    "identifier" : "7YAT",
+    "score" : 0.007957559681697613
+  }, {
+    "identifier" : "2IV6",
+    "score" : 0.005305039787798408
+  }, {
+    "identifier" : "1S4T",
+    "score" : 0.0
+  } ]
+}

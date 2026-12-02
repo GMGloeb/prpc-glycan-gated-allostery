@@ -1,0 +1,124 @@
+{
+  "variant_id": "13401",
+  "allele_info": {
+    "chromosome": "20",
+    "position_start": "4686456",
+    "position_stop": "4701588",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "20p13",
+    "dbsnp_rsid": "rs74315405"
+  },
+  "conditions": [
+    {
+      "name": "Huntington disease-like 1",
+      "medgen_cui": "C1864112",
+      "omim_id": "603218",
+      "orphanet_id": "157941",
+      "hpo_terms": []
+    },
+    {
+      "name": "PRNP-related disorder",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Gerstmann-Straussler-Scheinker syndrome",
+      "medgen_cui": "C0017495",
+      "omim_id": "137440",
+      "orphanet_id": "356",
+      "hpo_terms": []
+    },
+    {
+      "name": "not provided",
+      "medgen_cui": "C3661900",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "GERSTMANN-STRAUSSLER DISEASE",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not Provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": "C1864112",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "PRNP-related disorders",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "10079068",
+    "12372829",
+    "1357663",
+    "1363809",
+    "1363810",
+    "14761942",
+    "16939293",
+    "19543376",
+    "20541558",
+    "25959220",
+    "2812321",
+    "7954833",
+    "8939199"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2002-12-13"
+    },
+    {
+      "submitter_name": "GeneDx",
+      "classification": "Pathogenic",
+      "curator_notes": "Published functional studies demonstrate a damaging effect through thermodynamic instability and aggregation of the protein (Liemann et al., 1999; Singh et al., 2015); Not observed at significant frequency in large population cohorts (gnomAD); In silico analysis supports that this missense variant does not alter protein structure/function; This variant is associated with the following publications: (PMID: 8939199, 20301407, 16939293, 14761942, 21875156, 21689662, 20541558, 20932979, 21552571, 19680558, 19543376, 25959220, 29338055, 12372829, 7954833, 1363810, 1363809, 30877692, 31890235, 32560489, 31340582, 10079068, 8105481)",
+      "assertion_criteria": "GeneDx Variant Classification Process June 2021",
+      "date_last_evaluated": "2022-12-14"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Pathogenic",
+      "curator_notes": "This sequence change replaces phenylalanine, which is neutral and non-polar, with serine, which is neutral and polar, at codon 198 of the PRNP protein (p.Phe198Ser). This variant is not present in population databases (gnomAD no frequency). This missense change has been observed in individual(s) with Gerstmann-Straussler-Scheinker disease (GSS) (PMID: 1363809, 1363810). It has also been observed to segregate with disease in related individuals. ClinVar contains an entry for this variant (Variation ID: 13401). Invitae Evidence Modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) indicates that this missense variant is not expected to disrupt PRNP protein function with a negative predictive value of 80%. Experimental studies have shown that this missense change affects PRNP function (PMID: 8939199, 10079068, 12372829, 16939293, 20541558, 25959220). For these reasons, this variant has been classified as Pathogenic.",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2025-12-08"
+    },
+    {
+      "submitter_name": "Variantyx, Inc.",
+      "classification": "Pathogenic",
+      "curator_notes": "This is a nonsynonymous variant in the PRNP gene (OMIM: 176640). Pathogenic variants in this gene have been associated with autosomal dominant Gerstmann-Straussler disease. This variant has been reported in unrelated affected individuals (PMID: 1363810, 1363809) (PS4_Moderate) and it has been observed to segregate with disease in many individuals from 2 families (PMID: 1363810, 1363809) (PP1). Functional studies have shown that this variant alters PRNP protein function (PMID: 14761942, 12372829, 16939293, 19543376, 20541558) (PS3). This variant is absent from control populations (https://gnomad.broadinstitute.org/) (PM2). Based on the current evidence, this variant is classified as pathogenic for autosomal dominant Gerstmann-Straussler disease.",
+      "assertion_criteria": "Variantyx Assertion Criteria 2022",
+      "date_last_evaluated": "2025-03-03"
+    },
+    {
+      "submitter_name": "Blueprint Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2019-03-15"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, dataset, or manuscript, please cite it as below."
+title: "Glycan-Gated Allostery and Context-Selected Opening Routes in the Cellular Prion Protein (PrPC)"
+authors:
+  - family-names: "Gloeb"
+    given-names: "Garrett M."
+    orcid: "https://orcid.org/0009-0003-1910-9540"
+    affiliation: "University of Nebraska Medical Center"
+date-released: 2026-12-01
+license: MIT
+keywords:
+  - prion protein
+  - PrPC
+  - allostery
+  - N-glycosylation
+  - T183A
+  - molecular dynamics
+  - elastic network model
+  - cryo-EM

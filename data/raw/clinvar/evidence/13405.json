@@ -1,0 +1,181 @@
+{
+  "variant_id": "13405",
+  "allele_info": {
+    "chromosome": "20",
+    "position_start": "4686456",
+    "position_stop": "4701588",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "20p13",
+    "dbsnp_rsid": "rs74315408"
+  },
+  "conditions": [
+    {
+      "name": "Congenital portosystemic shunt",
+      "medgen_cui": "C1290495",
+      "omim_id": null,
+      "orphanet_id": "480531",
+      "hpo_terms": []
+    },
+    {
+      "name": "Huntington disease-like 1",
+      "medgen_cui": "C1864112",
+      "omim_id": "603218",
+      "orphanet_id": "157941",
+      "hpo_terms": []
+    },
+    {
+      "name": "Fatal familial insomnia",
+      "medgen_cui": "C0206042",
+      "omim_id": "600072",
+      "orphanet_id": "466",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gerstmann-Straussler-Scheinker syndrome",
+      "medgen_cui": "C0017495",
+      "omim_id": "137440",
+      "orphanet_id": "356",
+      "hpo_terms": []
+    },
+    {
+      "name": "Spongiform encephalopathy with neuropsychiatric features",
+      "medgen_cui": "C1847650",
+      "omim_id": "606688",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Inherited Creutzfeldt-Jakob disease",
+      "medgen_cui": "C0751254",
+      "omim_id": "123400",
+      "orphanet_id": "454700",
+      "hpo_terms": []
+    },
+    {
+      "name": "Kuru, susceptibility to",
+      "medgen_cui": "C1855588",
+      "omim_id": "245300",
+      "orphanet_id": "454745",
+      "hpo_terms": []
+    },
+    {
+      "name": "Inherited prion disease",
+      "medgen_cui": "C5679775",
+      "omim_id": null,
+      "orphanet_id": "280400",
+      "hpo_terms": []
+    },
+    {
+      "name": "Genetic prion diseases",
+      "medgen_cui": "C0162534",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "CREUTZFELDT-JAKOB DISEASE",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": null,
+      "omim_id": "123400",
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "14761942",
+    "14872044",
+    "17029785",
+    "17494694",
+    "19703264",
+    "20301407",
+    "20592908",
+    "21269331",
+    "22561193",
+    "22999564",
+    "23132868",
+    "23176099",
+    "23527023",
+    "23555862",
+    "24838726",
+    "25482600",
+    "26791950",
+    "27341347",
+    "29382530",
+    "29887139",
+    "8461023"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "Illumina Laboratory Services, Illumina",
+      "classification": "Pathogenic",
+      "curator_notes": "The PRNP c.538G>A (p.Val180Ile) missense variant is the most common pathogenic variant found in association with Creutzfeldt-Jacob disease (CJD) (Lee et al. 2016). Across a selection of the available literature, the p.Val180Ile variant has been identified in a heterozygous state in at least 194 individuals with prion diseases and in one individual with CJD (Kitamoto et al. 1993; Chasseigneaux et al. 2006; Yang et al. 2010; Yoshida et al. 2010; Moe Lee et al. 2012; Higuma et al. 2013; Shi et al. 2014; Qina et al. 2014). Qina et al. (2014) also noted that only 11 out of 186 Japanese patients with the p.Val180Ile variant had a family history of dementia, suggesting that this variant may have reduced penetrance. Patients carrying the p.Val180Ile variant have a later onset of disease (late 70s), with a slower progression and a lower possibility of developing myoclonus, cerebellar, pyramidal signs and visual disturbance as compared to classic CJD presentation (Qina et al. 2014). The p.Val180Ile variant was absent from 159 control individuals without neurological diseases from the above studies but is reported at a frequency of 0.00035 in the East Asian population of the Exome Aggregation Consortium. This frequency is unexpectedly high given the expected prevalence of this condition. Due to the large number of clinical cases with genetic prion diseases carrying this variant, this variant is classified as pathogenic for genetic prion diseases. However, the specific implications of this variant are somewhat uncertain given the later onset, milder presentation, and high population frequency that have been associated with this variant. This variant was observed by ICSL as part of a predisposition screen in an ostensibly healthy population.",
+      "assertion_criteria": "ICSL Variant Classification Criteria 09 May 2019",
+      "date_last_evaluated": "2019-04-05"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2004-02-10"
+    },
+    {
+      "submitter_name": "Fulgent Genetics, Fulgent Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-11-24"
+    },
+    {
+      "submitter_name": "Soonchunhyang University Bucheon Hospital, Soonchunhyang University Medical Center",
+      "classification": "Likely pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2016-03-18"
+    },
+    {
+      "submitter_name": "GeneReviews",
+      "classification": "not provided",
+      "curator_notes": "One of the five most common variants that account for 85% of genetic prion disease.",
+      "assertion_criteria": "no classification provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Juno Genomics, Hangzhou Juno Genomics, Inc",
+      "classification": "Likely pathogenic",
+      "curator_notes": "The prevalence of the variant in affected individuals is significantly increased compared to the prevalence in controls.;Patient's phenotype or family history is highly specific for a disease with a single genetic etiology.;Well-established in vitro or in vivo functional studies supportive of a damaging effect on the gene or gene product.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "3billion",
+      "classification": "Likely pathogenic",
+      "curator_notes": "The variant is observed at an allele frequency greater than expected for the associated disorder in the gnomAD v4.0.0 dataset. Predicted Consequence/Location: Missense changes are a common disease-causing mechanism. In silico tool predictions suggest damaging effect of the variant on gene or gene product [REVEL: 0.62 (>=0.6, sensitivity 0.68 and specificity 0.92); 3Cnet: 0.77 (>=0.6, sensitivity 0.72 and precision 0.9)]. The same nucleotide change resulting in the same amino acid change has been previously reported as pathogenic/likely pathogenic with strong evidence (ClinVar ID: VCV000013405 /PMID: 8461023). Therefore, this variant is classified as Likely pathogenic according to the recommendation of ACMG/AMP guideline.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-06-14"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Pathogenic, low penetrance",
+      "curator_notes": "This sequence change replaces valine, which is neutral and non-polar, with isoleucine, which is neutral and non-polar, at codon 180 of the PRNP protein (p.Val180Ile). The frequency data for this variant in the population databases is considered unreliable, as metrics indicate poor data quality at this position in the gnomAD database. This missense change has been observed in individuals with clinical features of Creutzfeldt-Jakob syndrome or prion disease (PMID: 8461023, 21269331, 22999564, 23555862, 25482600, 26791950). A large case control study reported that individuals carrying this variant have a life-time risk of developing prion disease of approximately 1% (PMID: 26791950). ClinVar contains an entry for this variant (Variation ID: 13405). Invitae Evidence Modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) indicates that this missense variant is not expected to disrupt PRNP protein function with a negative predictive value of 80%. Experimental studies have shown that this missense change affects PRNP function (PMID: 17494694, 23132868, 23527023, 29382530). In summary, this variant is reported to cause disease. However, as this variant is associated with a lower penetrance than other pathogenic alleles in the PRNP gene, it has been classified as Pathogenic (low penetrance).",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2025-11-24"
+    },
+    {
+      "submitter_name": "Department of Pediatrics, Graduate School of Medical Sciences, Kyushu University",
+      "classification": "Uncertain significance",
+      "curator_notes": "This predicted loss-of-function variant (stop-gain) was identified in a patient with congenital portosystemic shunt (CPSS). The variant is rare in population databases. Although loss-of-function variants in this gene have been reported in other disorders, an association between this gene and CPSS has not been established. Therefore, the clinical significance of this variant in relation to CPSS is currently classified as a variant of uncertain significance (VUS).; Notes: None; Reason: Unnecessary conflicting claim for distinct condition when other classifications are more relevant",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2026-02-27"
+    }
+  ]
+}

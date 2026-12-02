@@ -1,0 +1,33 @@
+{
+  "rsid": "74315405",
+  "assembly": "GCF_000001405.40",
+  "placements": [
+    {
+      "seq_id": "NC_000020.11",
+      "alleles": [
+        {
+          "allele": {
+            "spdi": {
+              "seq_id": "NC_000020.11",
+              "position": 4699812,
+              "deleted_sequence": "T",
+              "inserted_sequence": "T"
+            }
+          },
+          "hgvs": "NC_000020.11:g.4699813="
+        },
+        {
+          "allele": {
+            "spdi": {
+              "seq_id": "NC_000020.11",
+              "position": 4699812,
+              "deleted_sequence": "T",
+              "inserted_sequence": "C"
+            }
+          },
+          "hgvs": "NC_000020.11:g.4699813T>C"
+        }
+      ]
+    }
+  ]
+}

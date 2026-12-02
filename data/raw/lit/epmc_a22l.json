@@ -1,0 +1,381 @@
+{
+  "hitCount": 1,
+  "nextCursorMark": "",
+  "results": [
+    {
+      "id": "36342968",
+      "source": "MED",
+      "pmid": "36342968",
+      "pmcid": "PMC9671466",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC9671466"
+        ]
+      },
+      "doi": "10.1371/journal.ppat.1010947",
+      "title": "Cryo-EM of prion strains from the same genotype of host identifies conformational determinants.",
+      "authorString": "Hoyt F, Alam P, Artikis E, Schwartz CL, Hughson AG, Race B, Baune C, Raymond GJ, Baron GS, Kraus A, Caughey B.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Hoyt F",
+            "lastName": "Hoyt",
+            "firstName": "Forrest",
+            "initials": "F",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Research Technologies Branch, Rocky Mountain Laboratories, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Hamilton, Montana, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Alam P",
+            "lastName": "Alam",
+            "firstName": "Parvez",
+            "initials": "P",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Persistent Viral Diseases, Rocky Mountain Laboratories, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Hamilton, Montana, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Artikis E",
+            "lastName": "Artikis",
+            "firstName": "Efrosini",
+            "initials": "E",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Persistent Viral Diseases, Rocky Mountain Laboratories, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Hamilton, Montana, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Schwartz CL",
+            "lastName": "Schwartz",
+            "firstName": "Cindi L",
+            "initials": "CL",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-0490-6040"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Research Technologies Branch, Rocky Mountain Laboratories, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Hamilton, Montana, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hughson AG",
+            "lastName": "Hughson",
+            "firstName": "Andrew G",
+            "initials": "AG",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Persistent Viral Diseases, Rocky Mountain Laboratories, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Hamilton, Montana, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Race B",
+            "lastName": "Race",
+            "firstName": "Brent",
+            "initials": "B",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Persistent Viral Diseases, Rocky Mountain Laboratories, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Hamilton, Montana, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Baune C",
+            "lastName": "Baune",
+            "firstName": "Chase",
+            "initials": "C",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Persistent Viral Diseases, Rocky Mountain Laboratories, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Hamilton, Montana, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Raymond GJ",
+            "lastName": "Raymond",
+            "firstName": "Gregory J",
+            "initials": "GJ",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Persistent Viral Diseases, Rocky Mountain Laboratories, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Hamilton, Montana, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Baron GS",
+            "lastName": "Baron",
+            "firstName": "Gerald S",
+            "initials": "GS",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Persistent Viral Diseases, Rocky Mountain Laboratories, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Hamilton, Montana, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Kraus A",
+            "lastName": "Kraus",
+            "firstName": "Allison",
+            "initials": "A",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0001-8477-0894"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Department of Pathology, Case Western Reserve University School of Medicine, Cleveland, Ohio, United States of America."
+                },
+                {
+                  "affiliation": "Cleveland Center for Membrane and Structural Biology, Case Western Reserve University, Cleveland, Ohio, United States of America."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Caughey B",
+            "lastName": "Caughey",
+            "firstName": "Byron",
+            "initials": "B",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3928-6101"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Laboratory of Persistent Viral Diseases, Rocky Mountain Laboratories, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Hamilton, Montana, United States of America."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0001-8477-0894"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-0490-6040"
+          },
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3928-6101"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "altmetrics",
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "11",
+        "volume": "18",
+        "journalIssueId": 3447928,
+        "dateOfPublication": "2022 Nov",
+        "monthOfPublication": 11,
+        "yearOfPublication": 2022,
+        "journal": {
+          "medlineAbbreviation": "PLoS Pathog",
+          "title": "PLoS pathogens",
+          "essn": "1553-7374",
+          "issn": "1553-7366",
+          "nlmid": "101238921",
+          "isoabbreviation": "PLoS Pathog"
+        },
+        "printPublicationDate": "2022-11-01"
+      },
+      "pubYear": "2022",
+      "pageInfo": "e1010947",
+      "abstractText": "Prion strains in a given type of mammalian host are distinguished by differences in clinical presentation, neuropathological lesions, survival time, and characteristics of the infecting prion protein (PrP) assemblies. Near-atomic structures of prions from two host species with different PrP sequences have been determined but comparisons of distinct prion strains of the same amino acid sequence are needed to identify purely conformational determinants of prion strain characteristics. Here we report a 3.2 \u00c5 resolution cryogenic electron microscopy-based structure of the 22L prion strain purified from the brains of mice engineered to express only PrP lacking glycophosphatidylinositol anchors [anchorless (a) 22L]. Comparison of this near-atomic structure to our recently determined structure of the aRML strain propagated in the same inbred mouse reveals that these two mouse prion strains have distinct conformational templates for growth via incorporation of PrP molecules of the same sequence. Both a22L and aRML are assembled as stacks of PrP molecules forming parallel in-register intermolecular \u03b2-sheets and intervening loops, with single monomers spanning the ordered fibril core. Each monomer shares an N-terminal steric zipper, three major arches, and an overall V-shape, but the details of these and other conformational features differ markedly. Thus, variations in shared conformational motifs within a parallel in-register \u03b2-stack fibril architecture provide a structural basis for prion strain differentiation within a single host genotype.",
+      "affiliation": "Research Technologies Branch, Rocky Mountain Laboratories, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Hamilton, Montana, United States of America.",
+      "publicationStatus": "epublish",
+      "language": "eng",
+      "pubModel": "Electronic-eCollection",
+      "pubTypeList": {
+        "pubType": [
+          "Research Support, N.I.H., Intramural",
+          "Research Support, Non-U.S. Gov't",
+          "research-article",
+          "Journal Article"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "Division of Intramural Research, National Institute of Allergy and Infectious Diseases",
+            "grantId": "ZIAAI000580-22",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mice"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Prions",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "ME",
+                  "qualifierName": "metabolism"
+                }
+              ]
+            }
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Cryoelectron Microscopy"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Conformation"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Genotype"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Prion Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "GE",
+                  "qualifierName": "genetics"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Prions",
+            "registryNumber": "0"
+          },
+          {
+            "name": "Prion Proteins",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1371/journal.ppat.1010947"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9671466"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC9671466?pdf=render"
+          }
+        ]
+      },
+      "commentCorrectionList": {
+        "commentCorrection": [
+          {
+            "source": "PPR",
+            "id": "PPR547702",
+            "type": "Preprint in",
+            "note": "CrossRef Pre-print loader",
+            "orderIn": 10002
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 57,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc0",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "pdb"
+        ]
+      },
+      "dateOfCompletion": "2022-11-22",
+      "dateOfCreation": "2022-11-07",
+      "dateOfRevision": "2026-11-21",
+      "electronicPublicationDate": "2022-11-07",
+      "firstPublicationDate": "2022-11-07",
+      "firstIndexDate": "2022-11-08",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    }
+  ]
+}

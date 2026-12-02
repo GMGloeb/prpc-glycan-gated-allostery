@@ -1,0 +1,706 @@
+[
+  {
+    "pmid": "38424082",
+    "title": "Creutzfeldt-Jakob disease and other prion diseases.",
+    "authors": [
+      "Zerr I",
+      "Ladogana A",
+      "Mead S",
+      "Hermann P",
+      "Forloni G",
+      "Appleby BS"
+    ],
+    "journal": "Nature reviews. Disease primers",
+    "pubdate": "2024 Feb 29",
+    "doi": "10.1038/s41572-024-00497-y",
+    "abstract": "Prion diseases share common clinical and pathological characteristics such as spongiform neuronal degeneration and deposition of an abnormal form of a\u00a0host-derived protein, termed prion protein. The characteristic features of prion diseases are long incubation times, short clinical courses, extreme resistance of the transmissible agent to degradation and lack of nucleic acid involvement. Sporadic and genetic forms of prion diseases occur worldwide, of which genetic forms are associated with mutations in PRNP. Human to human transmission of these diseases has occurred due to iatrogenic exposure, and zoonotic forms of prion diseases are linked to bovine disease. Significant progress has been made in the diagnosis of these disorders. Clinical tools for diagnosis comprise brain imaging and cerebrospinal fluid tests. Aggregation assays for detection of the abnormally folded prion protein have a clear potential to diagnose the disease in peripherally accessible biofluids. After decades of therapeutic nihilism, new treatment strategies and clinical trials are on the horizon. Although prion diseases are relatively rare disorders, understanding their pathogenesis and mechanisms of prion protein misfolding has significantly enhanced the field in research of neurodegenerative diseases."
+  },
+  {
+    "pmid": "39572454",
+    "title": "Prions: structure, function, evolution, and disease.",
+    "authors": [
+      "Casey C",
+      "Sleator RD"
+    ],
+    "journal": "Archives of microbiology",
+    "pubdate": "2024 Nov 22",
+    "doi": "10.1007/s00203-024-04200-3",
+    "abstract": "Prions are proteinaceous infectious particles implicated in fatal neurodegenerative disorders known as prion diseases. Herein, we provide an overview of prion biology, emphasizing the structural, functional, and evolutionary aspects of prions, along with their potential applications in protein engineering. Understanding the structure-function relationships of both healthy and disease-associated prion proteins enables a deeper understanding of the mechanisms of prion-induced neurotoxicity. Furthermore, we describe how insights into prion evolution have begun to shed light on their ancient origins and evolutionary resilience, offering deeper insights into the potential roles of prions in primordial chemical processes."
+  },
+  {
+    "pmid": "38935715",
+    "title": "Brainwide silencing of prion protein by AAV-mediated delivery of an engineered compact epigenetic editor.",
+    "authors": [
+      "Neumann EN",
+      "Bertozzi TM",
+      "Wu E",
+      "Serack F",
+      "Harvey JW",
+      "Brauer PP",
+      "Pirtle CP",
+      "Coffey A",
+      "Howard M",
+      "Kamath N",
+      "Lenz K",
+      "Guzman K",
+      "Raymond MH",
+      "Khalil AS",
+      "Deverman BE",
+      "Minikel EV",
+      "Vallabh SM",
+      "Weissman JS"
+    ],
+    "journal": "Science (New York, N.Y.)",
+    "pubdate": "2024 Jun 28",
+    "doi": "10.1126/science.ado7082",
+    "abstract": "Prion disease is caused by misfolding of the prion protein (PrP) into pathogenic self-propagating conformations, leading to rapid-onset dementia and death. However, elimination of endogenous PrP halts prion disease progression. In this study, we describe Coupled Histone tail for Autoinhibition Release of Methyltransferase (CHARM), a compact, enzyme-free epigenetic editor capable of silencing transcription through programmable DNA methylation. Using a histone H3 tail-Dnmt3l fusion, CHARM recruits and activates endogenous DNA methyltransferases, thereby reducing transgene size and cytotoxicity. When delivered to the mouse brain by systemic injection of adeno-associated virus (AAV), Prnp-targeted CHARM ablates PrP expression across the brain. Furthermore, we have temporally limited editor expression by implementing a kinetically tuned self-silencing approach. CHARM potentially represents a broadly applicable strategy to suppress pathogenic proteins, including those implicated in other neurodegenerative diseases."
+  },
+  {
+    "pmid": "41579904",
+    "title": "Genetic causes and modifiers of prion diseases.",
+    "authors": [
+      "Mead S",
+      "Hermann P",
+      "Mok TH",
+      "Parchi P",
+      "Zerr I"
+    ],
+    "journal": "The Lancet. Neurology",
+    "pubdate": "2026 Feb",
+    "doi": "10.1016/S1474-4422(25)00451-X",
+    "abstract": "Prion diseases are transmissible neurodegenerative diseases caused by misfolding of prion protein (PrP). All inherited prion diseases, including genetic Creutzfeldt-Jakob disease, Gerstmann-Str\u00e4ussler-Scheinker disease, and fatal familial insomnia, are caused by pathogenic mutations in the prion protein gene (PRNP). The mutation partly dictates age at disease onset and clinical phenotype, presumably by its effects on the misfolding of PrP, but the clinical features can be highly variable even within the same pedigree. In sporadic prion diseases, genetic factors also play pivotal roles, as polymorphisms of PrP affect susceptibility, strain specificity, and disease progression. Additionally, emerging evidence highlights genetic modifiers outside PRNP that regulate disease susceptibility, implicating protein trafficking and lipid metabolism. Because individuals at genetic risk can be identified long before symptom onset, a distinctive opportunity exists for early or even presymptomatic therapeutic intervention. The unequivocal and well understood molecular target that is PrP, together with the development of diagnostic biomarkers, could create a favourable research setting for disease-modifying treatments."
+  },
+  {
+    "pmid": "39337449",
+    "title": "1-L Transcription in Prion Diseases.",
+    "authors": [
+      "Nahalka J"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2024 Sep 15",
+    "doi": "10.3390/ijms25189961",
+    "abstract": "Understanding the pathogenesis and mechanisms of prion diseases can significantly expand our knowledge in the field of neurodegenerative diseases. Prion biology is increasingly recognized as being relevant to the pathophysiology of Alzheimer's disease and Parkinson's disease, both of which affect millions of people each year. This bioinformatics study used a theoretical protein-RNA recognition code (1-L transcription) to reveal the post-transcriptional regulation of the prion protein (PrPC). The principle for this method is directly elucidated on PrPC, in which an octa-repeat can be 1-L transcribed into a GGA triplet repeat RNA aptamer known to reduce the misfolding of normal PrPC into abnormal PrPSc. The identified genes/proteins are associated with mitochondria, cancer, COVID-19 and ER-stress, and approximately half are directly or indirectly associated with prion diseases. For example, the octa-repeat supports CD44, and regions of the brain with astrocytic prion accumulation also display high levels of CD44."
+  },
+  {
+    "pmid": "39160375",
+    "title": "Severe neurodegeneration in brains of transgenic rats producing human tau prions.",
+    "authors": [
+      "Ayers J",
+      "Lopez TP",
+      "Steele IT",
+      "Oehler A",
+      "Roman-Albarran R",
+      "Cleveland E",
+      "Chong A",
+      "Carlson GA",
+      "Condello C",
+      "Prusiner SB"
+    ],
+    "journal": "Acta neuropathologica",
+    "pubdate": "2024 Aug 20",
+    "doi": "10.1007/s00401-024-02771-5",
+    "abstract": "Both wild-type and mutant tau proteins can misfold into prions and self-propagate in the central nervous system of animals and people. To extend the work of others, we investigated the molecular basis of tau prion-mediated neurodegeneration in transgenic (Tg) rats expressing mutant human tau (P301S); this line of Tg rats is denoted Tg12099. We used the rat Prnp promoter to drive the overexpression of mutant tau (P301S) in the human 0N4R isoform. In Tg12099(+/+) rats homozygous for the transgene, ubiquitous expression of mutant human tau resulted in the progressive accumulation of phosphorylated tau inclusions, including silver-positive tangles in the frontal cortices and limbic system. Signs of central nervous system dysfunction were found in terminal Tg12099(+/+) rats exhibiting severe neurodegeneration and profound atrophy of the amygdala and piriform cortex. The greatest increases in tau prion activity were found in the corticolimbic structures. In contrast to the homozygous Tg12099(+/+) rats, we found lower levels of mutant tau in the hemizygous rats, resulting in few neuropathologic changes up to 2\u00a0years of age. Notably, these hemizygous rats could be infected by intracerebral inoculation with recombinant tau fibrils or precipitated tau prions from the brain homogenates of sick, aged homozygous Tg12099(+/+) rats. Our studies argue that the regional propagation of tau prions and neurodegeneration in the Tg12099 rats resembles that found in human primary tauopathies. These findings seem likely to advance our understanding of human tauopathies and may lead to effective therapeutics for Alzheimer's disease and other tau prion disorders."
+  },
+  {
+    "pmid": "39161653",
+    "title": "\"Prion-like\" seeding and propagation of oligomeric protein assemblies in neurodegenerative disorders.",
+    "authors": [
+      "Zampar S",
+      "Di Gregorio SE",
+      "Grimmer G",
+      "Watts JC",
+      "Ingelsson M"
+    ],
+    "journal": "Frontiers in neuroscience",
+    "pubdate": "2024",
+    "doi": "10.3389/fnins.2024.1436262",
+    "abstract": "Intra- or extracellular aggregates of proteins are central pathogenic features in most neurodegenerative disorders. The accumulation of such proteins in diseased brains is believed to be the end-stage of a stepwise aggregation of misfolded monomers to insoluble cross-\u03b2 fibrils via a series of differently sized soluble oligomers/protofibrils. Several studies have shown how \u03b1-synuclein, amyloid-\u03b2, tau and other amyloidogenic proteins can act as nucleating particles and thereby share properties with misfolded forms, or strains, of the prion protein. Although the roles of different protein assemblies in the respective aggregation cascades remain unclear, oligomers/protofibrils are considered key pathogenic species. Numerous observations have demonstrated their neurotoxic effects and a growing number of studies have indicated that they also possess seeding properties, enabling their propagation within cellular networks in the nervous system. The seeding behavior of oligomers differs between the proteins and is also affected by various factors, such as size, shape and epitope presentation. Here, we are providing an overview of the current state of knowledge with respect to the \"prion-like\" behavior of soluble oligomers for several of the amyloidogenic proteins involved in neurodegenerative diseases. In addition to providing new insight into pathogenic mechanisms, research in this field is leading to novel diagnostic and therapeutic opportunities for neurodegenerative diseases."
+  },
+  {
+    "pmid": "40739343",
+    "title": "Diffusing protein binders to intrinsically disordered proteins.",
+    "authors": [
+      "Liu C",
+      "Wu K",
+      "Choi H",
+      "Han HL",
+      "Zhang X",
+      "Watson JL",
+      "Ahn G",
+      "Zhang JZ",
+      "Shijo S",
+      "Good LL",
+      "Fischer CM",
+      "Bera AK",
+      "Kang A",
+      "Brackenbrough E",
+      "Coventry B",
+      "Hick DR",
+      "Qamar S",
+      "Li X",
+      "Decarreau J",
+      "Gerben SR",
+      "Yang W",
+      "Goreshnik I",
+      "Vafeados D",
+      "Wang X",
+      "Lamb M",
+      "Murray A",
+      "Kenny S",
+      "Bauer MS",
+      "Hoofnagle AN",
+      "Zhu P",
+      "Knowles TPJ",
+      "Baker D"
+    ],
+    "journal": "Nature",
+    "pubdate": "2025 Aug",
+    "doi": "10.1038/s41586-025-09248-9",
+    "abstract": "Proteins that bind to intrinsically disordered proteins (IDPs) and intrinsically disordered regions (IDRs) with high affinity and specificity could be useful for therapeutic and diagnostic applications1-4. However, a general methodology for targeting IDPs or IDRs has yet to be developed. Here we show that starting only from the target sequence of the input, and freely sampling both target and binding protein conformations, RFdiffusion5 can generate binders to IDPs and IDRs in a wide range of conformations. We used this approach to generate binders to the IDPs amylin, C-peptide, VP48 and BRCA1_ARATH in diverse conformations with a dissociation constant (Kd) ranging from 3 to 100\u2009nM. For the IDRs G3BP1, common cytokine receptor \u03b3-chain (IL-2RG) and prion protein, we diffused binders to \u03b2-strand conformations of the targets, obtaining Kd between 10 and 100\u2009nM. Fluorescence imaging experiments show that the binders bind to their respective targets in cells. The G3BP1 binder disrupts stress granule formation in cells, and the amylin binder inhibits amyloid fibril formation and dissociates existing fibres, enables targeting of both monomeric and fibrillar amylin to lysosomes, and increases the sensitivity of mass spectrometry-based amylin detection. Our approach should be useful for creating binders to flexible IDPs or IDRs spanning a wide range of intrinsic conformational preferences."
+  },
+  {
+    "pmid": "37507020",
+    "title": "N-glycosylation is a potent regulator of prion protein neurotoxicity.",
+    "authors": [
+      "Schilling KM",
+      "Jorwal P",
+      "Ubilla-Rodriguez NC",
+      "Assafa TE",
+      "Gatdula JRP",
+      "Vultaggio JS",
+      "Harris DA",
+      "Millhauser GL"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pubdate": "2023 Sep",
+    "doi": "10.1016/j.jbc.2023.105101",
+    "abstract": "The C-terminal domain of the cellular prion protein (PrPC) contains two N-linked glycosylation sites, the occupancy of which impacts disease pathology. In this study, we demonstrate that glycans at these sites are required to maintain an intramolecular interaction with the N-terminal domain, mediated through a previously identified copper-histidine tether, which suppresses the neurotoxic activity of PrPC. NMR and electron paramagnetic resonance spectroscopy demonstrate that the glycans refine the structure of the protein's interdomain interaction. Using whole-cell patch-clamp electrophysiology, we further show that cultured cells expressing PrP molecules with mutated glycosylation sites display large, spontaneous inward currents, a correlate of PrP-induced neurotoxicity. Our findings establish a structural basis for the role of N-linked glycans in maintaining a nontoxic, physiological fold of PrPC."
+  },
+  {
+    "pmid": "37329508",
+    "title": "Protocol to differentiate glycosylphosphatidylinositol-anchored prion protein from pro-prion protein in cancer cells.",
+    "authors": [
+      "Li H",
+      "Yang J",
+      "Li J",
+      "Gao Z",
+      "Xu J",
+      "Li C"
+    ],
+    "journal": "STAR protocols",
+    "pubdate": "2023 Jun 16",
+    "doi": "10.1016/j.xpro.2023.102298",
+    "abstract": "Defects of glycosylphosphatidylinositol (GPI)-anchor synthesis lead to the production of pro-proteins with altered functions. However, pro-protein-specific antibodies for functional analysis are lacking. Here, we present a protocol to differentiate GPI-anchored prion protein (PrP) from pro-PrP in cancer cells using a complementary approach applicable to other GPI-anchored proteins. We first describe steps for phosphatidylinositol-specific phospholipase C treatment and flow-cytometry-based detection. We then detail the carboxypeptidase Y (CPDY) assay including antibody immobilization, affinity purification, CPDY treatment, and western-blot-based detection. For complete details on the use and execution of this protocol, please refer to Li et\u00a0al. (2022).1."
+  },
+  {
+    "pmid": "38977154",
+    "title": "S100A9 inhibits and redirects prion protein 89-230 fragment amyloid aggregation.",
+    "authors": [
+      "Ziaunys M",
+      "Sulskis D",
+      "Mikalauskaite K",
+      "Sakalauskas A",
+      "Snieckute R",
+      "Smirnovas V"
+    ],
+    "journal": "Archives of biochemistry and biophysics",
+    "pubdate": "2024 Aug",
+    "doi": "10.1016/j.abb.2024.110087",
+    "abstract": "Protein aggregation in the form of amyloid fibrils has long been associated with the onset and development of various amyloidoses, including Alzheimer's, Parkinson's or prion diseases. Recent studies of their fibril formation process have revealed that amyloidogenic protein cross-interactions may impact aggregation pathways and kinetic parameters, as well as the structure of the resulting aggregates. Despite a growing number of reports exploring this type of interaction, they only cover just a small number of possible amyloidogenic protein pairings. One such pair is between two neurodegeneration-associated proteins: the pro-inflammatory S100A9 and prion protein, which are known to co-localize in vivo. In this study, we examined their cross-interaction in vitro and discovered that the fibrillar form of S100A9 modulated the aggregation pathway of mouse prion protein 89-230 fragment, while non-aggregated S100A9 also significantly inhibited its primary nucleation process. These results complement previous observations of the pro-inflammatory protein's role in amyloid aggregation and highlight its potential role against neurodegenerative disorders."
+  },
+  {
+    "pmid": "36744645",
+    "title": "PRNP expression predicts imaging findings in sporadic Creutzfeldt-Jakob disease.",
+    "authors": [
+      "Broce IJ",
+      "Caverzasi E",
+      "Sacco S",
+      "Nillo RM",
+      "Paoletti M",
+      "Desikan RS",
+      "Geschwind M",
+      "Sugrue LP"
+    ],
+    "journal": "Annals of clinical and translational neurology",
+    "pubdate": "2023 Apr",
+    "doi": "10.1002/acn3.51739",
+    "abstract": "OBJECTIVE: We explored the relationship between regional PRNP expression from healthy brain tissue and patterns of increased and decreased diffusion and regional brain atrophy in patients with sporadic Creutzfeldt-Jakob disease (sCJD).\nMETHODS: We used PRNP microarray data from 6 healthy adult brains from Allen Brain Institute and T1-weighted and diffusion-weighted MRIs from 34 patients diagnosed with sCJD and 30 age- and sex-matched healthy controls to construct partial correlation matrices across brain regions for specific measures of interest: PRNP expression, mean diffusivity, volume, cortical thickness, and local gyrification index, a measure of cortical folding.\nRESULTS: Regional patterns of PRNP expression in the healthy brain correlated with regional patterns of diffusion signal abnormalities and atrophy in sCJD. Among different measures of cortical morphology, regional patterns of local gyrification index in sCJD most strongly correlated with regional patterns of PRNP expression. At the vertex-wise level, different molecular subtypes of sCJD showed distinct regional correlations in local gyrification index across the cortex. Local gyrification index correlation patterns most closely matched patterns of PRNP expression in sCJD subtypes known to have greatest pathologic involvement of the cerebral cortex.\nINTERPRETATION: These results suggest that the specific genetic and molecular environment in which the prion protein is expressed confer variable vulnerability to misfolding across different brain regions that is reflected in patterns of imaging findings in sCJD. Further work in larger samples will be needed to determine whether these regional imaging patterns can serve as reliable markers of distinct disease subtypes to improve diagnosis and treatment targeting."
+  },
+  {
+    "pmid": "37872927",
+    "title": "Sporadic Creutzfeldt-Jakob Disease With COVID-19 Infection: A Case Report.",
+    "authors": [
+      "Singh H",
+      "Yura T",
+      "Kak V"
+    ],
+    "journal": "Cureus",
+    "pubdate": "2023 Sep",
+    "doi": "10.7759/cureus.45757",
+    "abstract": "Creutzfeldt-Jakob disease (CJD) is a rare and rapidly fatal neurological disease. Diagnosis is made through clinical features, imaging, electroencephalography, and cerebrospinal fluid analysis. Sporadic CJD accounts for the majority of cases and occurs due to somatic mutation in the gene or random structural change in the prion protein. Coronavirus disease 2019 (COVID-19) is known to cause neurodegeneration, and CJD acceleration is hypothesized due to systemic inflammatory response and prion misfolding. We present a 70-year-old lady with rapidly progressing dementia diagnosed as CJD, with the onset coinciding with COVID-19 infection."
+  },
+  {
+    "pmid": "37802314",
+    "title": "A PrP EGFR signaling axis controls neural stem cell senescence through modulating cellular energy pathways.",
+    "authors": [
+      "Groveman BR",
+      "Schwarz B",
+      "Bohrnsen E",
+      "Foliaki ST",
+      "Carroll JA",
+      "Wood AR",
+      "Bosio CM",
+      "Haigh CL"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pubdate": "2023 Nov",
+    "doi": "10.1016/j.jbc.2023.105319",
+    "abstract": "Mis-folding of the prion protein (PrP) is known to cause neurodegenerative disease; however, the native function of this protein remains poorly defined. PrP has been linked with many cellular functions, including cellular proliferation and senescence. It is also known to influence epidermal growth factor receptor (EGFR) signaling, a pathway that is itself linked with both cell growth and senescence. Adult neural stem cells (NSCs) persist at low levels in the brain throughout life and retain the ability to proliferate and differentiate into new neural lineage cells. KO of PrP has previously been shown to reduce NSC proliferative capacity. We used PrP KO and WT NSCs from adult mouse brain to examine the influence of PrP on cellular senescence, EGFR signaling, and the downstream cellular processes. PrP KO NSCs showed decreased cell proliferation and increased senescence in in\u00a0vitro cultures. Expression of EGFR was decreased in PrP KO NSCs compared with WT NSCs and additional supplementation of EGF was sufficient to reduce senescence. RNA-seq analysis confirmed that significant changes were occurring at the mRNA level within the EGFR signaling pathway and these were associated with reduced expression of mitochondrial components and correspondingly reduced mitochondrial function. Metabolomic analysis of cellular energy pathways showed that blockages were occurring at critical sites for production of energy and biomass, including catabolism of pyruvate. We conclude that, in the absence of PrP, NSC growth pathways are downregulated as a consequence of insufficient energy and growth intermediates."
+  },
+  {
+    "pmid": "38231266",
+    "title": "Large-scale validation of skin prion seeding activity as a biomarker for diagnosis of prion diseases.",
+    "authors": [
+      "Zhang W",
+      "Orr\u00fa CD",
+      "Foutz A",
+      "Ding M",
+      "Yuan J",
+      "Shah SZA",
+      "Zhang J",
+      "Kotobelli K",
+      "Gerasimenko M",
+      "Gilliland T",
+      "Chen W",
+      "Tang M",
+      "Cohen M",
+      "Safar J",
+      "Xu B",
+      "Hong DJ",
+      "Cui L",
+      "Hughson AG",
+      "Schonberger LB",
+      "Tatsuoka C",
+      "Chen SG",
+      "Greenlee JJ",
+      "Wang Z",
+      "Appleby BS",
+      "Caughey B",
+      "Zou WQ"
+    ],
+    "journal": "Acta neuropathologica",
+    "pubdate": "2024 Jan 17",
+    "doi": "10.1007/s00401-023-02661-2",
+    "abstract": "Definitive diagnosis of sporadic Creutzfeldt-Jakob disease (sCJD) relies on the examination of brain tissues for the pathological prion protein (PrPSc). Our previous study revealed that PrPSc-seeding activity (PrPSc-SA) is detectable in skin of sCJD patients by an ultrasensitive PrPSc seed amplification assay (PrPSc-SAA) known as real-time quaking-induced conversion (RT-QuIC). A total of 875 skin samples were collected from 2 cohorts (1 and 2) at autopsy from 2-3 body areas of 339 cases with neuropathologically confirmed prion diseases and non-sCJD controls. The skin samples were analyzed for PrPSc-SA by RT-QuIC assay. The results were compared with demographic information, clinical manifestations, cerebrospinal fluid (CSF) PrPSc-SA, other laboratory tests, subtypes of prion diseases defined by the methionine (M) or valine (V) polymorphism at residue 129 of PrP, PrPSc types (#1 or #2), and gene mutations in deceased patients. RT-QuIC assays of the cohort #1 by two independent laboratories gave 87.3% or 91.3% sensitivity and 94.7% or 100% specificity, respectively. The cohort #2 showed sensitivity of 89.4% and specificity of 95.5%. RT-QuIC of CSF available from 212 cases gave 89.7% sensitivity and 94.1% specificity. The sensitivity of skin RT-QuIC was subtype dependent, being highest in sCJDVV1-2 subtype, followed by VV2, MV1-2, MV1, MV2, MM1, MM1-2, MM2, and VV1. The skin area next to the ear gave highest sensitivity, followed by lower back and apex of the head. Although no difference in brain PrPSc-SA was detected between the cases with false negative and true positive skin RT-QuIC results, the disease duration was significantly longer with the false negatives [12.0\u2009\u00b1\u200913.3 (months, SD) vs. 6.5\u2009\u00b1\u20096.4, p\u2009<\u20090.001]. Our study validates skin PrPSc-SA as a biomarker for the detection of prion diseases, which is influenced by the PrPSc types, PRNP 129 polymorphisms, dermatome sampled, and disease duration."
+  },
+  {
+    "pmid": "40540390",
+    "title": "Treatment with efavirenz extends survival in a Creutzfeldt-Jakob disease model by regulating brain cholesterol metabolism.",
+    "authors": [
+      "Ali T",
+      "Cashion J",
+      "Hannaoui S",
+      "Ahmed-Hassan H",
+      "Schatzl H",
+      "Gilch S"
+    ],
+    "journal": "JCI insight",
+    "pubdate": "2025 Jul 22",
+    "doi": "10.1172/jci.insight.190296",
+    "abstract": "Prion diseases are fatal, infectious, and incurable neurodegenerative conditions affecting humans and animals, caused by the misfolding of the cellular prion protein (PrPC) into its pathogenic isoform, PrPSc. In humans, sporadic Creutzfeldt-Jakob disease (sCJD) is the most prevalent prion disease. Recently, we demonstrated that treatment with the FDA-approved anti-HIV drug efavirenz (EFV) significantly reduced PrPSc and extended survival of scrapie prion-infected mice. Among other effects, EFV activates the brain-specific cholesterol-metabolizing enzyme, CYP46A1, which converts cholesterol into 24S-hydroxycholesterol (24S-HC). However, drugs effective against scrapie prions often fail in human prion diseases, and a relation of the antiprion effects of EFV to CYP46A1 activation is not established. Thus, we evaluated EFV treatment in mice overexpressing human PrPC infected with human sCJD prions. Oral, low-dose EFV treatment starting at 30 or 130 days postinfection significantly slowed disease progression and extended their survival. At early clinical stage, we observed reduced PrPSc accumulation, decreased cholesterol and lipid droplet content, and elevated CYP46A1 and 24S-HC levels in EFV-treated mice. Overexpression of CYP46A1 in prion-infected neuronal cells reduced PrPSc levels and increased 24S-HC, indicating that antiprion effects of EFV correlate with CYP46A1 activation. These findings highlight EFV as a safe and efficacious therapeutic candidate for human prion diseases."
+  },
+  {
+    "pmid": "39172756",
+    "title": "Longitudinal detection of prion infection in preclinical sheep blood samples compared using 3 assays.",
+    "authors": [
+      "Thomas CM",
+      "Salamat MKF",
+      "Almela F",
+      "Cooper JK",
+      "Ladhani K",
+      "Arnold ME",
+      "Bougard D",
+      "Andr\u00e9oletti O",
+      "Houston EF"
+    ],
+    "journal": "Blood",
+    "pubdate": "2024 Oct 31",
+    "doi": "10.1182/blood.2024024649",
+    "abstract": "Variant Creutzfeldt-Jakob disease (vCJD) is a devastating disease caused by transmission of bovine spongiform encephalopathy to humans. Although vCJD cases are now rare, evidence from appendix surveys suggests that a small proportion of the United Kingdom population may be infected without showing signs of disease. These \"silent\" carriers could present a risk of iatrogenic vCJD transmission through medical procedures or blood/organ donation, and currently there are no validated tests to identify infected asymptomatic individuals using easily accessible samples. To address this issue, we evaluated the performance of 3 blood-based assays in a blinded study, using longitudinal sample series from a well-established large animal model of vCJD. The assays rely on amplification of misfolded prion protein (PrPSc; a marker of prion infection) and include real-time quaking-induced conversion (RT-QuIC), and 2 versions of protein misfolding cyclic amplification (PMCA). Although diagnostic sensitivity was higher for both PMCA assays (100%) than RT-QuIC (61%), all 3 assays detected prion infection in blood samples collected 26 months before the onset of clinical signs and gave no false-positive results. Parallel estimation of blood prion infectivity titers in a sensitive transgenic mouse line showed positive correlation of infectivity with PrPSc detection by the assays, suggesting that they are suitable for detection of asymptomatic vCJD infection in the human population. This study represents, to our knowledge, the largest comparison to date of preclinical prion detection in blood samples from a relevant animal model. The outcomes will guide efforts to improve early detection of prion disease and reduce infection risks in humans."
+  },
+  {
+    "pmid": "40029806",
+    "title": "Prion Safety Laboratory Swipe Test.",
+    "authors": [
+      "Simmons SM",
+      "Yuan Q",
+      "Bartz JC"
+    ],
+    "journal": "Journal of visualized experiments : JoVE",
+    "pubdate": "2025 Feb 14",
+    "doi": "10.3791/67889",
+    "abstract": "Transmission of iatrogenic prion disease has occurred from contaminated neurosurgical tools, transplant materials, and occupational exposure to prion-contaminated laboratory tools. Prions cause disease by the templated misfolding of the normal cellular form of the prion protein, PrPC, into the misfolded and pathogenic form PrPSc and are invariably fatal. Reducing iatrogenic and occupational prion transmission is challenging. First, prions can bind to and persist on surfaces for long periods of time. Second, prions are highly resistant to inactivation. Given this, surfaces can retain infectivity for long periods of time following ineffective decontamination. Not only can this pose a potential occupational risk for prion laboratory workers, but it could potentially cross-contaminate laboratory experiments utilizing sensitive prion amplification techniques. The protocol described here for a prion safety laboratory swipe test includes steps for the identification and documentation of high-traffic laboratory areas, recommended swabbing controls to ensure the validity of results, steps to identify proper responses to positive surface swabbing sites, representative results from prion swipe testing, as well as potential artifactual results. Overall, the prion safety laboratory swipe test can be implemented as part of a broader prion safety program to assess decontamination of surfaces, monitor common spaces for prion contamination, and implement the documentation of prion decontamination status."
+  },
+  {
+    "pmid": "38102121",
+    "title": "Prion protein conversion at two distinct cellular sites precedes fibrillisation.",
+    "authors": [
+      "Ribes JM",
+      "Patel MP",
+      "Halim HA",
+      "Berretta A",
+      "Tooze SA",
+      "Kl\u00f6hn PC"
+    ],
+    "journal": "Nature communications",
+    "pubdate": "2023 Dec 15",
+    "doi": "10.1038/s41467-023-43961-1",
+    "abstract": "The self-templating nature of prions plays a central role in prion pathogenesis and is associated with infectivity and transmissibility. Since propagation of proteopathic seeds has now been acknowledged a principal pathogenic process in many types of dementia, more insight into the molecular mechanism of prion replication is vital to delineate specific and common disease pathways. By employing highly discriminatory anti-PrP antibodies and conversion-tolerant PrP chimera, we here report that de novo PrP conversion and formation of fibril-like PrP aggregates are distinct in mechanistic and kinetic terms. De novo PrP conversion occurs within minutes after infection at two subcellular locations, while fibril-like PrP aggregates are formed exclusively at the plasma membrane, hours after infection. Phenotypically distinct pools of abnormal PrP at perinuclear sites and the plasma membrane show differences in N-terminal processing, aggregation state and fibril formation and are linked by exocytic transport via synaptic and large-dense core vesicles."
+  },
+  {
+    "pmid": "40185484",
+    "title": "Mutant prion protein enhances NMDA receptor activity, activates PKC, and triggers rapid excitotoxicity in mice.",
+    "authors": [
+      "Lin J",
+      "Callender JA",
+      "Mayfield JE",
+      "McClatchy DB",
+      "Ojeda-Ju\u00e1rez D",
+      "Pourhamzeh M",
+      "Soldau K",
+      "Kurt TD",
+      "Danque GA",
+      "Khuu H",
+      "Ronson JE",
+      "Pizzo DP",
+      "Du Y",
+      "Gruber MA",
+      "Sevillano AM",
+      "Wang J",
+      "Orr\u00fa CD",
+      "Chen J",
+      "Funk G",
+      "Aguilar-Calvo P",
+      "Aulston BD",
+      "Roy S",
+      "Rho JM",
+      "Bui JD",
+      "Newton AC",
+      "Lipton SA",
+      "Caughey B",
+      "Patrick GN",
+      "Dor\u00e9 K",
+      "Yates JR",
+      "Sigurdson CJ"
+    ],
+    "journal": "The Journal of clinical investigation",
+    "pubdate": "2025 May 15",
+    "doi": "10.1172/JCI186432",
+    "abstract": "Neuronal hyperexcitability precedes synapse loss in certain neurodegenerative diseases, yet the synaptic membrane interactions and downstream signaling events remain unclear. The disordered amino terminus of the prion protein (PrPC) has been implicated in aberrant signaling in prion and Alzheimer's disease. To disrupt neuronal interactions and signaling linked to the amino terminus, we CRISPR-engineered a knockin mouse expressing mutant PrPC (G92N), generating an N-linked glycosylation site between 2 functional motifs. Mice developed seizures and necrosis of hippocampal pyramidal neurons, similar to prion-infected mice and consistent with excitotoxicity. Phosphoproteomics analysis revealed phosphorylated glutamate receptors and calcium-sensitive kinases, including protein kinase C (PKC). Additionally, 92N-PrPC-expressing neurons showed persistent calcium influx as well as dendritic beading, which was rescued by an N-methyl-d-aspartate receptor (NMDAR) antagonist. Finally, survival of Prnp92N mice was prolonged by blocking active NMDAR channels. We propose that dysregulated PrPC-NMDAR-induced signaling can trigger an excitatory-inhibitory imbalance, spongiform degeneration, and neurotoxicity and that calcium dysregulation is central to PrPC-linked neurodegeneration."
+  },
+  {
+    "pmid": "38918277",
+    "title": "Comparing Prion Proteins Across Species: Is Zebrafish a Useful Model?",
+    "authors": [
+      "Burato A",
+      "Legname G"
+    ],
+    "journal": "Molecular neurobiology",
+    "pubdate": "2025 Jan",
+    "doi": "10.1007/s12035-024-04324-z",
+    "abstract": "Despite the considerable body of research dedicated to the field of neurodegeneration, the gap in knowledge on the prion protein and its intricate involvement in brain diseases remains substantial. However, in the past decades, many steps forward have been taken toward a better understanding of the molecular mechanisms underlying both the physiological role of the prion protein and the misfolding event converting it into its pathological counterpart, the prion. This review aims to provide an overview of the main findings regarding this protein, highlighting the advantages of many different animal models that share a conserved amino acid sequence and/or structure with the human prion protein. A particular focus will be given to the species Danio rerio, a compelling research organism for the investigation of prion biology, thanks to its conserved orthologs, ease of genetic manipulation, and cost-effectiveness of high-throughput experimentation. We will explore its potential in filling some of the gaps on physiological and pathological aspects of the prion protein, with the aim of directing the future development of therapeutic interventions."
+  },
+  {
+    "pmid": "41226495",
+    "title": "Pathological and Functional Brain Amyloids: A New Concept Explaining the Differences.",
+    "authors": [
+      "Galkin AP",
+      "Mitkevich VA",
+      "Makarov AA",
+      "Valina AA",
+      "Sysoev EI"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2025 Oct 28",
+    "doi": "10.3390/ijms262110459",
+    "abstract": "In recent years, amyloid proteins that perform vital functions in the brain have been characterized. The question of why some amyloids are neurotoxic while others are harmless remains open. Here, we provide a brief overview of pathological and functional brain amyloids and present a comparative analysis of their amino acid sequences based on the percentage of hydrophobic and charged residues, as well as their enrichment in glutamine, asparagine, serine, and glycine. We demonstrate that pathological and functional brain amyloid proteins, along with their amyloidogenic fragments, do not differ in amino acid composition, contrary to previous assumptions. The ability of an amyloid to cause toxicity can instead be explained by the concept of \"available targets\". Evidence from studies of pathological amyloids demonstrate that their toxicity is determined not only by a loss of function but also by aberrant interactions with specific targets, such as PrPC or mitochondrial membranes. Binding to these targets triggers pathological cascades that ultimately lead to cell death. In contrast, such targets are inaccessible to functional amyloids, either because of localized translation and protein sequestration within specialized cellular structures, or because their interactions with physiological partners prevent binding to dangerous targets."
+  },
+  {
+    "pmid": "37961127",
+    "title": "Multiple steps of prion strain adaptation to a new host.",
+    "authors": [
+      "Bocharova O",
+      "Makarava N",
+      "Pandit NP",
+      "Molesworth K",
+      "Baskakov IV"
+    ],
+    "journal": "bioRxiv : the preprint server for biology",
+    "pubdate": "2023 Oct 27",
+    "doi": "10.1101/2023.10.24.563743",
+    "abstract": "The transmission of prions across species is a critical aspect of their dissemination among mammalian hosts, including humans. This process often necessitates strain adaptation. In this study, we sought to investigate the mechanisms underlying prion adaptation while mitigating biases associated with the history of cross-species transmission of natural prion strains. To achieve this, we utilized the synthetic hamster prion strain S05. Propagation of S05 using mouse PrPC in Protein Misfolding Cyclic Amplification did not immediately overcome the species barrier. This finding underscores the involvement of factors beyond disparities in primary protein structures. Subsequently, we performed five serial passages to stabilize the incubation time to disease in mice. The levels of PrPSc increased with each passage, reaching a maximum at the third passage, and declining thereafter. This suggests that only the initial stage of adaptation is primarily driven by an acceleration in PrPSc replication. During the protracted adaptation to a new host, we observed significant alterations in the glycoform ratio and sialylation status of PrPSc N-glycans. These changes support the notion that qualitative modifications in PrPSc contribute to a more rapid disease progression. Furthermore, consistent with the decline in sialylation, a cue for \"eat me\" signaling, the newly adapted strain exhibited preferential colocalization with microglia. In contrast to PrPSc dynamics, the intensity of microglia activation continued to increase after the third passage in the new host. In summary, our study elucidates that the adaptation of a prion strain to a new host is a multi-step process driven by several factors."
+  },
+  {
+    "pmid": "38362022",
+    "title": "Multiple steps of prion strain adaptation to a new host.",
+    "authors": [
+      "Bocharova O",
+      "Makarava N",
+      "Pandit NP",
+      "Molesworth K",
+      "Baskakov IV"
+    ],
+    "journal": "Frontiers in neuroscience",
+    "pubdate": "2024",
+    "doi": "10.3389/fnins.2024.1329010",
+    "abstract": "The transmission of prions across species is a critical aspect of their dissemination among mammalian hosts, including humans. This process often necessitates strain adaptation. In this study, we sought to investigate the mechanisms underlying prion adaptation while mitigating biases associated with the history of cross-species transmission of natural prion strains. To achieve this, we utilized the synthetic hamster prion strain S05. Propagation of S05 using mouse PrPC in Protein Misfolding Cyclic Amplification did not immediately overcome the species barrier. This finding underscores the involvement of factors beyond disparities in primary protein structures. Subsequently, we performed five serial passages to stabilize the incubation time to disease in mice. The levels of PrPSc increased with each passage, reaching a maximum at the third passage, and declining thereafter. This suggests that only the initial stage of adaptation is primarily driven by an acceleration in PrPSc replication. During the protracted adaptation to a new host, we observed significant alterations in the glycoform ratio and sialylation status of PrPSc N-glycans. These changes support the notion that qualitative modifications in PrPSc contribute to a more rapid disease progression. Furthermore, consistent with the decline in sialylation, a cue for \"eat me\" signaling, the newly adapted strain exhibited preferential colocalization with microglia. In contrast to PrPSc dynamics, the intensity of microglia activation continued to increase after the third passage in the new host. In summary, our study elucidates that the adaptation of a prion strain to a new host is a multi-step process driven by several factors."
+  },
+  {
+    "pmid": "38488535",
+    "title": "Conformational dynamics as an intrinsic determinant of prion protein misfolding and neurotoxicity.",
+    "authors": [
+      "Cembran A",
+      "Fernandez-Funez P"
+    ],
+    "journal": "Neural regeneration research",
+    "pubdate": "2024 Oct 01",
+    "doi": "10.4103/1673-5374.391332",
+    "abstract": null
+  },
+  {
+    "pmid": "40137736",
+    "title": "Overview of North American Isolates of Chronic Wasting Disease Used for Strain Research.",
+    "authors": [
+      "Walter WD",
+      "Herbst A",
+      "Lue CH",
+      "Bartz JC",
+      "Hopkins MC"
+    ],
+    "journal": "Pathogens (Basel, Switzerland)",
+    "pubdate": "2025 Mar 04",
+    "doi": "10.3390/pathogens14030250",
+    "abstract": "Chronic Wasting Disease (CWD) is a prion disease that affects Cervidae species, and is the only known prion disease transmitted among wildlife species. The key pathological feature is the conversion of the normal prion protein (PrPC) misfolding into abnormal forms (PrPSc), triggering the onset of CWD infections. The misfolding can generate distinct PrPSc conformations (strains) giving rise to diverse disease phenotypes encompassing pathology, incubation period, and clinical signs. These phenotypes operationally define distinct prion strains, a pivotal element in monitoring CWD spread and zoonotic potential-a complex endeavor compounded by defining and tracking CWD strains. This review pursues a tripartite objective: 1. to address the intricate challenges inherent in ongoing CWD strain classification; 2. to provide an overview of the known CWD-infected isolates, the strains they represent and their passage history; and 3. to describe the spatial diversity of CWD strains in North America, enriching our understanding of CWD strain dynamics. By delving into these dimensions, this review sheds light on the intricate interplay among polymorphisms, biochemical properties, and clinical expressions of CWD. This endeavor aims to elevate the trajectory of CWD research, advancing our insight into prion disease."
+  },
+  {
+    "pmid": "39476948",
+    "title": "Regulated Proteolysis Induces Aberrant Phase Transition of Biomolecular Condensates into Aggregates: A Protective Role for the Chaperone Clusterin.",
+    "authors": [
+      "Kamps J",
+      "Yuste-Checa P",
+      "Mamashli F",
+      "Schmitz M",
+      "Herrera MG",
+      "da Silva Correia SM",
+      "Gogte K",
+      "Bader V",
+      "Zerr I",
+      "Hartl FU",
+      "Bracher A",
+      "Winklhofer KF",
+      "Tatzelt J"
+    ],
+    "journal": "Journal of molecular biology",
+    "pubdate": "2024 Dec 01",
+    "doi": "10.1016/j.jmb.2024.168839",
+    "abstract": "Several proteins associated with neurodegenerative diseases, such as the mammalian prion protein (PrP), undergo liquid-liquid phase separation (LLPS), which led to the hypothesis that condensates represent precursors in the formation of neurotoxic protein aggregates. However, the mechanisms that trigger aberrant phase separation are incompletely understood. In prion diseases, protease-resistant and infectious amyloid fibrils are composed of N-terminally truncated PrP, termed C2-PrP. C2-PrP is generated by regulated proteolysis (\u03b2-cleavage) of the cellular prion protein (PrPC) specifically upon prion infection, suggesting that C2-PrP is a misfolding-prone substrate for the propagation of prions. Here we developed a novel assay to investigate the role of both LLPS and \u03b2-cleavage in the formation of C2-PrP aggregates. We show that \u03b2-cleavage induces the formation of C2-PrP aggregates, but only when full-length PrP had formed biomolecular condensates via LLPS before proteolysis. In contrast, C2-PrP remains soluble after \u03b2-cleavage of non-phase-separated PrP. To investigate whether extracellular molecular chaperones modulate LLPS of PrP and/or misfolding of C2-PrP, we focused on Clusterin. Clusterin does not inhibit LLPS of full-length PrP, however, it prevents aggregation of C2-PrP after \u03b2-cleavage of phase-separated PrP. Furthermore, Clusterin interferes with the in vitro amplification of infectious human prions isolated from Creutzfeldt-Jakob disease patients. Our study revealed that regulated proteolysis triggers aberrant phase transition of biomolecular condensates into aggregates and identified Clusterin as a component of the extracellular quality control pathway to prevent the formation and propagation of pathogenic PrP conformers."
+  },
+  {
+    "pmid": "41299034",
+    "title": "Structural and cellular properties of human prion protein oligomers.",
+    "authors": [
+      "Emendato A",
+      "Divisato G",
+      "Giannino E",
+      "Mansueto S",
+      "Zizolfi MC",
+      "Peltrini R",
+      "Parisi S",
+      "De Simone A"
+    ],
+    "journal": "Communications biology",
+    "pubdate": "2025 Nov 26",
+    "doi": "10.1038/s42003-025-09105-5",
+    "abstract": "The misfolding of the human prion protein (hPrP) and the consequent self-assembly into insoluble amyloid fibrils are associated with neurodegenerative diseases known as transmissible spongiform encephalopathies (TSEs). In this study, we investigated the stability and aggregation behaviour of the folded C-terminal domain of hPrP (hPrPC125-230) and observed that, under specific experimental conditions, this region of the protein rapidly aggregates into round-shaped oligomers. The isolated oligomers exhibited hallmarks properties of amyloid aggregates, including a \u03b2-sheet-rich structure, enhanced hydrophobic exposure, and Thioflavin T (ThT)-induced fluorescence. When incubated with neural precursor cells these hPrP oligomers, unlike monomeric species, induced mitochondrial fragmentation and network alterations, disrupted mitochondrial membrane potential, and reduced the cellular viability. Overall, these findings indicate that the C-terminal domain of hPrP can form toxic oligomers independently of the aggregation-prone 106-126 region, providing new insights on the hPrP-associated toxicity and highlighting the critical role of the C-terminal domain in PrP misfolding."
+  },
+  {
+    "pmid": "36646960",
+    "title": "A structural basis for prion strain diversity.",
+    "authors": [
+      "Manka SW",
+      "Wenborn A",
+      "Betts J",
+      "Joiner S",
+      "Saibil HR",
+      "Collinge J",
+      "Wadsworth JDF"
+    ],
+    "journal": "Nature chemical biology",
+    "pubdate": "2023 May",
+    "doi": "10.1038/s41589-022-01229-7",
+    "abstract": "Recent cryogenic electron microscopy (cryo-EM) studies of infectious, ex vivo, prion fibrils from hamster 263K and mouse RML prion strains revealed a similar, parallel in-register intermolecular \u03b2-sheet (PIRIBS) amyloid architecture. Rungs of the fibrils are composed of individual prion protein (PrP) monomers that fold to create distinct N-terminal and C-terminal lobes. However, disparity in the hamster/mouse PrP sequence precludes understanding of how divergent prion strains emerge from an identical PrP substrate. In this study, we determined the near-atomic resolution cryo-EM structure of infectious, ex vivo mouse prion fibrils from the ME7 prion strain and compared this with the RML fibril structure. This structural comparison of two biologically distinct mouse-adapted prion strains suggests defined folding subdomains of PrP rungs and the way in which they are interrelated, providing a structural definition of intra-species prion strain-specific conformations."
+  },
+  {
+    "pmid": "37122761",
+    "title": "Oral vaccination as a potential strategy to manage chronic wasting disease in wild cervid populations.",
+    "authors": [
+      "Napper S",
+      "Schatzl HM"
+    ],
+    "journal": "Frontiers in immunology",
+    "pubdate": "2023",
+    "doi": "10.3389/fimmu.2023.1156451",
+    "abstract": "Prion diseases are a novel class of infectious disease based in the misfolding of the cellular prion protein (PrPC) into a pathological, self-propagating isoform (PrPSc). These fatal, untreatable neurodegenerative disorders affect a variety of species causing scrapie in sheep and goats, bovine spongiform encephalopathy (BSE) in cattle, chronic wasting disease (CWD) in cervids, and Creutzfeldt-Jacob disease (CJD) in humans. Of the animal prion diseases, CWD is currently regarded as the most significant threat due its ongoing geographical spread, environmental persistence, uptake into plants, unpredictable evolution, and emerging evidence of zoonotic potential. The extensive efforts to manage CWD have been largely ineffective, highlighting the need for new disease management tools, including vaccines. Development of an effective CWD vaccine is challenged by the unique biology of these diseases, including the necessity, and associated dangers, of overcoming immune tolerance, as well the logistical challenges of vaccinating wild animals. Despite these obstacles, there has been encouraging progress towards the identification of safe, protective antigens as well as effective strategies of formulation and delivery that would enable oral delivery to wild cervids. In this review we highlight recent strategies for antigen selection and optimization, as well as considerations of various platforms for oral delivery, that will enable researchers to accelerate the rate at which candidate CWD vaccines are developed and evaluated."
+  },
+  {
+    "pmid": "37298227",
+    "title": "Conformation-Specific Association of Prion Protein Amyloid Aggregates with Tau Protein Monomers.",
+    "authors": [
+      "Ziaunys M",
+      "Mikalauskaite K",
+      "Krasauskas L",
+      "Smirnovas V"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2023 May 25",
+    "doi": "10.3390/ijms24119277",
+    "abstract": "Protein aggregation into amyloid fibrils is associated with several amyloidoses, including neurodegenerative Alzheimer's and Parkinson's diseases. Despite years of research and numerous studies, the process is still not fully understood, which significantly impedes the search for cures of amyloid-related disorders. Recently, there has been an increase in reports of amyloidogenic protein cross-interactions during the fibril formation process, which further complicates the already intricate process of amyloid aggregation. One of these reports displayed an interaction involving Tau and prion proteins, which prompted a need for further investigation into the matter. In this work, we generated five populations of conformationally distinct prion protein amyloid fibrils and examined their interaction with Tau proteins. We observed that there was a conformation-specific association between Tau monomers and prion protein fibrils, which increased the aggregate self-association and amyloidophilic dye binding capacity. We also determined that the interaction did not induce the formation of Tau protein amyloid aggregates, but rather caused their electrostatic adsorption to the prion protein fibril surface."
+  },
+  {
+    "pmid": "39382326",
+    "title": "Comment on \"Extracellular Vesicles Slow Down A\u03b2(1-42) Aggregation by Interfering with the Amyloid Fibril Elongation Step\".",
+    "authors": [
+      "Shafiq M",
+      "Matamoros-Angles A",
+      "Meister SC",
+      "Glatzel M"
+    ],
+    "journal": "ACS chemical neuroscience",
+    "pubdate": "2024 Nov 06",
+    "doi": "10.1021/acschemneuro.4c00601",
+    "abstract": "Halipi et al. explored the impact of extracellular vesicles (EVs) on amyloid-\u03b2 (A\u03b2) aggregation. They concluded that EVs reduce A\u03b2 aggregation, as seen by shorter and thicker fibrils. While we agree with the complex role of EVs in Alzheimer's disease, we are sceptical of the claim that EVs slow down A\u03b2 aggregation, noting missing key references. Previous literature rather suggests that EVs (derived from neuronal cell lines) accelerate the process of A\u03b2 fibrillation and plaque formation. Halipi et al.'s findings may be skewed due to the lack of essential neuronally expressed A\u03b2-binding partners, like the prion protein (PrPC) in their EV samples. The commentary, in the light of included original experiments and cited literature, suggests that membrane proteins like PrPC are crucial to fully understand the role of EVs in A\u03b2 aggregation, and Halipi et al.'s conclusions should be reexamined in light of these factors."
+  },
+  {
+    "pmid": "38806297",
+    "title": "Effect of host and strain factors on \u03b1-synuclein prion pathogenesis.",
+    "authors": [
+      "Woerman AL",
+      "Bartz JC"
+    ],
+    "journal": "Trends in neurosciences",
+    "pubdate": "2024 Jul",
+    "doi": "10.1016/j.tins.2024.05.004",
+    "abstract": "Prion diseases are a group of neurodegenerative disorders caused by misfolding of proteins into pathogenic conformations that self-template to spread disease. Although this mechanism is largely associated with the prion protein (PrP) in classical prion diseases, a growing literature indicates that other proteins, including \u03b1-synuclein, rely on a similar disease mechanism. Notably, \u03b1-synuclein misfolds into distinct conformations, or strains, that cause discrete clinical disorders including multiple system atrophy (MSA) and Parkinson's disease (PD). Because the recognized similarities between PrP and \u03b1-synuclein are increasing, this review article draws from research on PrP to identify the host and strain factors that impact disease pathogenesis, predominantly in rodent models, and focuses on key considerations for future research on \u03b1-synuclein prions."
+  },
+  {
+    "pmid": "38503894",
+    "title": "[Clinical characteristics and diagnostics of human spongiform encephalopathies: an update].",
+    "authors": [
+      "Hermann P",
+      "Goebel S",
+      "Zerr I"
+    ],
+    "journal": "Der Nervenarzt",
+    "pubdate": "2024 Apr",
+    "doi": "10.1007/s00115-024-01644-2",
+    "abstract": "Human spongiform encephalopathies are rare transmissible neurodegenerative diseases of the brain and the nervous system that are caused by misfolding of the physiological prion protein into a\u00a0pathological form and its deposition in the central nervous system (CNS). Prion diseases include Creutzfeldt-Jakob disease (CJD, sporadic or familial), Gerstmann-Straussler-Scheinker syndrome (GSS) and fatal familial insomnia (FFI). Prion diseases can be differentiated into three etiological categories: spontaneous (sporadic CJD), inherited (familial CJD, FFI, and GSS) and acquired (variant CJD and iatrogenic CJD). Most cases occur sporadically. Prion diseases can lead to a\u00a0variety of neurological symptoms and always have an inevitably fatal course. Cerebrospinal fluid analysis and magnetic resonance imaging (MRI) play a\u00a0crucial role in the diagnostics of prion diseases and may facilitate an early and reliable clinical diagnosis. A\u00a0causal treatment or specific therapeutic agents are not yet available. In general, a\u00a0palliative therapeutic concept is indicated."
+  },
+  {
+    "pmid": "40550330",
+    "title": "Evidence against efficient spontaneous disassembly of prions into small oligomers.",
+    "authors": [
+      "Shoup D",
+      "Hughson AG",
+      "Race B",
+      "Alam P",
+      "Dulebohn D",
+      "Priola SA",
+      "Caughey B"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pubdate": "2025 Aug",
+    "doi": "10.1016/j.jbc.2025.110411",
+    "abstract": "Infectious prion assemblies must fragment to replicate, spread, and trigger disease. However, the extent to which various types of amyloid fibrils fragment on their own versus being driven by other cellular processes is unclear. In the case of highly infectious, tissue-derived prion (PrPSc) preparations, over 40 years of previous studies have yielded starkly contradictory indications on this question. Many have reported high stability of PrPSc multimers in even strong detergents. However, others using nondisinfecting detergents and size-exclusion chromatography combined with light scattering measurements have described complete spontaneous disassembly into dimeric-tetrameric units. In attempting to replicate the latter experiments, we determined that PrPSc size-exclusion elution behavior was dominated by binding to the column matrix, not particle size. The light scattering behavior of fractions containing PrPSc was dominated by the coelution of detergent micelles similar in size to hypothetical PrPSc dimers-trimers. Furthermore, sedimentation velocity centrifugation and electron microscopy indicated that most detergent-treated PrPSc particles remained larger than 70-mers. When added to live cells that lacked prion protein and were therefore incapable of new PrPSc assembly, most PrPSc remained in the form of large multimers for \u226524 h, confirming substantial stability in a cellular model. Thus, we found no evidence that the much larger assemblies that predominate in brain homogenates or purified PrPSc preparations fragment spontaneously into small oligomers. Moreover, our identification of prion-associated size-exclusion chromatography artifacts reconciles previously disparate reports about prion disassembly."
+  },
+  {
+    "pmid": "35149997",
+    "title": "Phase separation of the mammalian prion protein: Physiological and pathological perspectives.",
+    "authors": [
+      "do Amaral MJ",
+      "Freire MHO",
+      "Almeida MS",
+      "Pinheiro AS",
+      "Cordeiro Y"
+    ],
+    "journal": "Journal of neurochemistry",
+    "pubdate": "2023 Jul",
+    "doi": "10.1111/jnc.15586",
+    "abstract": "Abnormal phase transitions have been implicated in the occurrence of proteinopathies. Disordered proteins with nucleic acidbinding ability drive the formation of reversible micron-sized condensates capable of controlling nucleic acid processing/transport. This mechanism, achieved via liquid-liquid phase separation (LLPS), underlies the formation of long-studied membraneless organelles (e.g., nucleolus) and various transient condensates formed by driver proteins. The prion protein (PrP) is not a classical nucleic acid-binding protein. However, it binds nucleic acids with high affinity, undergoes nucleocytoplasmic shuttling, contains a long intrinsically disordered region rich in glycines and evenly spaced aromatic residues, among other biochemical/biophysical properties of bona fide drivers of phase transitions. Because of this, our group and others have characterized LLPS of recombinant PrP. In vitro phase separation of PrP is modulated by nucleic acid aptamers, and depending on the aptamer conformation, the liquid droplets evolve to solid-like species. Herein, we discuss recent studies and previous evidence supporting PrP phase transitions. We focus on the central role of LLPS related to PrP physiology and pathology, with a special emphasis on the interaction of PrP with different ligands, such as proteins and nucleic acids, which can play a role in prion disease pathogenesis. Finally, we comment on therapeutic strategies directed at the non-functional phase separation that could potentially tackle prion diseases or other protein misfolding disorders."
+  },
+  {
+    "pmid": "37711486",
+    "title": "A Theoretical Framework on the Biology of Prion Diseases.",
+    "authors": [
+      "Ramosa\u00e7o E",
+      "Bajrami N",
+      "Vyshka G"
+    ],
+    "journal": "Acta informatica medica : AIM : journal of the Society for Medical Informatics of Bosnia & Herzegovina : casopis Drustva za medicinsku informatiku BiH",
+    "pubdate": "2023 Jun",
+    "doi": "10.5455/aim.2023.31.141-145",
+    "abstract": "BACKGROUND: Prion diseases or TSE diseases are a group of neurodegenerative disorders that manifest in several forms in humans, such as Kuru disease, Creutzfeldt\u2012Jakob disease (CJD), Gerstmann-Str\u00e4ussler-Scheinker syndrome (GSS) and fatal familial insomnia.\nOBJECTIVE: In this study, we propose a multimodular hypothesis of prion diseases. According to this hypothesis, a prion disease manifests because of the interaction of two genetic modules, such as the PRNP gene module and that of the gene or genes responsible for one or more chaperones, with one or some chemical module on whose structure the products of the genes or genetic modules interact.\nMETHODS: This study presents the perspective that modular thinking can allow us to overcome conceptual obstacles in the understanding and interpretation of prion diseases.\nRESULTS AND DISCUSSION: The structure of the chemical module or modules is directly responsible for the folding or misfolding of the PrPC protein. The etiology of acquired prion diseases is explained based on this hypothesis. Hence, it has been proposed that (g) CJD involves the PRNP gene mutant and one or more mutant genes for one or more chaperone genes. In contrast, sCJD has one or more mutant chaperone genes. When does iCJD occur? Healthy individuals manifest acquired prion disease through contamination when infected with one or more mutant chaperones. The mutant chaperones interact with the prion protein, and PrPC is converted to its isoform PrPSc. In a recent study, there was a case of an individual with CJD after COVID-19 infection.\nCONCLUSION: This case emphasizes the link between neuroinflammation and protein misfolding and provides proof that chemical module formation is a necessary condition for the manifestation of prion diseases."
+  },
+  {
+    "pmid": "38542833",
+    "title": "Fluorimetric Detection of Insulin Misfolding by Probes Derived from Functionalized Fluorene Frameworks.",
+    "authors": [
+      "Sarabia-Vallejo \u00c1",
+      "Molina A",
+      "Mart\u00ednez-Orts M",
+      "D'Onofrio A",
+      "Staderini M",
+      "Bolognesi ML",
+      "Mart\u00edn MA",
+      "Olives AI",
+      "Men\u00e9ndez JC"
+    ],
+    "journal": "Molecules (Basel, Switzerland)",
+    "pubdate": "2024 Mar 07",
+    "doi": "10.3390/molecules29061196",
+    "abstract": "A group of functionalized fluorene derivatives that are structurally similar to the cellular prion protein ligand N,N'-(methylenedi-4,1-phenylene)bis [2-(1-pyrrolidinyl)acetamide] (GN8) have been synthesized. These compounds show remarkable native fluorescence due to the fluorene ring. The substituents introduced at positions 2 and 7 of the fluorene moiety are sufficiently flexible to accommodate the beta-conformational folding that develops in amyloidogenic proteins. Changes in the native fluorescence of these fluorene derivatives provide evidence of transformations in the amyloidogenic aggregation processes of insulin. The increase observed in the fluorescence intensity of the sensors in the presence of native insulin or amyloid aggregates suggest their potential use as fluorescence probes for detecting abnormal conformations; therefore, the compounds can be proposed for use as \"turn-on\" fluorescence sensors. Protein-sensor dissociation constants are in the 5-10 \u03bcM range and an intermolecular charge transfer process between the protein and the sensors can be successfully exploited for the sensitive detection of abnormal insulin conformations. The values obtained for the Stern-Volmer quenching constant for compound 4 as a consequence of the sensor-protein interaction are comparable to those obtained for the reference compound GN8. Fluorene derivatives showed good performance in scavenging reactive oxygen species (ROS), and they show antioxidant capacity according to the FRAP and DPPH assays."
+  },
+  {
+    "pmid": "37894349",
+    "title": "The Multifaceted Functions of Prion Protein (PrP",
+    "authors": [
+      "Abi Nahed R",
+      "Safwan-Zaiter H",
+      "Gemy K",
+      "Lyko C",
+      "Boudaud M",
+      "Desseux M",
+      "Marquette C",
+      "Barjat T",
+      "Alfaidy N",
+      "Benharouga M"
+    ],
+    "journal": "Cancers",
+    "pubdate": "2023 Oct 13",
+    "doi": "10.3390/cancers15204982",
+    "abstract": "The cellular prion protein (PrPC) is a glycoprotein anchored to the cell surface by glycosylphosphatidylinositol (GPI). PrPC is expressed both in the brain and in peripheral tissues. Investigations on PrPC's functions revealed its direct involvement in neurodegenerative and prion diseases, as well as in various physiological processes such as anti-oxidative functions, copper homeostasis, trans-membrane signaling, and cell adhesion. Recent findings have revealed the ectopic expression of PrPC in various cancers including gastric, melanoma, breast, colorectal, pancreatic, as well as rare cancers, where PrPC promotes cellular migration and invasion, tumor growth, and metastasis. Through its downstream signaling, PrPC has also been reported to be involved in resistance to chemotherapy and tumor cell apoptosis. This review summarizes the variance of expression of PrPC in different types of cancers and discusses its roles in their development and progression, as well as its use as a potential target to treat such cancers."
+  },
+  {
+    "pmid": "37855859",
+    "title": "PrP meets alpha-synuclein: Molecular mechanisms and implications for disease.",
+    "authors": [
+      "Vieira TCRG",
+      "Barros CA",
+      "Domingues R",
+      "Outeiro TF"
+    ],
+    "journal": "Journal of neurochemistry",
+    "pubdate": "2024 Aug",
+    "doi": "10.1111/jnc.15992",
+    "abstract": "The discovery of prions has challenged dogmas and has revolutionized our understanding of protein-misfolding diseases. The concept of self-propagation via protein conformational changes, originally discovered for the prion protein (PrP), also applies to other proteins that exhibit similar behavior, such as alpha-synuclein (aSyn), a central player in Parkinson's disease and in other synucleinopathies. aSyn pathology appears to spread from one cell to another during disease progression, and involves the misfolding and aggregation of aSyn. How the transfer of aSyn between cells occurs is still being studied, but one important hypothesis involves receptor-mediated transport. Interestingly, recent studies indicate that the cellular prion protein (PrPC) may play a crucial role in this process. PrPC has been shown to act as a receptor/sensor for protein aggregates in different neurodegenerative disorders, including Alzheimer's disease and amyotrophic lateral sclerosis. Here, we provide a comprehensive overview of the current state of knowledge regarding the interaction between aSyn and PrPC and discuss its role in synucleinopathies. We examine the properties of PrP and aSyn, including their structure, function, and aggregation. Additionally, we discuss the current understanding of PrPC's role as a receptor/sensor for aSyn aggregates and identify remaining unanswered questions in this area of research. Ultimately, we posit that exploring the interaction between aSyn and PrPC may offer potential treatment options for synucleinopathies."
+  }
+]

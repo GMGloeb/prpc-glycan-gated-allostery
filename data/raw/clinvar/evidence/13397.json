@@ -1,0 +1,353 @@
+{
+  "variant_id": "13397",
+  "allele_info": {
+    "chromosome": "20",
+    "position_start": "4686456",
+    "position_stop": "4701588",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "20p13",
+    "dbsnp_rsid": "rs1799990"
+  },
+  "conditions": [
+    {
+      "name": "Spongiform encephalopathy with neuropsychiatric features",
+      "medgen_cui": "C1847650",
+      "omim_id": "606688",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Kuru, susceptibility to",
+      "medgen_cui": "C1855588",
+      "omim_id": "245300",
+      "orphanet_id": "454745",
+      "hpo_terms": []
+    },
+    {
+      "name": "Fatal familial insomnia",
+      "medgen_cui": "C0206042",
+      "omim_id": "600072",
+      "orphanet_id": "466",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gerstmann-Straussler-Scheinker syndrome",
+      "medgen_cui": "C0017495",
+      "omim_id": "137440",
+      "orphanet_id": "356",
+      "hpo_terms": []
+    },
+    {
+      "name": "Huntington disease-like 1",
+      "medgen_cui": "C1864112",
+      "omim_id": "603218",
+      "orphanet_id": "157941",
+      "hpo_terms": []
+    },
+    {
+      "name": "Inherited Creutzfeldt-Jakob disease",
+      "medgen_cui": "C0751254",
+      "omim_id": "123400",
+      "orphanet_id": "454700",
+      "hpo_terms": []
+    },
+    {
+      "name": "not specified",
+      "medgen_cui": "CN169374",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "not provided",
+      "medgen_cui": "C3661900",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Inherited prion disease",
+      "medgen_cui": "C5679775",
+      "omim_id": null,
+      "orphanet_id": "280400",
+      "hpo_terms": []
+    },
+    {
+      "name": "Autism spectrum disorder",
+      "medgen_cui": "C1510586",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": [
+        "HP:0000729"
+      ]
+    },
+    {
+      "name": "Aphasia, primary progressive, susceptibility to",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Prion disease, susceptibility to",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Alzheimer disease, early-onset, susceptibility to",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "PRION DISEASE, SUSCEPTIBILITY TO",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "ALZHEIMER DISEASE, EARLY-ONSET, SUSCEPTIBILITY TO",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "APHASIA, PRIMARY PROGRESSIVE, SUSCEPTIBILITY TO",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": null,
+      "omim_id": "603218",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "AllHighlyPenetrant",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Genetic prion diseases",
+      "medgen_cui": "C0162534",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not Provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not specified",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "10437852",
+    "10581230",
+    "10953203",
+    "11488277",
+    "11506406",
+    "11506411",
+    "11749972",
+    "11840201",
+    "12601712",
+    "12867116",
+    "12891686",
+    "1353341",
+    "14520676",
+    "14562104",
+    "14970845",
+    "15277640",
+    "15539564",
+    "15987701",
+    "16217673",
+    "16315279",
+    "16391566",
+    "16565881",
+    "1677164",
+    "1682813",
+    "1684089",
+    "16969862",
+    "18955686",
+    "1971924",
+    "19923577",
+    "2378641",
+    "2783132",
+    "7908444",
+    "8137139",
+    "9643750",
+    "9748018",
+    "9751723",
+    "9789072"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "OMIM",
+      "classification": "risk factor",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2009-11-19"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "risk factor",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2009-11-19"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "risk factor",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2009-11-19"
+    },
+    {
+      "submitter_name": "Mendelics",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "Mendelics Assertion Criteria 2017",
+      "date_last_evaluated": "2019-05-28"
+    },
+    {
+      "submitter_name": "Fulgent Genetics, Fulgent Genetics",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-07-22"
+    },
+    {
+      "submitter_name": "Diagnostic Laboratory, Department of Genetics, University Medical Center Groningen",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Clinical Genetics, Academic Medical Center",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Gene Friend Way, National Innovation Center",
+      "classification": "Uncertain significance",
+      "curator_notes": "Results in an increased risk of prion disease and long term memory issues (PMID 1677164, PMID 15987701). This gene encodes a protein that is active in the brain and other tissues. In our study, about 10% of patients diagnosed with Autism Spectrum Disorder carry this variant. However, due to high frequency of the variant in the Vietnamese population, the pathogenicity of this variant is uncertain.",
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2023-07-28"
+    },
+    {
+      "submitter_name": "Institute of Human Genetics, University Hospital of Duesseldorf",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Breakthrough Genomics, Breakthrough Genomics",
+      "classification": "Likely benign",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Laboratory of Genetics, Children's Clinical University Hospital Latvia",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2025-02-16"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2026-02-03"
+    },
+    {
+      "submitter_name": "Genetic Services Laboratory, University of Chicago",
+      "classification": "Likely benign",
+      "curator_notes": "Likely benign based on allele frequency in 1000 Genomes Project or ESP global frequency and its presence in a patient with a rare or unrelated disease phenotype. NOT Sanger confirmed.",
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Illumina Laboratory Services, Illumina",
+      "classification": "Benign",
+      "curator_notes": "This variant was observed as part of a predisposition screen in an ostensibly healthy population. A literature search was performed for the gene, cDNA change, and amino acid change (where applicable). Publications were found based on this search. The evidence from the literature, in combination with allele frequency data from public databases where available, was sufficient to rule this variant out of causing disease. Therefore, this variant is classified as benign.",
+      "assertion_criteria": "ICSL Variant Classification Criteria 13 December 2019",
+      "date_last_evaluated": "2017-04-27"
+    },
+    {
+      "submitter_name": "Institute of Human Genetics, University of Leipzig Medical Center",
+      "classification": "Likely benign",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2019-01-01"
+    },
+    {
+      "submitter_name": "Genome Diagnostics Laboratory, Amsterdam University Medical Center",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Clinical Genetics DNA and cytogenetics Diagnostics Lab, Erasmus MC, Erasmus Medical Center",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "GeneDx",
+      "classification": "Benign",
+      "curator_notes": "This variant is associated with the following publications: (PMID: 23399523, 20711061, 12601712, 10360778, 10079068, 23405858, 22669942, 23209282, 24249784, 16897605, 11684342, 22912570, 12660994, 2783132, 26061765, 27910931, 30917570, 31182772, 24340298, 30817871, 19081515, 24620982, 32949544, 8105681)",
+      "assertion_criteria": "GeneDx Variant Classification Process June 2021",
+      "date_last_evaluated": "2018-10-03"
+    },
+    {
+      "submitter_name": "Mayo Clinic Laboratories, Mayo Clinic",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2017-08-21"
+    },
+    {
+      "submitter_name": "ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "ARUP Molecular Germline Variant Investigation Process 2024",
+      "date_last_evaluated": "2025-07-30"
+    },
+    {
+      "submitter_name": "Blueprint Genetics",
+      "classification": "Benign",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-11-28"
+    }
+  ]
+}

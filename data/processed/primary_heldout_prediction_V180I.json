@@ -1,0 +1,13 @@
+{
+  "variant": "V180I_heldout",
+  "frozen_timestamp": "2026-12-01T20:44:30-05:00",
+  "basis": "Preregistered structural prediction from native atlas and core packing geometry prior to running or inspecting V180I MD.",
+  "predicted_directions": {
+    "310K_d_core_heavy_rmsd_A": "increase",
+    "310K_d_beta12_contact_frac": "near_zero_or_mild",
+    "stressK_d_beta12_contact_frac": "decrease",
+    "stressK_d_alpha1_core_dist_A": "increase",
+    "stressK_d_core_heavy_rmsd_A": "increase",
+    "stressK_d_loop23_sasa_bare_A2": "increase"
+  }
+}

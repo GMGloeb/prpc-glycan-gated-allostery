@@ -1,0 +1,468 @@
+{
+  "query_id" : "f77f9783-3cc6-4f1d-8461-12e3322880bf",
+  "result_type" : "entry",
+  "total_count" : 154,
+  "result_set" : [ {
+    "identifier" : "1DWY",
+    "score" : 1.0
+  }, {
+    "identifier" : "1DWZ",
+    "score" : 1.0
+  }, {
+    "identifier" : "1DX0",
+    "score" : 1.0
+  }, {
+    "identifier" : "1DX1",
+    "score" : 1.0
+  }, {
+    "identifier" : "1QLX",
+    "score" : 1.0
+  }, {
+    "identifier" : "1QLZ",
+    "score" : 1.0
+  }, {
+    "identifier" : "1QM0",
+    "score" : 1.0
+  }, {
+    "identifier" : "1QM1",
+    "score" : 1.0
+  }, {
+    "identifier" : "1QM2",
+    "score" : 1.0
+  }, {
+    "identifier" : "1QM3",
+    "score" : 1.0
+  }, {
+    "identifier" : "1XYX",
+    "score" : 1.0
+  }, {
+    "identifier" : "1Y15",
+    "score" : 1.0
+  }, {
+    "identifier" : "1Y16",
+    "score" : 1.0
+  }, {
+    "identifier" : "29BR",
+    "score" : 1.0
+  }, {
+    "identifier" : "2HH0",
+    "score" : 1.0
+  }, {
+    "identifier" : "2K1D",
+    "score" : 1.0
+  }, {
+    "identifier" : "2K5O",
+    "score" : 1.0
+  }, {
+    "identifier" : "2KFM",
+    "score" : 1.0
+  }, {
+    "identifier" : "2KFO",
+    "score" : 1.0
+  }, {
+    "identifier" : "2KKG",
+    "score" : 1.0
+  }, {
+    "identifier" : "2KU5",
+    "score" : 1.0
+  }, {
+    "identifier" : "2KU6",
+    "score" : 1.0
+  }, {
+    "identifier" : "2KUN",
+    "score" : 1.0
+  }, {
+    "identifier" : "2L1D",
+    "score" : 1.0
+  }, {
+    "identifier" : "2L1E",
+    "score" : 1.0
+  }, {
+    "identifier" : "2L1H",
+    "score" : 1.0
+  }, {
+    "identifier" : "2L1K",
+    "score" : 1.0
+  }, {
+    "identifier" : "2L39",
+    "score" : 1.0
+  }, {
+    "identifier" : "2L40",
+    "score" : 1.0
+  }, {
+    "identifier" : "2LBG",
+    "score" : 1.0
+  }, {
+    "identifier" : "2LEJ",
+    "score" : 1.0
+  }, {
+    "identifier" : "2LFT",
+    "score" : 1.0
+  }, {
+    "identifier" : "2LH8",
+    "score" : 1.0
+  }, {
+    "identifier" : "2LSB",
+    "score" : 1.0
+  }, {
+    "identifier" : "2LV1",
+    "score" : 1.0
+  }, {
+    "identifier" : "2M8T",
+    "score" : 1.0
+  }, {
+    "identifier" : "2OL9",
+    "score" : 1.0
+  }, {
+    "identifier" : "3HAF",
+    "score" : 1.0
+  }, {
+    "identifier" : "3HAK",
+    "score" : 1.0
+  }, {
+    "identifier" : "3HEQ",
+    "score" : 1.0
+  }, {
+    "identifier" : "3HER",
+    "score" : 1.0
+  }, {
+    "identifier" : "3HES",
+    "score" : 1.0
+  }, {
+    "identifier" : "3HJ5",
+    "score" : 1.0
+  }, {
+    "identifier" : "3HJX",
+    "score" : 1.0
+  }, {
+    "identifier" : "3MD4",
+    "score" : 1.0
+  }, {
+    "identifier" : "3MD5",
+    "score" : 1.0
+  }, {
+    "identifier" : "4DGI",
+    "score" : 1.0
+  }, {
+    "identifier" : "4H88",
+    "score" : 1.0
+  }, {
+    "identifier" : "4KML",
+    "score" : 1.0
+  }, {
+    "identifier" : "4MA7",
+    "score" : 1.0
+  }, {
+    "identifier" : "4MA8",
+    "score" : 1.0
+  }, {
+    "identifier" : "4N9O",
+    "score" : 1.0
+  }, {
+    "identifier" : "4YX2",
+    "score" : 1.0
+  }, {
+    "identifier" : "4YXL",
+    "score" : 1.0
+  }, {
+    "identifier" : "5L6R",
+    "score" : 1.0
+  }, {
+    "identifier" : "5YJ4",
+    "score" : 1.0
+  }, {
+    "identifier" : "5YJ5",
+    "score" : 1.0
+  }, {
+    "identifier" : "6AQ7",
+    "score" : 1.0
+  }, {
+    "identifier" : "6DU9",
+    "score" : 1.0
+  }, {
+    "identifier" : "6HER",
+    "score" : 1.0
+  }, {
+    "identifier" : "6HHD",
+    "score" : 1.0
+  }, {
+    "identifier" : "6LNI",
+    "score" : 1.0
+  }, {
+    "identifier" : "6SUZ",
+    "score" : 1.0
+  }, {
+    "identifier" : "6SV2",
+    "score" : 1.0
+  }, {
+    "identifier" : "6UUR",
+    "score" : 1.0
+  }, {
+    "identifier" : "7DWV",
+    "score" : 1.0
+  }, {
+    "identifier" : "7FHQ",
+    "score" : 1.0
+  }, {
+    "identifier" : "7RL4",
+    "score" : 1.0
+  }, {
+    "identifier" : "8DJA",
+    "score" : 1.0
+  }, {
+    "identifier" : "8WZX",
+    "score" : 1.0
+  }, {
+    "identifier" : "1AG2",
+    "score" : 0.5
+  }, {
+    "identifier" : "1B10",
+    "score" : 0.5
+  }, {
+    "identifier" : "1E1G",
+    "score" : 0.5
+  }, {
+    "identifier" : "1E1J",
+    "score" : 0.5
+  }, {
+    "identifier" : "1E1P",
+    "score" : 0.5
+  }, {
+    "identifier" : "1E1S",
+    "score" : 0.5
+  }, {
+    "identifier" : "1E1U",
+    "score" : 0.5
+  }, {
+    "identifier" : "1E1W",
+    "score" : 0.5
+  }, {
+    "identifier" : "1FKC",
+    "score" : 0.5
+  }, {
+    "identifier" : "1FO7",
+    "score" : 0.5
+  }, {
+    "identifier" : "1G04",
+    "score" : 0.5
+  }, {
+    "identifier" : "1H0L",
+    "score" : 0.5
+  }, {
+    "identifier" : "1HJM",
+    "score" : 0.5
+  }, {
+    "identifier" : "1HJN",
+    "score" : 0.5
+  }, {
+    "identifier" : "1I4M",
+    "score" : 0.5
+  }, {
+    "identifier" : "1M25",
+    "score" : 0.5
+  }, {
+    "identifier" : "1OEH",
+    "score" : 0.5
+  }, {
+    "identifier" : "1OEI",
+    "score" : 0.5
+  }, {
+    "identifier" : "1S4T",
+    "score" : 0.5
+  }, {
+    "identifier" : "1SKH",
+    "score" : 0.5
+  }, {
+    "identifier" : "1U3M",
+    "score" : 0.5
+  }, {
+    "identifier" : "1U5L",
+    "score" : 0.5
+  }, {
+    "identifier" : "1XU0",
+    "score" : 0.5
+  }, {
+    "identifier" : "1XYJ",
+    "score" : 0.5
+  }, {
+    "identifier" : "1XYQ",
+    "score" : 0.5
+  }, {
+    "identifier" : "1XYU",
+    "score" : 0.5
+  }, {
+    "identifier" : "1XYW",
+    "score" : 0.5
+  }, {
+    "identifier" : "1Y2S",
+    "score" : 0.5
+  }, {
+    "identifier" : "2IV4",
+    "score" : 0.5
+  }, {
+    "identifier" : "2IV5",
+    "score" : 0.5
+  }, {
+    "identifier" : "2IV6",
+    "score" : 0.5
+  }, {
+    "identifier" : "2JOH",
+    "score" : 0.5
+  }, {
+    "identifier" : "2JOM",
+    "score" : 0.5
+  }, {
+    "identifier" : "2KFL",
+    "score" : 0.5
+  }, {
+    "identifier" : "2KTM",
+    "score" : 0.5
+  }, {
+    "identifier" : "2RMV",
+    "score" : 0.5
+  }, {
+    "identifier" : "2RMW",
+    "score" : 0.5
+  }, {
+    "identifier" : "2RSK",
+    "score" : 0.5
+  }, {
+    "identifier" : "2RU7",
+    "score" : 0.5
+  }, {
+    "identifier" : "2W9E",
+    "score" : 0.5
+  }, {
+    "identifier" : "32NH",
+    "score" : 0.5
+  }, {
+    "identifier" : "3FVA",
+    "score" : 0.5
+  }, {
+    "identifier" : "3NHC",
+    "score" : 0.5
+  }, {
+    "identifier" : "3NHD",
+    "score" : 0.5
+  }, {
+    "identifier" : "3NVE",
+    "score" : 0.5
+  }, {
+    "identifier" : "3NVF",
+    "score" : 0.5
+  }, {
+    "identifier" : "3NVG",
+    "score" : 0.5
+  }, {
+    "identifier" : "3NVH",
+    "score" : 0.5
+  }, {
+    "identifier" : "3O79",
+    "score" : 0.5
+  }, {
+    "identifier" : "4E1H",
+    "score" : 0.5
+  }, {
+    "identifier" : "4E1I",
+    "score" : 0.5
+  }, {
+    "identifier" : "4HLS",
+    "score" : 0.5
+  }, {
+    "identifier" : "4HMM",
+    "score" : 0.5
+  }, {
+    "identifier" : "4HMR",
+    "score" : 0.5
+  }, {
+    "identifier" : "4J8R",
+    "score" : 0.5
+  }, {
+    "identifier" : "4YXH",
+    "score" : 0.5
+  }, {
+    "identifier" : "4YXK",
+    "score" : 0.5
+  }, {
+    "identifier" : "6FNV",
+    "score" : 0.5
+  }, {
+    "identifier" : "6PQ5",
+    "score" : 0.5
+  }, {
+    "identifier" : "6PQA",
+    "score" : 0.5
+  }, {
+    "identifier" : "7LNA",
+    "score" : 0.5
+  }, {
+    "identifier" : "7QIG",
+    "score" : 0.5
+  }, {
+    "identifier" : "7RVC",
+    "score" : 0.5
+  }, {
+    "identifier" : "7RVD",
+    "score" : 0.5
+  }, {
+    "identifier" : "7RVE",
+    "score" : 0.5
+  }, {
+    "identifier" : "7RVJ",
+    "score" : 0.5
+  }, {
+    "identifier" : "7RVK",
+    "score" : 0.5
+  }, {
+    "identifier" : "7RVL",
+    "score" : 0.5
+  }, {
+    "identifier" : "7TD6",
+    "score" : 0.5
+  }, {
+    "identifier" : "7UMQ",
+    "score" : 0.5
+  }, {
+    "identifier" : "7UN5",
+    "score" : 0.5
+  }, {
+    "identifier" : "7YAT",
+    "score" : 0.5
+  }, {
+    "identifier" : "8A00",
+    "score" : 0.5
+  }, {
+    "identifier" : "8EFU",
+    "score" : 0.5
+  }, {
+    "identifier" : "9LUX",
+    "score" : 0.5
+  }, {
+    "identifier" : "9U0V",
+    "score" : 0.5
+  }, {
+    "identifier" : "9U0W",
+    "score" : 0.5
+  }, {
+    "identifier" : "9U0X",
+    "score" : 0.5
+  }, {
+    "identifier" : "9U0Y",
+    "score" : 0.5
+  }, {
+    "identifier" : "9U0Z",
+    "score" : 0.5
+  }, {
+    "identifier" : "9U10",
+    "score" : 0.5
+  }, {
+    "identifier" : "9U11",
+    "score" : 0.5
+  }, {
+    "identifier" : "9U12",
+    "score" : 0.5
+  }, {
+    "identifier" : "9U13",
+    "score" : 0.5
+  } ]
+}

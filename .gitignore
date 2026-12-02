@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.out
+manuscript/*.toc
+manuscript/*.xdv
+data/processed/md_trajs/*.dcd
+data/processed/md_trajs/_prep_*.pdb
+data/processed/md_trajs/run_04.log
+data/raw/pdb/mmcif/*.cif.gz

@@ -1,0 +1,304 @@
+{
+  "hitCount": 1,
+  "nextCursorMark": "",
+  "results": [
+    {
+      "id": "36892160",
+      "source": "MED",
+      "pmid": "36892160",
+      "pmcid": "PMC10012922",
+      "fullTextIdList": {
+        "fullTextId": [
+          "PMC10012922"
+        ]
+      },
+      "doi": "10.1080/19336896.2023.2186674",
+      "title": "Insight into the conserved structural dynamics of the C-terminus of mammal PrPC identifies structural core and possible structural role of pharmacological chaperones.",
+      "authorString": "Soto P, Gloeb GM, Tsuchida KA, Charles AA, Greenwood NM, Hendrickson H.",
+      "authorList": {
+        "author": [
+          {
+            "fullName": "Soto P",
+            "lastName": "Soto",
+            "firstName": "Patricia",
+            "initials": "P",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0000-0002-3255-9226"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Physics department, Creighton University, Omaha, NE, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Gloeb GM",
+            "lastName": "Gloeb",
+            "firstName": "Garrett M",
+            "initials": "GM",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0003-1910-9540"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Chemistry department, Creighton University, Omaha, NE, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Tsuchida KA",
+            "lastName": "Tsuchida",
+            "firstName": "Kaitlin A",
+            "initials": "KA",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Physics department, Creighton University, Omaha, NE, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Charles AA",
+            "lastName": "Charles",
+            "firstName": "Austin A",
+            "initials": "AA",
+            "authorId": {
+              "type": "ORCID",
+              "value": "0009-0003-9018-3196"
+            },
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Chemistry department, Creighton University, Omaha, NE, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Greenwood NM",
+            "lastName": "Greenwood",
+            "firstName": "Noah M",
+            "initials": "NM",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Physics department, Creighton University, Omaha, NE, USA."
+                }
+              ]
+            }
+          },
+          {
+            "fullName": "Hendrickson H",
+            "lastName": "Hendrickson",
+            "firstName": "Heidi",
+            "initials": "H",
+            "authorAffiliationDetailsList": {
+              "authorAffiliation": [
+                {
+                  "affiliation": "Chemistry department, Lafayette College, Easton, PA, USA."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "authorIdList": {
+        "authorId": [
+          {
+            "type": "ORCID",
+            "value": "0000-0002-3255-9226"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0003-1910-9540"
+          },
+          {
+            "type": "ORCID",
+            "value": "0009-0003-9018-3196"
+          }
+        ]
+      },
+      "dataLinksTagsList": {
+        "dataLinkstag": [
+          "supporting_data"
+        ]
+      },
+      "journalInfo": {
+        "issue": "1",
+        "volume": "17",
+        "journalIssueId": 3483018,
+        "dateOfPublication": "2023 Dec",
+        "monthOfPublication": 12,
+        "yearOfPublication": 2023,
+        "journal": {
+          "medlineAbbreviation": "Prion",
+          "title": "Prion",
+          "essn": "1933-690X",
+          "issn": "1933-6896",
+          "nlmid": "101472305",
+          "isoabbreviation": "Prion"
+        },
+        "printPublicationDate": "2023-12-01"
+      },
+      "pubYear": "2023",
+      "pageInfo": "55-66",
+      "abstractText": "Misfolding of the prion protein is central to prion disease aetiology. Although understanding the dynamics of the native fold helps to decipher the conformational conversion mechanism, a complete depiction of distal but coupled prion protein sites common across species is lacking. To fill this gap, we used normal mode analysis and network analysis to examine a collection of prion protein structures deposited on the protein data bank. Our study identified a core of conserved residues that sustains the connectivity across the C-terminus of the prion protein. We propose how a well-characterized pharmacological chaperone may stabilize the fold. Also, we provide insight into the effect on the native fold of initial misfolding pathways identified by others using kinetics studies.",
+      "affiliation": "Physics department, Creighton University, Omaha, NE, USA.",
+      "publicationStatus": "ppublish",
+      "language": "eng",
+      "pubModel": "Print",
+      "pubTypeList": {
+        "pubType": [
+          "article-commentary",
+          "Research Support, Non-U.S. Gov't",
+          "Journal Article",
+          "Research Support, N.I.H., Extramural"
+        ]
+      },
+      "grantsList": {
+        "grant": [
+          {
+            "agency": "NIGMS NIH HHS",
+            "acronym": "GM",
+            "grantId": "P20 GM103427",
+            "orderIn": 0
+          },
+          {
+            "agency": "National Institutes of Health",
+            "orderIn": 0
+          },
+          {
+            "agency": "Creighton University",
+            "orderIn": 0
+          }
+        ]
+      },
+      "meshHeadingList": {
+        "meshHeading": [
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Animals"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Mammals"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Prion Diseases"
+          },
+          {
+            "majorTopic_YN": "N",
+            "descriptorName": "Protein Folding"
+          },
+          {
+            "majorTopic_YN": "Y",
+            "descriptorName": "Prion Proteins",
+            "meshQualifierList": {
+              "meshQualifier": [
+                {
+                  "majorTopic_YN": "N",
+                  "abbreviation": "CH",
+                  "qualifierName": "chemistry"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "keywordList": {
+        "keyword": [
+          "prion protein",
+          "Normal Mode Analysis",
+          "Network Analysis",
+          "Structural Dynamics",
+          "Collective Motions"
+        ]
+      },
+      "chemicalList": {
+        "chemical": [
+          {
+            "name": "Prion Proteins",
+            "registryNumber": "0"
+          }
+        ]
+      },
+      "subsetList": {
+        "subset": [
+          {
+            "code": "IM",
+            "name": "Index Medicus"
+          }
+        ]
+      },
+      "fullTextUrlList": {
+        "fullTextUrl": [
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "doi",
+            "site": "Unpaywall",
+            "url": "https://doi.org/10.1080/19336896.2023.2186674"
+          },
+          {
+            "availability": "Subscription required",
+            "availabilityCode": "S",
+            "documentStyle": "doi",
+            "site": "DOI",
+            "url": "https://doi.org/10.1080/19336896.2023.2186674"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "html",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10012922"
+          },
+          {
+            "availability": "Open access",
+            "availabilityCode": "OA",
+            "documentStyle": "pdf",
+            "site": "Europe_PMC",
+            "url": "https://europepmc.org/articles/PMC10012922?pdf=render"
+          }
+        ]
+      },
+      "isOpenAccess": "Y",
+      "inEPMC": "Y",
+      "inPMC": "Y",
+      "citedByCount": 2,
+      "hasReferences": "Y",
+      "hasTextMinedTerms": "Y",
+      "hasDbCrossReferences": "N",
+      "hasPDF": "Y",
+      "hasBook": "N",
+      "hasSuppl": "Y",
+      "hasLabsLinks": "Y",
+      "hasData": "Y",
+      "license": "cc by-nc",
+      "authMan": "N",
+      "epmcAuthMan": "N",
+      "nihAuthMan": "N",
+      "hasTMAccessionNumbers": "Y",
+      "tmAccessionTypeList": {
+        "accessionType": [
+          "pdb"
+        ]
+      },
+      "dateOfCompletion": "2023-04-06",
+      "dateOfCreation": "2023-03-09",
+      "dateOfRevision": "2026-04-06",
+      "firstPublicationDate": "2023-12-01",
+      "firstIndexDate": "2023-03-10",
+      "fullTextReceivedDate": "2025-02-04",
+      "hasEvaluations": "N"
+    }
+  ]
+}

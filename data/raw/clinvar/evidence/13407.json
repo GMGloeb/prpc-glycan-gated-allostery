@@ -1,0 +1,83 @@
+{
+  "variant_id": "13407",
+  "allele_info": {
+    "chromosome": "20",
+    "position_start": "4686456",
+    "position_stop": "4701588",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "20p13",
+    "dbsnp_rsid": "rs74315411"
+  },
+  "conditions": [
+    {
+      "name": "not provided",
+      "medgen_cui": "C3661900",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Huntington disease-like 1",
+      "medgen_cui": "C1864112",
+      "omim_id": "603218",
+      "orphanet_id": "157941",
+      "hpo_terms": []
+    },
+    {
+      "name": "Spongiform encephalopathy with neuropsychiatric features",
+      "medgen_cui": "C1847650",
+      "omim_id": "606688",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "SPONGIFORM ENCEPHALOPATHY WITH NEUROPSYCHIATRIC FEATURES",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": "C1864112",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "10079068",
+    "10631141",
+    "15558291",
+    "23527023",
+    "26713717",
+    "33731477",
+    "9266722"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "1997-08-01"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Pathogenic",
+      "curator_notes": "This sequence change replaces threonine, which is neutral and polar, with alanine, which is neutral and non-polar, at codon 183 of the PRNP protein (p.Thr183Ala). This variant is not present in population databases (gnomAD no frequency). This missense change has been observed in individuals with dementia (PMID: 9266722, 10631141, 15558291). It has also been observed to segregate with disease in related individuals. ClinVar contains an entry for this variant (Variation ID: 13407). Advanced modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) performed at Invitae indicates that this missense variant is not expected to disrupt PRNP protein function with a negative predictive value of 80%. Experimental studies have shown that this missense change affects PRNP function (PMID: 10079068, 23527023, 26713717, 33731477). For these reasons, this variant has been classified as Pathogenic.",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2023-11-02"
+    },
+    {
+      "submitter_name": "Dasa",
+      "classification": "Pathogenic",
+      "curator_notes": "NM_000311.5(PRNP):c.547A>G (p.Thr183Ala) is a missense variant that results in the substitution of threonine with alanine. Segregation evidence has been reported in affected families. Functional evidence supports a deleterious effect on the gene or gene product (PMID: 10079068; PMID: 23527023; PMID: 26713717; PMID: 33731477; PMID: 9266722). This variant has been recurrently observed in individuals with related phenotype (PMID: 10079068; PMID: 23527023; PMID: 26713717; PMID: 33731477; PMID: 9266722). Multiple computational predictions support a deleterious effect on the gene or gene product. The variant is present at low frequency in population datasets. Based on the available data, this variant is classified as pathogenic.",
+      "assertion_criteria": "DASA Assertion Criteria",
+      "date_last_evaluated": "2025-07-07"
+    }
+  ]
+}

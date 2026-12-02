@@ -1,0 +1,1 @@
+PubChem Citation Guidelines & PUG-REST: https://pubchem.ncbi.nlm.nih.gov/docs/citation-guidelines and https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest (notified 2026-12-02T01:23:34Z)

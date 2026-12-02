@@ -1,0 +1,8 @@
+condition,d_beta12_contact_frac,d_alpha1_core_dist_A,d_core_heavy_rmsd_A,d_loop23_sasa_bare_A2,d_loop23_sasa_shielded_A2,d_res183_y162_dist_A
+WT_1QLZ,0.0,0.0,0.0,0.0,0.0,0.0
+T183A_modeled,-0.256,0.003,0.522,1.87,1.87,3.481
+T183S_modeled,-0.042,0.894,0.629,-0.99,-0.99,1.226
+N181Q_modeled,-0.097,1.011,0.116,-1.29,-1.29,-0.008
+N197Q_modeled,-0.056,0.593,0.012,-1.15,-1.15,-0.069
+WT_Glyc_N181_N197,-0.057,1.064,-0.025,-1.16,-13.97,-0.27
+WT_Glyc_N181_only,-0.008,1.634,0.049,0.46,-0.98,-0.161

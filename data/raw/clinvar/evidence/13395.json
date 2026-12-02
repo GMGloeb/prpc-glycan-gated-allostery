@@ -1,0 +1,188 @@
+{
+  "variant_id": "13395",
+  "allele_info": {
+    "chromosome": "20",
+    "position_start": "4686456",
+    "position_stop": "4701588",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "20p13",
+    "dbsnp_rsid": "rs74315401"
+  },
+  "conditions": [
+    {
+      "name": "PRNP-related disorder",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "not provided",
+      "medgen_cui": "C3661900",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Spongiform encephalopathy with neuropsychiatric features",
+      "medgen_cui": "C1847650",
+      "omim_id": "606688",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Huntington disease-like 1",
+      "medgen_cui": "C1864112",
+      "omim_id": "603218",
+      "orphanet_id": "157941",
+      "hpo_terms": []
+    },
+    {
+      "name": "Inherited Creutzfeldt-Jakob disease",
+      "medgen_cui": "C0751254",
+      "omim_id": "123400",
+      "orphanet_id": "454700",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gerstmann-Straussler-Scheinker syndrome",
+      "medgen_cui": "C0017495",
+      "omim_id": "137440",
+      "orphanet_id": "356",
+      "hpo_terms": []
+    },
+    {
+      "name": "GERSTMANN-STRAUSSLER DISEASE",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": null,
+      "omim_id": "123400",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "PRNP-related disorders",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "11967261",
+    "12172394",
+    "13171903",
+    "15967879",
+    "16380907",
+    "1672296",
+    "1674033",
+    "17666888",
+    "19696976",
+    "20301407",
+    "2180366",
+    "2190844",
+    "22097954",
+    "23668481",
+    "2564168",
+    "2572450",
+    "2783132",
+    "29887139",
+    "7902971",
+    "8698234",
+    "9653185"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2002-07-05"
+    },
+    {
+      "submitter_name": "Mendelics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "Mendelics Assertion Criteria 2019",
+      "date_last_evaluated": "2022-05-04"
+    },
+    {
+      "submitter_name": "Institute of Human Genetics Munich, TUM University Hospital",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "Classification criteria August 2017",
+      "date_last_evaluated": "2024-04-16"
+    },
+    {
+      "submitter_name": "Dasa",
+      "classification": "Pathogenic",
+      "curator_notes": "The c.305C>T;p.(Pro102Leu) missense variant has been observed in affected individual(s) and ClinVar contains an entry for this variant (ClinVar ID: 13395; OMIM: 176640.0002; PMID: 1672296; 2564168; 2572450; 2564168; 19696976; 22097954) - PS4.This variant is not present in population databases (rs74315401, gnomAD; ABraOM no frequency - http://abraom.ib.usp.br/) - PM2. The variant was assumed de novo, but without confirmation of paternity and maternity (PMID: 22097954) - PM6. The variant co-segregated with disease in multiple affected family members (PMID: 1672296; 2564168; 2572450) - PP1_strong. Multiple lines of computational evidence support a deleterious effect on the gene or gene product - PP3. In summary, the currently available evidence indicates that the variant is pathogenic.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2022-01-05"
+    },
+    {
+      "submitter_name": "3billion",
+      "classification": "Pathogenic",
+      "curator_notes": "The variant is observed at an extremely low frequency in the gnomAD v4.1.0 dataset (total allele frequency: <0.001%). Predicted Consequence/Location: Missense variant. Missense changes are a common disease-causing mechanism. Functional studies provide strong evidence of the variant having a damaging effect on the gene or gene product (PMID: 11967261, 8698234). In silico tool predictions suggest damaging effect of the variant on gene or gene product [REVEL: 0.93 (>=0.6, sensitivity 0.68 and specificity 0.92)]. The same nucleotide change resulting in the same amino acid change has been previously reported as pathogenic/likely pathogenic with strong evidence (ClinVar ID: VCV000013395 / PMID: 2564168 / 3billion dataset). The variant has been previously reported as assumed (i.e. paternity and maternity not confirmed) de novo in at least one similarly affected unrelated individual (PMID: 22097954). The variant has been reported to co-segregate with the disease in at least 3 similarly affected relatives/individuals in the same family or similarly affected unrelated families (PMID: 2564168).Therefore, this variant is classified as Pathogenic according to the recommendation of ACMG/AMP guideline.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2025-04-17"
+    },
+    {
+      "submitter_name": "CeGaT Center for Human Genetics Tuebingen",
+      "classification": "Pathogenic",
+      "curator_notes": "PRNP: PM6:Strong, PP1:Strong, PS3, PS4, PM2",
+      "assertion_criteria": "CeGaT Center For Human Genetics Tuebingen Variant Classification Criteria Version 2",
+      "date_last_evaluated": "2025-06-01"
+    },
+    {
+      "submitter_name": "Clinical Genetics and Genomics, Karolinska University Hospital",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2015-10-12"
+    },
+    {
+      "submitter_name": "Molecular Medicine for Neurodegenerative and Neuromuscular Diseases Unit, IRCCS Fondazione Stella Maris",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-01-04"
+    },
+    {
+      "submitter_name": "Genetic Services Laboratory, University of Chicago",
+      "classification": "Pathogenic",
+      "curator_notes": "DNA sequence analysis of the PRNP gene demonstrated a sequence change, c.305C>T, in exon 2 that results in an amino acid change, p.Pro102Leu. This sequence change is absent from the gnomAD general population database. This sequence change has been previously described in individuals and families with Gerstmann-Straussler disease (PMIDs: 2564168, 2572450, 2783132, 19696976). The p.Pro102Leu change affects a highly conserved amino acid residue of the PRNP protein. The p.Pro102Leu variant appears to be deleterious using several in-silico pathogenicity prediction tools (SIFT, PolyPhen2, REVEL). Functional studies demonstrate cell lines with p.Pro102Leu result in decreased expression of normal prion protein and accumulation of abnormal prion protein on the cell surface (PMID: 11967261). Transgenic mice with p.Pro102Leu develop neurodegeneration (PMID: 8698234). These collective evidences indicate that this sequence change is pathogenic.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-02-26"
+    },
+    {
+      "submitter_name": "GeneReviews",
+      "classification": "not provided",
+      "curator_notes": "Associated with Gerstmann-Straussler-Scheinker syndrome phenotype. One of the five most common variants that account for 85% of genetic prion disease.",
+      "assertion_criteria": "no classification provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Pathogenic",
+      "curator_notes": "This sequence change replaces proline, which is neutral and non-polar, with leucine, which is neutral and non-polar, at codon 102 of the PRNP protein (p.Pro102Leu). This variant is not present in population databases (gnomAD no frequency). This missense change has been observed in individual(s) with Gerstmann-Str\u00e4ussler-Scheinker (GSS) syndrome (PMID: 2564168, 19696976, 22097954). In at least one individual the variant was observed to be de novo. It has also been observed to segregate with disease in related individuals. ClinVar contains an entry for this variant (Variation ID: 13395). Invitae Evidence Modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) indicates that this missense variant is not expected to disrupt PRNP protein function with a negative predictive value of 80%. Experimental studies have shown that this missense change affects PRNP function (PMID: 8698234). For these reasons, this variant has been classified as Pathogenic.",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2024-09-21"
+    },
+    {
+      "submitter_name": "Blueprint Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2019-01-31"
+    }
+  ]
+}

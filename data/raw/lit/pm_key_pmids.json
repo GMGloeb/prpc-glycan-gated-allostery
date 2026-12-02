@@ -1,0 +1,163 @@
+[
+  {
+    "pmid": "42054361",
+    "title": "Exploring PrP",
+    "authors": [
+      "Sabzehei S",
+      "Rigoli M",
+      "Cacheiro R",
+      "D\u00edaz-Arias I",
+      "Era\u00f1a H",
+      "Lago RP",
+      "Guerra A",
+      "Rezaei H",
+      "Castilla J",
+      "Biasini E",
+      "S\u00e1nchez-Pedregal VM",
+      "Mart\u00edn-Pastor M",
+      "Requena JR"
+    ],
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "pubdate": "2026 May 05",
+    "doi": "10.1073/pnas.2529837123",
+    "abstract": "It might have been believed that elucidation of the atomistic structure of PrPSc would lead to an immediate understanding of the mechanism of prion propagation. However, PrPSc, now known to be a \"simple\" amyloid, can only template a previously unfolded polypeptide chain. Therefore, PrPSc can easily template the disordered ~90-120 domain of an incoming PrPC molecule, but not its ~121-231 folded domain (FD). The FD needs to accommodate into the ~121-230 PrPSc surface, an inert \"procrustean bed\". Thus, a mechanism for concerted unfolding/refolding of the FD must exist, with FD unfolding as a key element. To explore how this might happen, we performed thermal unfolding of recombinant bank vole PrPC(90-231), a universal PrPSc propagator, tracking changes at the residue level with solution NMR to pinpoint early unfolding propensity. Our data suggest that a key early event is the destabilization of the short \u03b21-\u03b22 assembly and that the segment contiguous to the disordered tail, ~121-140, encompassing \u03b21 and its adjacent coils, is the most likely region to unfold first. Spectroscopic data obtained at higher temperatures suggest that portions of alpha helix \u03b12 are likely the last elements of the FD to unfold and refold into the PrPSc conformation. Molecular Dynamics simulations assisted the interpretation of these changes and suggest separation of \u03b11 from the rest of the FD ensemble. Our data provide a conceivable timeline of the early events in PrPSc-assisted conversion of PrPC and should serve as a starting framework to develop a future atomistic model of PrPSc propagation."
+  },
+  {
+    "pmid": "41045215",
+    "title": "Structure and Dynamics of the Misfolding Intermediate in the Pathogenic T183A Prion Protein Mutant.",
+    "authors": [
+      "Biancaniello C",
+      "Emendato A",
+      "De Simone A"
+    ],
+    "journal": "Journal of chemical theory and computation",
+    "pubdate": "2025 Oct 14",
+    "doi": "10.1021/acs.jctc.5c00742",
+    "abstract": "Characterizing high-energy conformations in protein molecules is crucial to delineate the nature of dynamic processes that underlie biological activity, as these elusive species often play critical roles in fundamental mechanisms of the cell, such as enzyme catalysis or protein folding and aggregation, among many others. In this context, the integration of molecular simulations with experimental biophysics represents a powerful strategy to delineate complex conformational landscapes, enabling the study of transient conformations at atomic resolution. Here, we characterized intermediate states along the misfolding pathway of the human prion protein (PrP) variant T183A, which is associated with familial Creutzfeldt-Jakob disease. Using replica-averaged molecular dynamics simulations, restrained with nuclear magnetic resonance chemical shifts, we obtained structural ensembles showing enhanced conformational heterogeneity for the T183A variant compared with the WT protein. The mutant ensemble was found to populate partially misfolded states characterized by disruption of the \u03b2-sheet and local unfolding of key helical regions of the protein. Additionally, dynamic cross-correlation analyses evidenced significant loss of cooperative fluctuations across secondary structure elements, delineating how structural destabilization in the T183A variant leads to the insurgence of misfolding intermediates. Collectively, these findings provide critical insights into the underlying mechanisms of T183A-induced PrP misfolding and its consequent aggregation into amyloid fibrils."
+  },
+  {
+    "pmid": "37507020",
+    "title": "N-glycosylation is a potent regulator of prion protein neurotoxicity.",
+    "authors": [
+      "Schilling KM",
+      "Jorwal P",
+      "Ubilla-Rodriguez NC",
+      "Assafa TE",
+      "Gatdula JRP",
+      "Vultaggio JS",
+      "Harris DA",
+      "Millhauser GL"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pubdate": "2023 Sep",
+    "doi": "10.1016/j.jbc.2023.105101",
+    "abstract": "The C-terminal domain of the cellular prion protein (PrPC) contains two N-linked glycosylation sites, the occupancy of which impacts disease pathology. In this study, we demonstrate that glycans at these sites are required to maintain an intramolecular interaction with the N-terminal domain, mediated through a previously identified copper-histidine tether, which suppresses the neurotoxic activity of PrPC. NMR and electron paramagnetic resonance spectroscopy demonstrate that the glycans refine the structure of the protein's interdomain interaction. Using whole-cell patch-clamp electrophysiology, we further show that cultured cells expressing PrP molecules with mutated glycosylation sites display large, spontaneous inward currents, a correlate of PrP-induced neurotoxicity. Our findings establish a structural basis for the role of N-linked glycans in maintaining a nontoxic, physiological fold of PrPC."
+  },
+  {
+    "pmid": "32728168",
+    "title": "Structural effects of the highly protective V127 polymorphism on human prion protein.",
+    "authors": [
+      "Hosszu LLP",
+      "Conners R",
+      "Sangar D",
+      "Batchelor M",
+      "Sawyer EB",
+      "Fisher S",
+      "Cliff MJ",
+      "Hounslow AM",
+      "McAuley K",
+      "Leo Brady R",
+      "Jackson GS",
+      "Bieschke J",
+      "Waltho JP",
+      "Collinge J"
+    ],
+    "journal": "Communications biology",
+    "pubdate": "2020 Jul 29",
+    "doi": "10.1038/s42003-020-01126-6",
+    "abstract": "Prion diseases, a group of incurable, lethal neurodegenerative disorders of mammals including humans, are caused by prions, assemblies of misfolded host prion protein (PrP). A single point mutation (G127V) in human PrP prevents prion disease, however the structural basis for its protective effect remains unknown. Here we show that the mutation alters and constrains the PrP backbone conformation preceding the PrP \u03b2-sheet, stabilising PrP dimer interactions by increasing intermolecular hydrogen bonding. It also markedly changes the solution dynamics of the \u03b22-\u03b12 loop, a region of PrP structure implicated in prion transmission and cross-species susceptibility. Both of these structural changes may affect access to protein conformers susceptible to prion formation and explain its profound effect on prion disease."
+  },
+  {
+    "pmid": "34433091",
+    "title": "High-resolution structure and strain comparison of infectious mammalian prions.",
+    "authors": [
+      "Kraus A",
+      "Hoyt F",
+      "Schwartz CL",
+      "Hansen B",
+      "Artikis E",
+      "Hughson AG",
+      "Raymond GJ",
+      "Race B",
+      "Baron GS",
+      "Caughey B"
+    ],
+    "journal": "Molecular cell",
+    "pubdate": "2021 Nov 04",
+    "doi": "10.1016/j.molcel.2021.08.011",
+    "abstract": "Within the extensive range of self-propagating pathologic protein aggregates of mammals, prions are the most clearly infectious (e.g., \u223c109 lethal doses per milligram). The structures of such lethal assemblies of PrP molecules have been poorly understood. Here we report a near-atomic core structure of a brain-derived, fully infectious prion (263K strain). Cryo-electron microscopy showed amyloid fibrils assembled with parallel in-register intermolecular \u03b2 sheets. Each monomer provides one rung of the ordered fibril core, with N-linked glycans and glycolipid anchors projecting outward. Thus, single monomers form the templating surface for incoming monomers at fibril ends, where prion growth occurs. Comparison to another prion strain (aRML) revealed major differences in fibril morphology but, like 263K, an asymmetric fibril cross-section without paired protofilaments. These findings provide structural insights into prion propagation, strains, species barriers, and membrane pathogenesis. This structure also helps frame considerations of factors influencing the relative transmissibility of other pathologic amyloids."
+  },
+  {
+    "pmid": "35819518",
+    "title": "Cryo-EM structures of prion protein filaments from Gerstmann-Str\u00e4ussler-Scheinker disease.",
+    "authors": [
+      "Hallinan GI",
+      "Ozcan KA",
+      "Hoq MR",
+      "Cracco L",
+      "Vago FS",
+      "Bharath SR",
+      "Li D",
+      "Jacobsen M",
+      "Doud EH",
+      "Mosley AL",
+      "Fernandez A",
+      "Garringer HJ",
+      "Jiang W",
+      "Ghetti B",
+      "Vidal R"
+    ],
+    "journal": "Acta neuropathologica",
+    "pubdate": "2022 Sep",
+    "doi": "10.1007/s00401-022-02461-0",
+    "abstract": "Prion protein (PrP) aggregation and formation of PrP amyloid (APrP) are central events in the pathogenesis of prion diseases. In the dominantly inherited prion protein amyloidosis known as Gerstmann-Str\u00e4ussler-Scheinker (GSS) disease, plaques made of PrP amyloid are present throughout the brain. The c.593t\u2009>\u2009c mutation in the prion protein gene (PRNP) results in a phenylalanine to serine amino acid substitution at PrP residue 198 (F198S) and causes the most severe amyloidosis among GSS variants. It has been shown that neurodegeneration in this disease is associated with the presence of extracellular APrP plaques and neuronal intracytoplasmic Tau inclusions, that have been shown to contain paired helical filaments identical to those found in Alzheimer disease. Using cryogenic electron microscopy (cryo-EM), we determined for the first time the structures of filaments of human APrP, isolated post-mortem from the brain of two symptomatic PRNP F198S mutation carriers. We report that in GSS (F198S) APrP filaments are composed of dimeric, trimeric and tetrameric left-handed protofilaments with their protomers sharing a common protein fold. The protomers in the cross-\u03b2 spines consist of 62 amino acids and span from glycine 80 to phenylalanine 141, adopting a previously unseen spiral fold with a thicker outer layer and a thinner inner layer. Each protomer comprises nine short \u03b2-strands, with the \u03b21 and \u03b28 strands, as well as the \u03b24 and \u03b29 strands, forming a steric zipper. The data obtained by cryo-EM provide insights into the structural complexity of the PrP filament in a dominantly inherited human PrP amyloidosis. The novel findings highlight the urgency of extending our knowledge of the filaments' structures that may underlie distinct clinical and pathologic phenotypes of human neurodegenerative diseases."
+  },
+  {
+    "pmid": "41340161",
+    "title": "Spontaneous generation of diverse recombinant prion strains: sulfated glycan cofactors facilitate strain emergence but do not determine specific strain properties.",
+    "authors": [
+      "Lorenzo NL",
+      "Era\u00f1a H",
+      "Vidal E",
+      "Charco JM",
+      "Parga L",
+      "D\u00edaz-Dom\u00ednguez CM",
+      "Veiga S",
+      "Bravo S",
+      "Giler S",
+      "Geijo M",
+      "Requena JR",
+      "Castilla J"
+    ],
+    "journal": "Acta neuropathologica communications",
+    "pubdate": "2025 Dec 03",
+    "doi": "10.1186/s40478-025-02175-w",
+    "abstract": "Significant advances over the last two decades in the study of in vitro prion formation and propagation have revealed that distinct cofactors can facilitate or induce spontaneous prion misfolding. This, in turn, has raised important questions about the role of cofactors and their potential significance in vivo in prion diseases. Key questions include whether cofactors are necessary for prion infectivity or whether they might play a crucial role in determining strain features without being essential for infection. Grounded in previous work that showed that polyanions such as RNA or dextran sulfate facilitate spontaneous prion misfolding in vitro, we have addressed whether other chemically similar cofactors could expand the diversity of PrPSc conformers and whether these would exhibit distinctive strain features. Using the Protein Misfolding Shaking Amplification (PMSA) and three different polyanionic cofactors (heparin, chondroitin sulfate and pentosan polysulfate), we obtained and characterized a total of nine conformers and compared them to previously generated strains obtained with dextran sulfate. All nine conformers proved infectious in transgenic mice, generating distinct prion strains and suggesting that different cofactors can indeed drive the formation of distinct conformers. However, the observed variations within conformers generated with the same cofactor indicate a degree of structural flexibility, likely resulting in related but distinguishable groups of conformers. Our study demonstrates that sulfated glycans not only facilitate in vitro spontaneous PrPSc generation but also enable the emergence of multiple distinct prion strains, providing insights into the molecular mechanisms underlying strain diversity and their potential relevance to spontaneous prion diseases."
+  },
+  {
+    "pmid": "39326869",
+    "title": "Cellular Prion Protein Conformational Shift after Liquid-Liquid Phase Separation Regulated by a Polymeric Antagonist and Mutations.",
+    "authors": [
+      "Liu Y",
+      "Tuttle MD",
+      "Kostylev MA",
+      "Roseman GP",
+      "Zilm KW",
+      "Strittmatter SM"
+    ],
+    "journal": "Journal of the American Chemical Society",
+    "pubdate": "2024 Oct 09",
+    "doi": "10.1021/jacs.4c10590",
+    "abstract": "Liquid-liquid phase separation (LLPS) of intrinsically disordered proteins has been associated with neurodegenerative diseases, although direct mechanisms are poorly defined. Here, we report on a maturation process for the cellular prion protein (PrPC) that involves a conformational change after LLPS and is regulated by mutations and poly(4-styrenesulfonic acid-co-maleic acid) (PSCMA), a molecule that has been reported to rescue Alzheimer's disease-related cognitive deficits by antagonizing the interaction between PrPC and amyloid-\u03b2 oligomers (A\u03b2o). We show that PSCMA can induce reentrant LLPS of PrPC and lower the saturation concentration (Csat) of PrPC by 100-fold. Regardless of the induction method, PrPC molecules subsequently undergo a maturation process to restrict molecular motion in a more solid-like state. The PSCMA-induced LLPS of PrPC stabilizes the intermediate LLPS conformational state detected by NMR, though the final matured \u03b2-sheet-rich state of PrPC is indistinguishable between induction conditions. The disease-associated E200 K mutation of PrPC also accelerates maturation. This post-LLPS shift in protein conformation and dynamics is a possible mechanism of LLPS-induced neurodegeneration."
+  }
+]

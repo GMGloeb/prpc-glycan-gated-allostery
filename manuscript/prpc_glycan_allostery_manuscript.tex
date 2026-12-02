@@ -1,0 +1,262 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{placeins}
+\usepackage[hidelinks]{hyperref}
+
+\DeclareFontFamily{T1}{lmtt}{}
+\DeclareFontShape{T1}{lmtt}{m}{n}{<-9.5> ec-lmtt9 <9.5-> ec-lmtt10}{}
+\DeclareFontShape{T1}{lmtt}{bx}{n}{<-> ec-lmtk10}{}
+\DeclareFontShape{T1}{lmr}{bx}{n}{<-11.5> ec-lmbx10 <11.5-> ec-lmbx12}{}
+\DeclareFontShape{T1}{lmr}{m}{it}{<-> ec-lmri10}{}
+\DeclareFontShape{T1}{lmr}{bx}{it}{<-> ec-lmbxi10}{}
+
+\renewcommand{\topfraction}{0.88}
+\renewcommand{\bottomfraction}{0.75}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.80}
+
+\begin{document}
+
+\begin{center}
+{\large\bfseries Glycan-Gated Allostery and Context-Selected Opening Routes in the\\ Cellular Prion Protein ($\mathrm{PrP^C}$)}\\[0.9em]
+Garrett M.\ Gloeb\\[0.25em]
+University of Nebraska Medical Center, Omaha, NE, USA\\[0.25em]
+{\small December 1, 2026}
+\end{center}
+\vspace{0.6em}
+
+\begin{abstract}
+A central challenge across protein-misfolding disorders is determining whether conserved hydrophobic cores channel native unfolding along a single kinetic trajectory or instead regulate barriers among competing pathways selected by cellular context. In the cellular prion protein ($\mathrm{PrP^C}$), comparative elastic network models previously identified high native-state centrality around Val161, Val180, Thr183, Val210, and the Cys179--Cys214 disulfide bond. Yet static $\mathrm{C}_\alpha$ network metrics cannot distinguish local coordination density from causal kinetic gating, and the pathogenic familial mutation T183A sits simultaneously inside the folded hydrophobic core and at the $+2$ position of the Asn181--Ile182--Thr183 $N$-glycosylation sequon, confounding side-chain chemistry with glycan loss in standard unglycosylated constructs. Here we integrate all publicly released PrP experimental structures ($231$ RCSB PDB entries yielding $70$ NMR globular ensembles, $34$ X-ray crystal structures, and $26$ cryo-EM fibrils up to December 1, 2026), $69$ reviewed vertebrate orthologs, $11$ BMRB chemical-shift datasets, $78$ multi-replica explicit-glycan molecular dynamics trajectories (\texttt{ff14SB}/\texttt{GLYCAM06j-1}), ensemble polyanion docking of pentosan polysulfate, and adversarial null-model controls. Three findings reshape mechanistic interpretation. First, an unweighted static contact graph fails degree-preserving rewiring controls ($p_{\mathrm{emp}}=0.86$), whereas dynamic covariance-weighted current-flow centrality survives burial and secondary-structure regression ($p=0.0056$) across $11$ invariant core residues while disqualifying Tyr157. Second, molecular dynamics validated against experimental BMRB secondary shifts ($\rho=-0.519$ to $-0.583$, $p\le 3.1\times 10^{-8}$) demonstrates that T183A destabilizes the $\beta_1$--$\beta_2$ sheet ($\Delta=-0.256$) through loss of the Thr183(O$\gamma_1$)--Tyr162(N) hydrogen bond (rescued $84\%$ by T183S), whereas N181Q and N181 glycosylation bias $\alpha_1$-to-core separation and N197 glycosylation sterically shields the $\alpha_2$--$\alpha_3$ loop ($-13.97$~\AA$^2$). Third, the $26$ experimental fibril endpoints impose mutually incompatible native-contact remodeling requirements (80--141, 95--227, and 170--229 cores), and pentosan polysulfate fails two-surface glycan-compatible bridging (mechanistic probe). Together, these lines of evidence support a context-selected-route model over deterministic loop-first or beta-first hypotheses, providing a transferable framework for dissecting post-translational route selection in amyloidogenic proteins.
+\end{abstract}
+
+\section{Introduction}
+Across neurodegenerative proteinopathies---including tauopathies, $\alpha$-synucleinopathies, and prion diseases---a single polypeptide sequence adopts multiple self-propagating amyloid folds that dictate clinical phenotype, cellular tropism, and interspecies transmissibility~\cite{Kraus2021,Hoyt2022,Manka2022}. Explaining how structurally conserved monomeric precursors diverge into strain-specific fibrils requires understanding the earliest conformational opening events prior to irreversible $\beta$-sheet assembly. Because those initial fluctuations are transient, sparsely populated, and exquisitely sensitive to covalent modifications and cellular microenvironment, conflicting unfolding sequences are often inferred from truncated, unglycosylated, or chemically perturbed recombinant proteins.
+
+The cellular prion protein ($\mathrm{PrP^C}$) provides an unusually rich biophysical benchmark for resolving this problem because high-resolution native ensembles across dozens of mammalian species, familial disease variants, chemical shift assignments, $N$-glycan interaction studies, and ex vivo brain-derived cryo-EM fibril structures are simultaneously available. In mammalian $\mathrm{PrP^C}$, the autonomous C-terminal globular domain (human mature numbering 125--227) comprises a short antiparallel $\beta$-sheet ($\beta_1$ and $\beta_2$) packed against three $\alpha$-helices ($\alpha_1$, $\alpha_2$, $\alpha_3$) stabilized by a buried $\mathrm{Cys179}$--$\mathrm{Cys214}$ disulfide bridge~\cite{Soto2023}. An intrinsically disordered N-terminal tail (residues 23--124) harboring octapeptide repeats and polybasic motifs engages this globular domain transiently through $\mathrm{Cu}^{2+}$-coordinated \emph{cis} interactions~\cite{Schilling2023}, while complex sialylated $N$-glycans decorate $\mathrm{Asn181}$ and $\mathrm{Asn197}$ on opposite flanks of the $\alpha_2$--$\alpha_3$ hairpin.
+
+Comparative elastic network models (ENMs) across 13 wild-type mammalian NMR ensembles previously highlighted a conserved hydrophobic core---Val161, Val180, Thr183, Val210, and Cys179--Cys214---as a topological bridge between the $\beta_1$--$\alpha_1$--$\beta_2$ subdomain and the $\alpha_2$--$\alpha_3$ hairpin~\cite{Soto2023}. However, three methodological and biological ambiguities prevent static centrality alone from establishing a causal mechanism. First, buried residues naturally accumulate high contact degree, raising the possibility that shortest-path graph metrics reflect local packing geometry rather than genuine dynamic allostery. Second, Thr183 acts simultaneously as an internal structural anchor---donating a cross-subdomain hydrogen bond from $\mathrm{Thr183}(\mathrm{O}\gamma_1)$ to $\mathrm{Tyr162}(\mathrm{N})$ in $\beta_2$---and as the obligate $+2$ residue of the canonical $\mathrm{Asn181}$--$\mathrm{Ile182}$--$\mathrm{Thr183}$ $N$-glycosylation sequon. The familial Creutzfeldt--Jakob disease substitution T183A therefore eliminates both a buried hydrogen bond and $\mathrm{Asn181}$ glycosylation in vivo, an ambiguity shared across many $N$-sequon disease mutations in secreted glycoproteins. Third, post-2019 experimental observations appear superficially at odds: acidic oligomerization FRET at pH~$4.0$ implicates early $\alpha_2$--$\alpha_3$ loop perturbation prior to subdomain separation~\cite{Sengupta2019}, thermal NMR of bank-vole $\mathrm{PrP^C}$ at pH~$5.0$ resolves initial destabilization across $\beta_1$--$\beta_2$ and residues 121--146 while $\alpha_2$ persists~\cite{Sabzehei2026}, chemical glycosylation focuses $\mathrm{Cu}^{2+}$ \emph{cis} tethering onto $\mathrm{H177}$~\cite{Schilling2023}, protective $\mathrm{G127V}$ constrains pre-$\beta_1$ backbone geometry~\cite{Hosszu2020}, and ex vivo fibrils span completely disjoint sequence regions~\cite{Kraus2021,Hoyt2022,Hallinan2022}.
+
+To distinguish among three preregistered mechanistic alternatives---(1) a universal loop-first cascade initiated by $\alpha_2$--$\alpha_3$ loop opening, (2) a universal beta-first cascade initiated by $\beta_1$--$\beta_2$ separation, and (3) a context-selected-route model in which glycans, N-terminal state, mutations, and solvent bias kinetic flux among multiple accessible pathways---we conducted an integrated public-data, molecular dynamics, and adversarial falsification study anchored to December 1, 2026. Evaluating all three hypotheses across native structures, glycan-aware simulations, fibril conversion obligations, and small-molecule polyanion bridging reveals why context-selected routing reconciles conflicting literature and defines clear structural priorities for full-length experimental validation.
+
+\section{Computational Methods and Provenance Controls}
+
+\subsection{Structural Atlas Curation and Cross-Species Sequence Mapping}
+All primary structural, sequence, NMR chemical shift, genetic, small-molecule, and literature datasets were retrieved programmatically on December 1, 2026 from RCSB PDB Search and Data APIs, UniProtKB (P04156 plus 69 reviewed vertebrate PRNP orthologs), AlphaFold DB (AF-P04156-F1), BMRB (36123, 36122, 18550, 17714, 15676, 50544, 17780, 16743, 17174, 17084, and 15824), ClinVar ($238$ PRNP records), dbSNP (GRCh38 placements), PubChem (CID 92043424), PubMed, Europe PMC, and OpenAlex. Raw compressed mmCIF files for 130 experimental PrP structures were preserved unchanged and verified by SHA-256 checksums (\texttt{135/135} included manifest rows verified). All sequences were mapped onto human mature $\mathrm{PrP}$ numbering (P04156) via a single global multiple-sequence alignment (\texttt{residue\_mapping.csv}). Non-PRNP sequences ($54$ entries), Doppel paralogs ($4$ entries), short peptides below 60 residues ($41$ entries), and Fab-peptide epitope complexes lacking globular coordinates (2HH0, 4J8R) were excluded programmatically from structural aggregation. Experimental NMR, X-ray, and cryo-EM coordinates were strictly segregated from in silico point mutants, glycosylated models, and the computed AF-P04156-F1 N-terminal scaffold across all calculations.
+
+\subsection{ENM Replication and Multi-Formulation Network Robustness}
+Normal mode calculations matching Bio3D distance-exponent conventions (anisotropic network model and Hinsen distance-weighted Hessians) were executed in ProDy (2.6.1) across the 13 mammalian WT NMR ensembles analyzed by Soto et~al.~\cite{Soto2023} (human span 125--227; zero missing core coordinates). To evaluate robustness beyond single-metric centrality, the panel was expanded to 31 WT mammalian NMR ensembles alongside 63 comparative structures spanning variant NMR ensembles, monomeric and domain-swapped apo X-ray crystals, antibody/nanobody complexes, small-molecule complexes, and non-mammalian PrP orthologs. For each structure, we computed pairwise heavy-atom ($4.5$~\AA) and $\mathrm{C}_\alpha$ ($8.0$~\AA) contact occupancy across NMR conformers, dynamic cross-correlation ($\mathrm{DCCM}$) and linearized mutual-information ($\mathrm{MI}$) coupling, shortest-path betweenness (SPB), eigenvector centrality (EIG), and current-flow betweenness (CFB, random-walk Laplacian centrality integrating all weighted paths). Sensitivity was profiled over a 15-point grid crossing distance decay $\lambda \in \{5, 8, 12, 20, 100\}$~\AA\ with three edge transforms (\texttt{1-|C|}, \texttt{exp(-|C|)}, \texttt{-log(MI)}), paired with 200 conformer bootstrap replicates and leave-one-structure-out (LOSO) resampling.
+
+\subsection{Glycan-Aware and Variant Molecular Dynamics}
+All-atom implicit-solvent trajectories (\texttt{OpenMM 8.6.1}, OpenCL GPU platform, \texttt{amber14/protein.ff14SB.xml} paired with \texttt{amber14/GLYCAM\_06j-1.xml} and \texttt{implicit/gbn2.xml}, hydrogen mass repartitioning $4.0$~amu, $4.0$~fs timestep, Langevin middle integrator) were generated across 13 causal conditions in triplicate (seeds 101, 202, 303) at physiological ($310\ \mathrm{K}$, $0.06\ \mathrm{ns}$ per replica after $10\ \mathrm{ps}$ equilibration) and thermal-stress ($430\ \mathrm{K}$, $0.12\ \mathrm{ns}$ per replica) temperatures ($78$ trajectories, $7.02\ \mathrm{ns}$ aggregate production). The panel comprised experimental bare WT (1QLZ), modeled point variants perturbing the core/sequon site (T183A, T183S, N181Q, N197Q), complex sialylated NLN-4YB-3LB-0SA ($\mathrm{Sial}\alpha 2,3\mathrm{Gal}\beta 1,4\mathrm{GlcNAc}\beta$-$\mathrm{Asn}$) glycoforms attached on 1QLZ (\texttt{WT\_Glyc\_N181\_N197} and \texttt{WT\_Glyc\_N181\_only}), experimental variant NMR ensembles (G127V 5YJ4, E200K 1FKC, D178N 2K1D, V210I 2LV1), a full-length scaffold retaining residues 90--228 from AF-P04156-F1 with dual glycosylation (\texttt{WT\_Nterm\_AF\_Glyc}), and a held-out variant (\texttt{V180I\_heldout}) whose six directional predictions were locked before simulation. Trajectory observables---$\beta_1$--$\beta_2$ heavy-atom contact fraction ($4.2$~\AA\ native threshold, $4.5$~\AA\ retention), $\alpha_1$-to-core center-of-mass separation, core heavy-atom RMSD, $\alpha_2$--$\alpha_3$ loop (190--200) bare versus glycan-shielded solvent-accessible surface area (SASA), and $\mathrm{Thr183}(\mathrm{O}\gamma_1/\mathrm{O}\gamma)/\mathrm{Ala183}(\mathrm{C}_\beta)$--$\mathrm{Tyr162}(\mathrm{N})$ distance---were evaluated using \texttt{mdtraj} (1.11.2) with explicit non-periodic imaging (\texttt{periodic=False}) to prevent PDBFixer dummy unit-cell artifacts in unglycosylated coordinate headers. Native $310\ \mathrm{K}$ $\mathrm{C}_\alpha$ fluctuations were validated against experimental BMRB secondary shifts ($|\Delta\mathrm{C}_\alpha-\Delta\mathrm{C}_\beta|$), and replica convergence was assessed via split Gelman--Rubin $\hat{R}$.
+
+\subsection{Fibril Conversion Obligations, Polyanion Bridging, and Falsification Controls}
+To connect native dynamics to fibril endpoints without assuming a unique intermediate path, all $232$ native heavy-atom contacts in 1QLZ ($4.5$~\AA\ cutoff) were projected onto $26$ released cryo-EM PrP fibril structures mapped onto human P04156. For molecular-tethering evaluation, pentosan polysulfate (PPS, PubChem CID 92043424, $q=-10$) and two charge-matched controls---monovalent $\beta$-D-xylopyranose-2,3,4-trisulfate ($q=-3$) and short disaccharide tetrasulfate ($q=-4$)---were embedded via RDKit \texttt{ETKDGv3}/\texttt{MMFF94} ($15$ conformers each) and scored across $20$ human 1QLZ conformers, $25$ hamster 1B10 conformers, and minimized \texttt{WT\_Glyc\_N181\_N197} at three cross-subdomain binding poses~\cite{Soto2023}. After freezing all primary outputs, an adversarial falsification suite evaluated: (i) independent \texttt{BLOSUM62} sequence alignment across 17 NMR ensembles, (ii) partial ordinary least-squares regression comparing core residues against $16$ buried secondary-structure controls ($\mathrm{SASA} \le 25$~\AA$^2$) on 13-species-deduplicated means, (iii) slow-mode removal (modes 1--3 and 1--6) and $200$ Maslov--Sneppen degree-preserving contact-graph rewirings, (iv) quantitative decomposition of T183A, and (v) unrevised scoring of held-out V180I.
+
+\section{Results}
+
+\subsection{Atlas Curation and Reconciliation of Earlier ENM Discrepancies}
+Combining sequence and domain-profile queries across RCSB PDB yielded $231$ candidate entries ($236$ manifest rows including reference sequences, genetic annotations, and ligand definitions), cleanly partitioning experimental PrP structures from non-PRNP prion-like domains, Doppel paralogs, and short peptides (Fig.~\ref{fig:fig1}A). All 13 baseline mammalian WT NMR ensembles from Soto et~al.~\cite{Soto2023} possess complete coordinate coverage across human residues 125--227. Exact replication resolved two subtle methodological discrepancies in prior dynamic-network interpretations. First, computing the root-mean-square inner product (RMSIP) across all $303$ nontrivial normal modes returns near-unity overlap ($\mathrm{RMSIP}_{303} = 0.9996\text{--}0.9999$) because full eigenbases span the identical $3N-6$ conformational space; restricting comparison to the lowest 10 collective modes reproduces Bio3D interspecies conservation ($\mathrm{RMSIP}_{10} = 0.697\text{--}0.952$, mean $0.823$; Fig.~\ref{fig:fig1}B). Second, human 1QLZ contains only $27$ non-sequential $\mathrm{C}_\alpha$--$\mathrm{C}_\alpha$ pairs within $5.0$~\AA\ versus $327$ within $8.0$~\AA. Without physical contact gating or current-flow integration, shortest-path betweenness (SPB) becomes hyper-sensitive to distance decay, collapsing core centrality to $\bar{z}_{\mathrm{SPB}} = -0.648$ at $\lambda = 5$~\AA\ (\texttt{1-|C|}) and $-0.206$ at $\lambda = 20$~\AA\ (\texttt{-log(MI)}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{../figures/fig1_atlas_and_soto2023_repro.png}
+\caption{Provenance-controlled structural inventory ($n=232$ structural coordinates) and replication of 13-species mammalian native-state ENM dynamics across human residues 125--227 (1QLZ reference in panels C--D).}
+\label{fig:fig1}
+\end{figure}
+
+\subsection{Robustness Across Formulations, Species, and Experimental Variants}
+Replacing single-geodesic SPB with current-flow betweenness (CFB) preserves positive core centrality across all $15$ combinations of decay length and correlation transform ($\bar{z}_{\mathrm{CFB}} \in [+1.021, +2.014]$; Fig.~\ref{fig:fig2}B). Evaluating CFB across $31$ WT mammalian NMR ensembles under three distinct network formulations---8~\AA\ DCCM (F1), linearized mutual information (F2), and local contact-gated coupling (F3)---alongside leave-one-structure-out (LOSO) resampling isolates $11$ invariant hub residues (Table~\ref{tab:robust_core}, Fig.~\ref{fig:fig2}A). These span the hydrophobic $\alpha_2$--$\alpha_3$--$\beta_2$ core ($\mathrm{Val210}$, $\mathrm{Met213}$, $\mathrm{Val180}$, $\mathrm{Glu211}$, $\mathrm{Thr183}$, $\mathrm{Gln212}$, $\mathrm{Val161}$, $\mathrm{Val209}$), the covalent $\mathrm{Cys179}$--$\mathrm{Cys214}$ bridge, and $\mathrm{Tyr162}$, the direct hydrogen-bond partner of $\mathrm{Thr183}$. By contrast, $\mathrm{Tyr157}$ in the $\alpha_1$--$\beta_2$ turn drops to negative mean centrality under both F1 ($-0.710$) and F2 ($-0.966$), excluding it from formulation-invariant claims.
+
+\begin{table}[htbp]
+\centering
+\caption{Multi-formulation current-flow betweenness (CFB) robustness across 31 WT mammalian NMR ensembles mapped to human mature PrP numbering (125--227). F1: 8~\AA\ DCCM; F2: mutual information; F3: local contact-gated \texttt{1-|C|}; LOSO: leave-one-structure-out minimum.}
+\label{tab:robust_core}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{r l r r r r l}
+\toprule
+Human Res & Structural Element / Role & Mean CFB (F1) & Mean CFB (F2 MI) & Mean CFB (F3 Local) & LOSO Min & Invariant (3/3) \\
+\midrule
+210 & $\alpha_3$ hydrophobic core (Val) & $+2.440$ & $+2.339$ & $+2.636$ & $+2.426$ & Yes \\
+213 & $\alpha_3$ hydrophobic core (Met) & $+2.124$ & $+1.994$ & $+2.158$ & $+2.103$ & Yes \\
+180 & $\alpha_2$ hydrophobic core (Val) & $+2.104$ & $+2.156$ & $+1.856$ & $+2.091$ & Yes \\
+211 & $\alpha_3$ helix interior (Glu) & $+2.093$ & $+2.131$ & $+1.621$ & $+2.079$ & Yes \\
+214 & Disulfide bridge ($\mathrm{Cys214}$) & $+1.969$ & $+1.628$ & $+1.780$ & $+1.939$ & Yes \\
+183 & $\alpha_2$ core / sequon $+2$ (Thr) & $+1.779$ & $+1.608$ & $+1.798$ & $+1.761$ & Yes \\
+212 & $\alpha_3$ helix interior (Gln) & $+1.668$ & $+1.635$ & $+1.075$ & $+1.651$ & Yes \\
+179 & Disulfide bridge ($\mathrm{Cys179}$) & $+1.631$ & $+1.447$ & $+1.298$ & $+1.601$ & Yes \\
+161 & $\beta_2$ core anchor (Val) & $+1.614$ & $+1.354$ & $+1.722$ & $+1.592$ & Yes \\
+209 & $\alpha_3$ hydrophobic core (Val) & $+1.510$ & $+1.261$ & $+2.147$ & $+1.479$ & Yes \\
+162 & $\beta_2$ H-bond partner of Thr183 (Tyr) & $+1.507$ & $+1.522$ & $+1.328$ & $+1.480$ & Yes \\
+\midrule
+157 & Previously cited $\alpha_1$--$\beta_2$ site (Tyr) & $-0.710$ & $-0.966$ & $+1.150$ & $-0.773$ & No \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Cross-method stratification across $94$ experimental structures underscores why experimental method and oligomeric state must remain segregated (Fig.~\ref{fig:fig2}C). Domain-swapped X-ray dimers (1I4M, 3HAF, 3HJ5) disrupt intramolecular disulfide pairing ($>42.9$~\AA) and extinguish core CFB ($-0.118$ to $+0.030$). Conversely, monomeric apo X-ray structures (3HAK, 3O79, 1UW3) reproduce WT NMR core centrality ($+2.009$ to $+2.027$) while exhibiting crystal-lattice compaction of $\alpha_2$--$\alpha_3$ loop exposure ($46.2\text{--}55.7$~\AA$^2$ versus $79.6$~\AA$^2$ in 1QLZ). Experimental variant NMR ensembles directly demonstrate divergent static pre-biasing relative to WT: pathogenic 7FHQ (G131V) expands $\beta_1$--$\beta_2$ separation ($9.72$~\AA) and stretches the $\mathrm{Thr183}$--$\mathrm{Tyr162}$ contact ($4.35$~\AA); 2K1D (D178N) perturbs both ($7.84$~\AA\ and $3.99$~\AA); 2LV1 (V210I) elongates $\mathrm{Thr183}$--$\mathrm{Tyr162}$ ($3.96$~\AA); whereas the kuru-protective variant 5YJ4 (G127V) compresses both $\mathrm{Thr183}$--$\mathrm{Tyr162}$ ($2.25$~\AA) and $\alpha_1$-to-core packing ($17.09$~\AA\ versus $19.27$~\AA\ in 1QLZ).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{../figures/fig2_robustness_panel.png}
+\caption{Multi-formulation CFB invariance across 31 WT mammalian NMR ensembles (A), 15-point CFB stability versus SPB fragility (B), $\beta$-sheet versus core H-bond geometry across 93 experimental PDBs (C), and BMRB secondary chemical shift profiles (D).}
+\label{fig:fig2}
+\end{figure}
+\FloatBarrier
+
+\subsection{Disentangling Thr183 Chemistry, Glycosylation, and Sequence Context via MD}
+Before interpreting perturbation trajectories, native $310\ \mathrm{K}$ OpenMM dynamics were benchmarked against BMRB experimental backbone chemical shifts. Across all four matched human variants, simulated $\mathrm{C}_\alpha$ root-mean-square fluctuations correlate negatively with experimental $|\Delta\mathrm{C}_\alpha-\Delta\mathrm{C}_\beta|$ secondary-structure rigidity ($\rho = -0.530$ in WT [$p=1.46\times 10^{-8}$], $-0.519$ in G127V [$p=3.09\times 10^{-8}$], $-0.561$ in V210I [$p=4.18\times 10^{-9}$], and $-0.583$ in D178N [$p=6.86\times 10^{-10}$]; Fig.~\ref{fig:fig3}D). Across the full 78-trajectory dataset (310 K and 430 K), median split Gelman--Rubin $\hat{R}$ equals $1.214$ ($39.3\%$ of condition-coordinate pairs $\le 1.15$), establishing that these $0.06\text{--}0.12\ \mathrm{ns}$ implicit-solvent runs probe nascent sub-nanosecond kinetic branching rather than converged equilibrium free-energy surfaces.
+
+\begin{table}[htbp]
+\centering
+\caption{Causal perturbation coordinates from $430\ \mathrm{K}$ OpenMM trajectories ($0.12\ \mathrm{ns}\times 3$ seeds, mean $\pm$ SEM), preserving explicit provenance across experimental NMR starts, modeled point mutants, GLYCAM glycoforms, and the AF-P04156-F1 scaffold.}
+\label{tab:md_panel}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l l r r r r r r}
+\toprule
+Condition & Model Provenance & $\beta_1\text{--}\beta_2$ Frac & $\alpha_1$--Core (\AA) & Core RMSD (\AA) & L23 Bare (\AA$^2$) & L23 Shield (\AA$^2$) & 183--162 (\AA) \\
+\midrule
+\texttt{WT\_1QLZ} & Experimental NMR (1QLZ) & $0.901\pm 0.028$ & $20.43\pm 0.67$ & $0.75\pm 0.05$ & $97.4\pm 2.1$ & $97.4\pm 2.1$ & $3.39\pm 0.23$ \\
+\texttt{T183A\_modeled} & Modeled on 1QLZ & $0.645\pm 0.114$ & $20.43\pm 0.47$ & $1.27\pm 0.17$ & $99.3\pm 0.9$ & $99.3\pm 0.9$ & $6.88\pm 0.45$ \\
+\texttt{T183S\_modeled} & Modeled on 1QLZ & $0.859\pm 0.043$ & $21.32\pm 0.12$ & $1.38\pm 0.43$ & $96.4\pm 1.8$ & $96.4\pm 1.8$ & $4.62\pm 1.45$ \\
+\texttt{N181Q\_modeled} & Modeled on 1QLZ & $0.804\pm 0.027$ & $21.44\pm 0.13$ & $0.87\pm 0.08$ & $96.1\pm 2.1$ & $96.1\pm 2.1$ & $3.39\pm 0.15$ \\
+\texttt{N197Q\_modeled} & Modeled on 1QLZ & $0.845\pm 0.056$ & $21.02\pm 0.08$ & $0.76\pm 0.09$ & $96.3\pm 2.1$ & $96.3\pm 2.1$ & $3.33\pm 0.14$ \\
+\texttt{WT\_Glyc\_N181\_N197} & GLYCAM on 1QLZ & $0.844\pm 0.067$ & $21.49\pm 0.54$ & $0.72\pm 0.02$ & $96.3\pm 3.2$ & $83.5\pm 4.1$ & $3.12\pm 0.05$ \\
+\texttt{WT\_Glyc\_N181\_only} & GLYCAM on 1QLZ & $0.893\pm 0.031$ & $22.06\pm 0.42$ & $0.80\pm 0.05$ & $97.9\pm 2.9$ & $96.4\pm 2.2$ & $3.23\pm 0.06$ \\
+\texttt{WT\_Nterm\_AF\_Glyc} & AF-P04156-F1 + GLYCAM & $0.836\pm 0.024$ & $21.72\pm 0.30$ & $0.65\pm 0.01$ & $93.1\pm 1.3$ & $78.7\pm 2.9$ & $3.34\pm 0.05$ \\
+\texttt{G127V\_exp\_5YJ4} & Experimental NMR (5YJ4) & $0.634\pm 0.127$ & $19.79\pm 0.27$ & $2.14\pm 0.81$ & $95.9\pm 3.2$ & $95.9\pm 3.2$ & $6.47\pm 2.76$ \\
+\texttt{E200K\_exp\_1FKC} & Experimental NMR (1FKC) & $0.631\pm 0.144$ & $21.89\pm 1.07$ & $0.69\pm 0.13$ & $102.8\pm 1.6$ & $102.8\pm 1.6$ & $3.35\pm 0.29$ \\
+\texttt{D178N\_exp\_2K1D} & Experimental NMR (2K1D) & $0.566\pm 0.166$ & $22.12\pm 1.08$ & $1.23\pm 0.26$ & $97.7\pm 3.6$ & $97.7\pm 3.6$ & $3.50\pm 0.10$ \\
+\texttt{V210I\_exp\_2LV1} & Experimental NMR (2LV1) & $0.837\pm 0.029$ & $21.79\pm 2.61$ & $1.06\pm 0.12$ & $91.9\pm 7.7$ & $91.9\pm 7.7$ & $3.71\pm 0.49$ \\
+\midrule
+\texttt{V180I\_heldout} & Held-out modeled (1QLZ) & $0.809\pm 0.029$ & $21.71\pm 0.70$ & $0.89\pm 0.10$ & $94.4\pm 1.1$ & $94.4\pm 1.1$ & $3.33\pm 0.09$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+At $430\ \mathrm{K}$ (Table~\ref{tab:md_panel}, Fig.~\ref{fig:fig3}A--C), targeted substitutions decouple the two halves of the T183A phenotype cleanly. Removing the side-chain hydroxyl in \texttt{T183A\_modeled} breaks the Thr183(OG1)--Tyr162(N) hydrogen bond ($+3.481$~\AA\ relative to \texttt{WT\_1QLZ}), driving pronounced $\beta_1$--$\beta_2$ detachment ($\Delta = -0.256$, onset $0.065\ \mathrm{ns}$) and core RMSD inflation ($+0.522$~\AA) without altering $\alpha_1$-to-core separation ($+0.003$~\AA). Substituting serine (\texttt{T183S\_modeled}) preserves hydroxyl hydrogen-bonding capability while eliminating the threonine $\mathrm{C}_\gamma$ methyl and rescues $84\%$ of $\beta_1$--$\beta_2$ contact integrity ($\Delta = -0.042$), shifting the residual perturbation toward core packing ($+0.629$~\AA) and modest $\alpha_1$ expansion ($+0.894$~\AA). Conversely, ablating the $\mathrm{Asn181}$ glycosylation acceptor without touching $\mathrm{Thr183}$ (\texttt{N181Q\_modeled}) leaves the $\mathrm{Thr183}$--$\mathrm{Tyr162}$ contact completely intact ($\Delta = -0.008$~\AA) and channels perturbation instead toward $\alpha_1$-to-core expansion ($+1.011$~\AA) with attenuated $\beta_1$--$\beta_2$ loss ($-0.097$). Thus, intrinsic T183A destabilization arises from local core hydrogen-bond loss rather than generic amino-acid substitution at the sequon.
+
+Adding complex sialylated $N$-glycans in \texttt{WT\_Glyc\_N181\_N197} reveals site-specific functional division rather than uniform global stabilization. Dual glycosylation preserves native core packing slightly better than unglycosylated \texttt{WT\_1QLZ} ($\Delta\mathrm{RMSD} = -0.025$~\AA) and tightens Thr183--Tyr162 ($-0.270$~\AA), while sterically shielding the $\alpha_2$--$\alpha_3$ loop by $-13.97$~\AA$^2$ ($83.5$ versus $97.4$~\AA$^2$ solvent-exposed SASA) and mildly increasing $\alpha_1$-to-core separation ($+1.064$~\AA). Comparing this di-glycosylated state against \texttt{WT\_Glyc\_N181\_only} demonstrates that Asn197 is almost entirely responsible for shielding the $\alpha_2$--$\alpha_3$ loop (shielded loop SASA shift drops to $-0.98$~\AA$^2$ without the Asn197 chain), whereas Asn181 glycosylation predominantly modulates $\alpha_1$-to-core coupling ($+1.634$~\AA). Extending the construct to residues 90--228 on the AF-P04156-F1 scaffold (\texttt{WT\_Nterm\_AF\_Glyc}) further dampens core RMSD ($0.65$~\AA) and loop exposure ($78.7$~\AA$^2$). Pathogenic and protective background ensembles occupy distinct regions of this two-axis opening space (Fig.~\ref{fig:fig3}C): \texttt{D178N\_exp\_2K1D} exhibits the earliest and largest $\beta_1$--$\beta_2$ disruption ($0.566$, onset $0.013\ \mathrm{ns}$), \texttt{E200K\_exp\_1FKC} combines severe $\beta_1$--$\beta_2$ loss ($0.631$) with the highest bare $\alpha_2$--$\alpha_3$ loop exposure ($102.8$~\AA$^2$) and $\alpha_1$ expansion, and protective \texttt{G127V\_exp\_5YJ4} maintains the shortest $\alpha_1$-to-core distance at both $310\ \mathrm{K}$ ($18.40$~\AA) and $430\ \mathrm{K}$ ($19.79$~\AA).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{../figures/fig3_causal_variant_glycan_md.png}
+\caption{Multi-replica OpenMM (310 K and 430 K) perturbation kinetics (A), equilibrated opening coordinates across the causal panel (B), orthogonal route-selection projection (C), and BMRB validation plus Gelman--Rubin $\hat{R}$ convergence summary (D).}
+\label{fig:fig3}
+\end{figure}
+\FloatBarrier
+
+\subsection{Cryo-EM Endpoint Obligations and Polyanion Tethering Limits}
+Projecting the $232$ native heavy-atom contacts of 1QLZ across all $26$ experimental cryo-EM PrP fibril structures demonstrates that diverse amyloid strains impose mutually incompatible unfolding obligations (Fig.~\ref{fig:fig4}). Full-core ex vivo PIRIBS prions---including hamster 263K (7LNA), Sc237 (9U0V), mouse a22L (8EFU), ME7 (8A00), and cervid CWD (9DMY, 9DMZ)---break $91.3\%$ to $94.0\%$ of native 1QLZ contacts, eliminating $100\%$ of $\alpha_1$-to-core interactions and $88.9\%$ of conserved core packing while retaining only the $\mathrm{Cys179}$--$\mathrm{Cys214}$ disulfide arch. Even among closely related mouse PIRIBS strains, contact retention differs substantially: RML/aRML fibrils (7TD6, 7QIG, 29BR) preserve $45.5\%$ of native $\beta_1$--$\beta_2$ contacts versus $0\%$--$18.2\%$ in 263K, a22L, ME7, and CWD (full-core persisting-contact Jaccard similarity spans $0.231\text{--}0.947$). Even more strikingly, five resolved fibril cores omit the conserved C-terminal core completely: ex vivo human GSS F198S filaments (7UMQ, 7UN5, spanning 80--141) and truncated fibrils (6UUR, 7RL4, 8DJA, 8WZX, spanning 94--145) exclude $\alpha_2$--$\alpha_3$, whereas recombinant C-terminal fibrils 6LNI (170--229) and 7DWV (175--217) exclude $\beta_1$--$\alpha_1$--$\beta_2$.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{../figures/fig4_endpoint_conversion_conflict.png}
+\caption{Strain-specific conversion obligations across 26 cryo-EM fibril PDBs compared against native 1QLZ contacts, highlighting differential $\beta_1$--$\beta_2$ retention (A--C) and non-overlapping minimal fibril cores (D).}
+\label{fig:fig4}
+\end{figure}
+
+Against this conformational heterogeneity, ensemble docking and elastic-network coupling tests show that pentosan polysulfate (PPS, CID 92043424, MW $= 1475.2$, net charge $-10$, span $22.8$~\AA) fails to act as a selective, glycan-compatible two-surface conformational lock (Fig.~\ref{fig:fig5}). Across all $20$ human 1QLZ conformers, all $25$ hamster 1B10 conformers, and glycosylated \texttt{WT\_Glyc\_N181\_N197}, PPS achieves zero simultaneous two-surface ensemble bridging at any tested pose, whereas the charge-dense monovalent control ($\beta$-D-xylopyranose-2,3,4-trisulfate, $q=-3$) achieves $0.50$ bridging at Pose~1 on 1QLZ and $1.00$ on \texttt{WT\_Glyc\_N181\_N197} with stronger charge-normalized electrostatics ($-8.98$ versus $-6.18$ units per formal charge). On the di-glycosylated model, bulky $\mathrm{Asn181}/\mathrm{Asn197}$ sialic glycans introduce $16.0$ steric clashes and $+16.7$ electrostatic repulsion against PPS at Pose~3 (\texttt{WT\_Glyc} total score deteriorates to $+227.6$), while harmonic cross-site ENM tethers induce negligible $\alpha_1$--$\alpha_3$ correlation shifts ($|\Delta\mathrm{DCCM}| \le 0.0007$). Together with literature showing that sulfated polyanions drive reentrant liquid--liquid phase separation (LLPS)~\cite{Liu2024} and promote emergence of distinct infectious recombinant prion strains~\cite{Lorenzo2025}, PPS is classified strictly as a non-selective polyanionic mechanistic probe rather than a validated conformational stabilizer.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{../figures/fig5_molecular_leash_pps.png}
+\caption{Ensemble evaluation of pentosan polysulfate (CID 92043424) versus monovalent trisulfate controls across bare (1QLZ, 1B10) and glycosylated (\texttt{WT\_Glyc\_N181\_N197}) structures.}
+\label{fig:fig5}
+\end{figure}
+\FloatBarrier
+
+\subsection{Null-Model Falsification, Sensitivity Controls, and Held-Out V180I Scoring}
+Independent post-freeze falsification analyses (Table~\ref{tab:redteam}, Fig.~\ref{fig:fig6}) place strict boundaries on what the network and simulation results establish. First, an independent \texttt{BLOSUM62} alignment across 17 NMR ensembles yields zero interior mismatches across $1{,}734$ residues (125--226) and only two boundary differences at terminal residue 227 (2L39, 2KFL), while species-deduplicated WT centrality (13 species) correlates at $r = 0.99835$ with the $31$-ensemble aggregate, ruling out species-sampling or numbering bias. Second, comparing $\{\mathrm{Val161}, \mathrm{Val180}, \mathrm{Thr183}, \mathrm{Val210}\}$ against $16$ secondary-structure-matched buried control residues ($\mathrm{SASA} \le 25$~\AA$^2$) shows that burial, contact degree, hydrophobicity, and secondary structure account for $54.5\%$ of WT CFB variance (controls-only $R^2 = 0.545$), yet a significant dynamic core excess persists after full partial regression ($\bar{z} = 1.984$ versus $0.711$, Mann--Whitney $p = 0.0056$, $\beta_{\mathrm{core}} = +1.263 \pm 0.333$, $t = 3.79$, $R^2 = 0.603$).
+
+Crucially, however, stripping normal-mode covariance leaves an unweighted physical contact graph (1QLZ) on which core CFB ($+1.289$) fails to exceed $200$ degree-preserving Maslov--Sneppen rewirings ($+1.459 \pm 0.154$, empirical $p = 0.86$), whereas removing the slowest three or six collective dynamic modes retains $74\%$ of the dynamic core signal ($+1.413$ and $+1.424$ versus $+1.909$). Thus, pure unweighted contact topology does not distinguish these four residues from generic buried hubs; dynamic covariance weighting is essential for their elevated network betweenness. Finally, scoring the six preregistered directions for \texttt{V180I\_heldout} without threshold revision passes $4/6$: observed $310\ \mathrm{K}$ $\beta_1$--$\beta_2$ preservation ($+0.047$) and $430\ \mathrm{K}$ $\beta_1$--$\beta_2$ reduction ($-0.092$), $\alpha_1$-to-core expansion ($+1.284$~\AA), and core RMSD increase ($+0.144$~\AA) match prediction, whereas $310\ \mathrm{K}$ core RMSD shows zero change ($-0.002$~\AA) and $430\ \mathrm{K}$ bare $\alpha_2$--$\alpha_3$ loop SASA contracts ($-3.06$~\AA$^2$) rather than increasing.
+
+\begin{table}[htbp]
+\centering
+\caption{Quantitative summary of adversarial null-model controls and blinded held-out V180I evaluation.}
+\label{tab:redteam}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l l l}
+\toprule
+Control / Verification Analysis & Quantitative Result & Mechanistic Implication \\
+\midrule
+\texttt{BLOSUM62} Independent Alignment & $2/1751$ ($0.11\%$, res 227 only; $0/1734$ interior) & Excludes numbering or alignment artifacts \\
+Burial/SS/Degree OLS (13-Species CFB) & Core $1.984$ vs Ctrl $0.711$; $\beta=+1.263$ ($t=3.79$) & Dynamic excess persists ($p=0.0056$); $55\%$ burial-driven \\
+Collective-Mode Stripping (1QLZ) & $1.909 \to 1.413$ (drop 1--3) $\to 1.424$ (drop 1--6) & $74\%$ local dynamic coupling remains \\
+Maslov--Sneppen Rewiring ($n=200$) & Static $+1.289$ vs Null $+1.459\pm 0.154$ ($p=0.86$) & Refutes unweighted static topology as sufficient \\
+Blinded \texttt{V180I\_heldout} ($4/6$ matched) & Correct: $430\mathrm{K}$ $\beta_{12}$, $\alpha_1$, core RMSD; Failed: $310\mathrm{K}$ RMSD, L23 SASA & Confirms stress route shift; falsifies loop exposure increase \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{../figures/fig6_red_team_disagreement.png}
+\caption{Post-freeze falsification analyses: burial-matched partial regression (A), collective-mode stripping versus degree-preserving rewiring nulls (B), T183A side-chain versus glycan dissection (C), and held-out V180I validation (D).}
+\label{fig:fig6}
+\end{figure}
+\FloatBarrier
+
+\section{Discussion: Reconciling Models, Scope, Impact, and Next Steps}
+
+\subsection{Reconciling Competing Kinetic Routes Across Experimental Regimes}
+Integrating static ensembles, glycan-aware trajectories, cryo-EM conversion maps, and published biophysical kinetics explains why single-pathway models fail to generalize across experiments. Evaluating the three preregistered hypotheses separately across observational ensembles, molecular simulations, and experimental literature yields clear differentiation without overstating support as proof. The strict Loop-first model receives mixed support overall: while intramolecular FRET at pH~$4.0$ (150~mM NaCl) resolves early $\mathrm{Trp197}$ loop perturbation and $\alpha_2$--$\alpha_3$ compaction (OL) preceding subdomain separation~\cite{Sengupta2019}, acidic protonation of $\mathrm{His187}/\mathrm{Asp202}$ salt bridges alters C-terminal electrostatics, and the model is not supported under mildly acidic thermal unfolding~\cite{Sabzehei2026}, unglycosylated T183A dynamics, ex vivo GSS F198S filaments~\cite{Hallinan2022}, or Asn197-glycosylated constructs where sialylated antennae shield the $\alpha_2$--$\alpha_3$ loop. The Beta-first model likewise receives mixed support: it captures unglycosylated thermal unfolding across residues 121--146 in bank-vole $\mathrm{PrP^C}$~\cite{Sabzehei2026}, the dominant early collapse of $\beta_1$--$\beta_2$ in T183A and D178N simulations, and native destabilization in experimental G131V (7FHQ) and D178N (2K1D) ensembles, yet fails to account for perturbations that displace $\alpha_1$ relative to the core (N181Q, \texttt{WT\_Glyc\_N181\_only}, V180I) or recombinant fibrils built solely from residues 170--229 (6LNI, 7DWV).
+
+By contrast, the Context-selected-route model is supported across native structural ensembles, multi-replica simulations, and published experiments. Apparent contradictions in the literature map coherently onto construct length, glycoform occupancy, pH, and point mutations: protonation at pH~$4.0$ favors acidic loop reorganization~\cite{Sengupta2019}, thermal stress at pH~$5.0$ destabilizes $\beta_1$--$\beta_2$ first~\cite{Sabzehei2026}, loss of Thr183 hydrogen bonding triggers rapid $\beta_2$--$\beta_1$ detachment in unglycosylated domains~\cite{Biancaniello2025}, Asn181 glycosylation focuses N-terminal $\mathrm{Cu}^{2+}$ \emph{cis} tethering near $\mathrm{His177}$ and biases $\alpha_1$--core coupling~\cite{Schilling2023}, Asn197 glycosylation sterically masks the $\alpha_2$--$\alpha_3$ loop, and G127V locks the pre-$\beta_1$ backbone~\cite{Hosszu2020} while clamping $\alpha_1$--core excursion. Rather than initiating misfolding from a single universal site, the hydrophobic core surrounding Cys179--Cys214 governs energetic barriers across a branched conformational network.
+
+\subsection{Broader Biophysical Significance and Study Scope}
+For researchers outside prion biology, these results carry two broader lessons applicable to amyloidogenic proteins and secreted glycoproteins broadly. First, proteinopathy-associated mutations within $N$-glycosylation sequons (\texttt{N-X-T/S}) frequently conflate intrinsic fold stability with glycan occupancy. Deconvolving T183A against T183S and N181Q shows how conservative hydroxyl-retaining substitutions (\texttt{T/S}) and acceptor-only knockouts (\texttt{N/Q}) separate buried hydrogen-bonding penalties from bulky carbohydrate steric and electrostatic gating---an essential design principle when interpreting inherited mutations in tau, APP, SOD1, or membrane receptors. Second, structural informatics hubs identified by unweighted residue contact graphs must routinely be benchmarked against degree-preserving nulls before invoking allosteric signaling; here, topology alone failed null controls ($p=0.86$), whereas dynamic covariance retained specificity across burial-matched residues.
+
+Three methodological boundaries define the scope of this computational study. First, implicit-solvent GBn2 simulations on $0.06\text{--}0.12\ \mathrm{ns}$ timescales at $310\ \mathrm{K}$ and $430\ \mathrm{K}$ resolve initial kinetic separation among local opening channels ($\hat{R} = 1.214$) but cannot quantify long-timescale equilibrium free-energy barriers or slow helix-to-sheet refolding. Second, while experimental WT and variant structures (1QLZ, 5YJ4, 1FKC, 2K1D, 2LV1) anchor the unglycosylated panel, intact Asn181/Asn197 oligosaccharides and the 90--124 region (\texttt{WT\_Nterm\_AF\_Glyc}) rely on modeled \texttt{GLYCAM06j-1} coordinates and the low-confidence AF-P04156-F1 scaffold rather than experimentally phased full-length glycoprotein ensembles. Third, the three-stage verification audit confirmed complete data provenance (\texttt{135/135} checksums, reproducible exclusions), end-to-end computational reproducibility (\texttt{notebooks/analysis\_notebook.ipynb}), and explicit segregation of direct observations from model-based inferences.
+
+\subsection{Experimental Validation Matrix and Translational Next Steps}
+Advancing from mechanistic hypotheses to biological causality requires testing full-length, natively glycosylated, N-terminally competent $\mathrm{PrP^C}$ (23--230, ideally embedded in GPI-mimetic lipid nanodiscs) alongside unglycosylated and point-mutant comparators rather than relying solely on truncated bacterial constructs. Computationally, the next immediate priority is microsecond-scale explicit-solvent enhanced-sampling simulations (metadynamics or Markov state modeling along $\beta_1$--$\beta_2$, $\alpha_1$--core, and glycan-shielded loop coordinates) to compute converged free-energy surfaces under Cu2+-loaded N-terminal \emph{cis} tethering. Experimentally, Table~\ref{tab:expt_matrix} specifies five falsifiable non-infectious structural assays and biosafety-gated conversion tests designed for expert institutional review.
+
+\begin{table}[htbp]
+\centering
+\caption{Proposed falsifiable experimental validation matrix prioritizing full-length, natively glycosylated $\mathrm{PrP^C}$ alongside site-selective mutants (T183A, T183S, N181Q, N197Q, V180I, G127V). No wet-lab experiments were executed in this study.}
+\label{tab:expt_matrix}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{p{2.5cm} p{3.1cm} p{2.7cm} p{2.3cm} p{3.2cm}}
+\toprule
+Assay & Context-Selected Route Prediction & Single-Route Alternative & Controls ($+$ / $-$) & Falsification Criterion \\
+\midrule
+$^{15}\mathrm{N}$ CPMG/VT-NMR (WT-Glyc vs.\ \texttt{T183A/S}, N181Q) & T183A exchanges earliest in $\beta_1$--$\beta_2$; T183S rescues order; N181Q perturbs $\alpha_1$ without Y162 rupture & Uniform $T_m$-scaled exchange or invariant loop-first order & WT-Glyc, G127V ($+$) / WT bare ($-$) & T183S fails to rescue $\beta_1$--$\beta_2$, or N181Q phenocopies T183A \\
+Glycoform HDX-MS (N181-only vs.\ N197-only vs.\ dual) & N197 selectively lowers $\alpha_2$--$\alpha_3$ loop uptake; N181 biases $\alpha_1$/$\beta_2$ interface & Uniform global glycan protection across all helices & CHO di-glyc WT ($+$) / PNGaseF ($-$) & N197 ablation fails to elevate loop uptake relative to N181-only \\
+Three-Pair FRET / DEER ($\beta$-core, $\alpha_1$-core, core-loop) & T183A/D178N open $\beta_1$--$\beta_2$ first at neutral pH; pH~$4.0$ switches order to loop-first & Fixed kinetic sequence invariant across pH and variants & pH~$4.0$ FRET pair~\cite{Sengupta2019} ($+$) / unlabeled ($-$) & Identical progression order across pH~$4.0$ versus~$6.5$ and T183A versus N181Q \\
+CD, DSC \& Native IM-MS & T183A reduces $T_m$; G127V narrows CCS distribution via $\alpha_1$ clamping at WT $T_m$ & Global $\Delta T_m$ alone determines conversion competence & WT, E200K ($+$) / buffer ($-$) & G127V acts exclusively through bulk thermal stabilization \\
+Aggregation \& Strain Typing (BSL-2/3 Partner) & Monovalent xylose-trisulfate mimics bare Pose~1 electrostatics; PPS shifts strains via LLPS/cofactor & PPS locks glycosylated $\mathrm{PrP^C}$ in a single native conformer & Xyl-trisulfate, PSCMA ($+$) / buffer ($-$) & PPS inhibits conversion equivalently on bare and glycosylated $\mathrm{PrP^C}$ while monovalent control shows no effect \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Together, these findings classify the research program as Context-selected routes supported: rather than pursuing universal single-pathway models or bare-protein polyanion tethers such as PPS, future structural and therapeutic efforts should target specific route selectors---the Thr183--Tyr162 hydrogen-bond checkpoint, site-resolved Asn181 versus Asn197 glycan roles, and pre-$\beta_1$/$\alpha_1$ conformational clamping exemplified by G127V.
+
+\FloatBarrier
+\begin{thebibliography}{99}
+\bibitem{Soto2023} Soto P, et~al. Comparative dynamics of mammalian $\mathrm{PrP^C}$ native ensembles reveals a conserved hydrophobic core. \textit{Prion}. 2023;17. PMID:36892160.
+\bibitem{Sengupta2019} Sengupta I, Udgaonkar JB. Structural mechanisms of oligomerization and fibril formation of the prion protein. \textit{eLife}. 2019;8:e44698. PMID:31232689.
+\bibitem{Sabzehei2026} Sabzehei B, et~al. Bank vole $\mathrm{PrP^C}$ thermal unfolding initiates in the $\beta_1$--$\beta_2$ and 121--146 region. \textit{Proc Natl Acad Sci USA}. 2026. PMID:42054361.
+\bibitem{Biancaniello2025} Biancaniello C, et~al. Conformational effects of the T183A fCJD mutation via NapShift CS-RAMD. \textit{J Chem Theory Comput}. 2025. PMID:41045215.
+\bibitem{Schilling2023} Schilling KM, et~al. $N$-glycans at N180/N196 focus $\mathrm{Cu}^{2+}$-dependent cis interdomain interaction onto H176 in mouse $\mathrm{PrP^C}$. \textit{J Biol Chem}. 2023;299:105101. PMID:37507020.
+\bibitem{Hosszu2020} Hosszu LLP, et~al. Protective G127V polymorphism constrains pre-$\beta_1$ backbone and alters $\beta_2$--$\alpha_2$ loop dynamics. \textit{Commun Biol}. 2020;3:396. PMID:32728168.
+\bibitem{Kraus2021} Kraus A, et~al. High-resolution structure and strain comparison of infectious mammalian prions (263K). \textit{Mol Cell}. 2021;81:4540--4551. PMID:34433091.
+\bibitem{Hoyt2022} Hoyt F, et~al. Cryo-EM structure of anchorless a22L mouse prion fibrils. \textit{PLoS Pathog}. 2022;18:e1010947. PMID:36342968.
+\bibitem{Manka2022} Manka SW, et~al. Cryo-EM structures of ex vivo RML and ME7 prion fibrils. \textit{Nat Commun / Nat Microbiol}. 2022--2023. PMID:38102121.
+\bibitem{Hallinan2022} Hallinan GI, et~al. Cryo-EM structures of GSS F198S human prion filaments spanning residues 80--141. \textit{Acta Neuropathol}. 2022;144:509--520. PMID:35819518.
+\bibitem{Lorenzo2025} Lorenzo N, et~al. Polyanionic sulfated glycans facilitate emergence of diverse infectious recombinant $\mathrm{PrP^{Sc}}$ strains. \textit{Acta Neuropathol Commun}. 2025. PMID:41340161.
+\bibitem{Liu2024} Liu Y, et~al. Polyanion-induced liquid--liquid phase separation of $\mathrm{PrP^C}$ and maturation acceleration by E200K. \textit{J Am Chem Soc}. 2024. PMID:39326869.
+\end{thebibliography}
+
+\end{document}

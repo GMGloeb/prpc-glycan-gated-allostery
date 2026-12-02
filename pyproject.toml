@@ -1,0 +1,25 @@
+[project]
+name = "prpc-glycan-allostery"
+version = "1.0.0"
+description = "Reproducible computational study of glycan-gated allostery in PrPC"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "biopython>=1.84",
+    "gemmi>=0.6.7",
+    "networkx>=3.3",
+    "scikit-learn>=1.5",
+    "prody>=2.4",
+    "openmm>=8.1",
+    "pdbfixer>=1.9",
+    "mdtraj>=1.10",
+    "rdkit>=2024.3",
+    "nbformat>=5.10",
+    "nbconvert>=7.16",
+    "ipykernel>=6.29",
+    "requests>=2.32",
+]

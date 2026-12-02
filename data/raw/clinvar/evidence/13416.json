@@ -1,0 +1,43 @@
+{
+  "variant_id": "13416",
+  "allele_info": {
+    "chromosome": "20",
+    "position_start": "4686456",
+    "position_stop": "4701588",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "20p13",
+    "dbsnp_rsid": "rs267606980"
+  },
+  "conditions": [
+    {
+      "name": "Kuru, protection against",
+      "medgen_cui": "C4016338",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "KURU, PROTECTION AGAINST",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "16391566",
+    "26061765"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "OMIM",
+      "classification": "protective",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2015-06-25"
+    }
+  ]
+}

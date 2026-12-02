@@ -1,0 +1,6 @@
+model,core_mean_cfb_z,V161_z,V180_z,T183_z,V210_z
+All_303_modes,1.909,1.475,2.021,1.62,2.519
+Drop_slowest_3_modes,1.413,0.906,1.761,1.006,1.979
+Drop_slowest_6_modes,1.424,0.838,1.675,1.494,1.69
+Static_Unweighted_Contact_Graph,1.289,1.261,0.963,1.18,1.75
+Degree_Preserving_Null_Mean_n200,1.459,,,,

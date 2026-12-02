@@ -1,0 +1,231 @@
+1AG2	1997-10-08	SOLUTION NMR	br=0	lens=[103]	up=['P04925']	mut=[]	org=['Mus musculus']	PRION PROTEIN DOMAIN PRP(121-231) FROM MOUSE, NMR, 2 MINIMIZED AV
+1CR9	2000-04-17	X-RAY DIFFRACTION	br=0	lens=[217, 219]	up=[]	mut=[]	org=['Mus musculus']	CRYSTAL STRUCTURE OF THE ANTI-PRION FAB 3F4
+1DX0	2000-07-20	SOLUTION NMR	br=0	lens=[219]	up=['P10279']	mut=['YES']	org=['Bos taurus']	BOVINE PRION PROTEIN RESIDUES 23-230
+1FKC	2000-09-21	SOLUTION NMR	br=0	lens=[142]	up=['P04156']	mut=['E200K']	org=['Homo sapiens']	HUMAN PRION PROTEIN (MUTANT E200K) FRAGMENT 90-231
+1HJM	2003-07-03	SOLUTION NMR	br=0	lens=[104]	up=['P04156']	mut=[]	org=['Homo sapiens']	HUMAN PRION PROTEIN AT PH 7.0
+1HJN	2003-07-03	SOLUTION NMR	br=0	lens=[104]	up=['P04156']	mut=[]	org=['Homo sapiens']	HUMAN PRION PROTEIN AT PH 7.0
+1TQB	2004-07-06	X-RAY DIFFRACTION	br=0	lens=[219, 212, 102]	up=['P23907']	mut=[]	org=['Mus musculus', 'Ovis aries']	Ovine recombinant PrP(114-234), VRQ variant in complex with the F
+1TPX	2004-07-06	X-RAY DIFFRACTION	br=0	lens=[219, 212, 121]	up=['P23907']	mut=[]	org=['Mus musculus', 'Ovis aries']	Ovine recombinant PrP(114-234), ARQ variant in complex with the F
+1SKH	2005-03-01	SOLUTION NMR	br=0	lens=[30]	up=['P10279']	mut=[]	org=['Bos taurus']	N-terminal (1-30) of bovine Prion protein
+1S4T	2004-01-27	SOLUTION NMR	br=0	lens=[21]	up=['P23907']	mut=[]	org=['Ovis aries']	Solution structure of synthetic 21mer peptide spanning region 135
+1QM3	1999-12-16	SOLUTION NMR	br=0	lens=[112]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	Human prion protein fragment 121-230
+1QM2	1999-12-16	SOLUTION NMR	br=0	lens=[112]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	Human prion protein fragment 121-230
+1QM1	1999-12-16	SOLUTION NMR	br=0	lens=[143]	up=['P04156']	mut=[]	org=['Homo sapiens']	Human prion protein fragment 90-230
+1QM0	1999-12-16	SOLUTION NMR	br=0	lens=[143]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	Human prion protein fragment 90-230
+1QLZ	1999-12-16	SOLUTION NMR	br=0	lens=[210]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	Human prion protein
+1QLX	1999-12-16	SOLUTION NMR	br=0	lens=[210]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	Human prion protein
+1OEI	2004-05-06	SOLUTION NMR	br=0	lens=[24]	up=['P04156']	mut=[]	org=['Homo sapiens']	Human prion protein 61-84
+1OEH	2004-04-23	SOLUTION NMR	br=0	lens=[8]	up=['P04156']	mut=[]	org=['Homo sapiens']	Human prion protein 61-68
+1M25	2002-07-17	SOLUTION NMR	br=0	lens=[26]	up=['P23907']	mut=[]	org=['Ovis aries']	STRUCTURE OF SYNTHETIC 26-MER PEPTIDE CONTAINING 145-169 SHEEP PR
+1LG4	2003-02-25	SOLUTION NMR	br=0	lens=[129]	up=['Q9UKY0']	mut=[]	org=['Homo sapiens']	NMR structure of the human doppel protein fragment 24-152
+1I4M	2002-02-27	X-RAY DIFFRACTION	br=0	lens=[108]	up=['P04156']	mut=[]	org=['Homo sapiens']	Crystal structure of the human prion protein reveals a mechanism 
+1I17	2001-03-07	SOLUTION NMR	br=0	lens=[107]	up=['Q9QUG3']	mut=[]	org=['Mus musculus']	NMR STRUCTURE OF MOUSE DOPPEL 51-157
+1HQO	2001-02-14	X-RAY DIFFRACTION	br=0	lens=[258]	up=['P23202']	mut=[]	org=['Saccharomyces cerevisiae']	CRYSTAL STRUCTURE OF THE NITROGEN REGULATION FRAGMENT OF THE YEAS
+1H0L	2003-01-30	SOLUTION NMR	br=0	lens=[112]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	HUMAN PRION PROTEIN 121-230 M166C/E221C
+1G6Y	2001-02-21	X-RAY DIFFRACTION	br=0	lens=[261]	up=['P23202']	mut=[]	org=['Saccharomyces cerevisiae']	CRYSTAL STRUCTURE OF THE GLOBULAR REGION OF THE PRION PROTEIN URE
+1G6W	2001-02-21	X-RAY DIFFRACTION	br=0	lens=[261]	up=['P23202']	mut=[]	org=['Saccharomyces cerevisiae']	CRYSTAL STRUCTURE OF THE GLOBULAR REGION OF THE PRION PROTEIN URE
+1G04	2002-01-23	SOLUTION NMR	br=0	lens=[26]	up=['P23907']	mut=[]	org=['Ovis aries']	SOLUTION STRUCTURE OF SYNTHETIC 26-MER PEPTIDE CONTAINING 145-169
+1FO7	2000-09-21	SOLUTION NMR	br=0	lens=[142]	up=['P04156']	mut=['E200K']	org=['Homo sapiens']	HUMAN PRION PROTEIN MUTANT E200K FRAGMENT 90-231
+1E1W	2000-07-20	SOLUTION NMR	br=0	lens=[104]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	Human prion protein variant R220K
+1E1U	2000-07-20	SOLUTION NMR	br=0	lens=[104]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	Human prion protein variant R220K
+1E1S	2000-07-21	SOLUTION NMR	br=0	lens=[104]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	Human prion protein variant S170N
+1E1P	2000-07-20	SOLUTION NMR	br=0	lens=[104]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	Human prion protein variant S170N
+1E1J	2000-07-20	SOLUTION NMR	br=0	lens=[104]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	Human prion protein variant M166V
+1E1G	2000-07-20	SOLUTION NMR	br=0	lens=[104]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	Human prion protein variant M166V
+1DX1	2000-07-20	SOLUTION NMR	br=0	lens=[219]	up=['P10279']	mut=[]	org=['Bos taurus']	BOVINE PRION PROTEIN RESIDUES 23-230
+1DWZ	2000-07-20	SOLUTION NMR	br=0	lens=[112]	up=['P10279']	mut=['YES']	org=['Bos taurus']	Bovine prion protein fragment 121-230
+1DWY	2000-07-20	SOLUTION NMR	br=0	lens=[112]	up=['P10279']	mut=['YES']	org=['Bos taurus']	Bovine prion protein fragment 121-230
+1CU4	2000-04-17	X-RAY DIFFRACTION	br=0	lens=[10, 217, 219]	up=[]	mut=[]	org=['Mus musculus']	CRYSTAL STRUCTURE OF THE ANTI-PRION FAB 3F4 IN COMPLEX WITH ITS P
+1B10	1998-12-02	SOLUTION NMR	br=0	lens=[142]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	SOLUTION NMR STRUCTURE OF RECOMBINANT SYRIAN HAMSTER PRION PROTEI
+11KR	2026-05-13	X-RAY DIFFRACTION	br=0	lens=[214, 232]	up=[]	mut=[]	org=['Mus musculus']	FabG1 targeting prion oligomers and fibrils
+1U3M	2005-01-04	SOLUTION NMR	br=0	lens=[117]	up=['P27177']	mut=[]	org=['Gallus gallus']	NMR structure of the chicken prion protein fragment 128-242
+1YJP	2005-06-14	X-RAY DIFFRACTION	br=0	lens=[7]	up=['P05453']	mut=[]	org=['Saccharomyces cerevisiae (strain ATCC 204508 / S288c)']	Structure of GNNQQNY from yeast prion Sup35
+2FJ3	2006-12-31	SOLUTION NMR	br=0	lens=[138]	up=['Q95211']	mut=[]	org=['Oryctolagus cuniculus']	NMR solution of rabbit Prion Protein (91-228)
+2KTM	2010-04-07	SOLUTION NMR	br=0	lens=[89]	up=['P23907']	mut=['I208A']	org=['Ovis aries']	Solution NMR structure of H2H3 domain of ovine prion protein (res
+2KU6	2010-06-09	SOLUTION NMR	br=0	lens=[113]	up=['P04925']	mut=['D167S, N173K']	org=['Mus musculus']	Mouse Prion Protein (121-231) with mutations D167S and N173K
+2L1D	2011-08-10	SOLUTION NMR	br=0	lens=[114]	up=['P04925']	mut=['Y169G']	org=['Mus musculus']	Mouse prion protein (121-231) containing the substitution Y169G
+2KUN	2010-08-25	SOLUTION NMR	br=0	lens=[148]	up=['P04156']	mut=['Q212P']	org=['Homo sapiens']	Three dimensional structure of HuPrP(90-231 M129 Q212P)
+2KU5	2010-06-09	SOLUTION NMR	br=0	lens=[113]	up=['P04925']	mut=['D167S']	org=['Mus musculus']	Mouse Prion Protein (121-231) with mutation D167S
+2KU4	2010-06-09	SOLUTION NMR	br=0	lens=[113]	up=['O97964']	mut=[]	org=['Equus caballus']	Horse prion protein
+2KKG	2009-11-10	SOLUTION NMR	br=0	lens=[85]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	NMR structure of the octarepeat region of prion protein bound to 
+2KJ3	2010-06-02	SOLID-STATE NMR	br=0	lens=[79]	up=['Q03689']	mut=[]	org=['Podospora anserina']	High-resolution structure of the HET-s(218-289) prion in its amyl
+2KFO	2009-06-16	SOLUTION NMR	br=0	lens=[114]	up=['P04925']	mut=['V166A']	org=['Mus musculus']	Mouse Prion Protein (121-231) with Mutation V166A
+2KFM	2009-06-16	SOLUTION NMR	br=0	lens=[114]	up=['P04925']	mut=['Y225A,Y226A']	org=['Mus musculus']	Mouse Prion Protein (121-231) with Mutations Y225A and Y226A
+2KFL	2009-06-16	SOLUTION NMR	br=0	lens=[112]	up=['Q58YZ3']	mut=[]	org=['Notamacropus eugenii']	Tammar Wallaby Prion Protein (121-230)
+2K5O	2008-12-09	SOLUTION NMR	br=0	lens=[114]	up=['P04925']	mut=[]	org=['Mus musculus']	Mouse Prion Protein (121-231) with Mutation S170N
+2K56	2008-09-23	SOLUTION NMR	br=0	lens=[113]	up=['Q8VHV5']	mut=[]	org=['Myodes glareolus']	Bank Vole Prion Protein (121-231)
+2K1D	2009-03-03	SOLUTION NMR	br=0	lens=[146]	up=['P04156']	mut=['D178N']	org=['Homo sapiens']	NMR Studies of a Pathogenic Mutant (D178N) of the Human Prion Pro
+2JOM	2008-01-29	SOLUTION NMR	br=0	lens=[148]	up=['Q95211']	mut=['I214V']	org=['Oryctolagus cuniculus']	NMR structure of rabbit prion protein mutation I214V
+2JOH	2008-02-19	SOLUTION NMR	br=0	lens=[148]	up=['Q95211']	mut=['S173N']	org=['Oryctolagus cuniculus']	NMR structure of rabbit prion protein mutation S173N
+2IV6	2006-11-28	SOLUTION NMR	br=0	lens=[23]	up=['P04156']	mut=['YES']	org=['Homo sapiens']	hPrP-173-195-D178N solution structure
+2IV5	2006-11-28	SOLUTION NMR	br=0	lens=[23]	up=['P04156']	mut=[]	org=['Homo sapiens']	hPrP-173-195 solution structure
+2IV4	2006-11-28	SOLUTION NMR	br=0	lens=[16]	up=['P04156']	mut=[]	org=['Homo sapiens']	hPrP180-195 structure
+2HH0	2006-12-26	X-RAY DIFFRACTION	br=0	lens=[9, 217, 210]	up=['P10279']	mut=['1-106 (mouse), 107-271 (human)']	org=['Bos taurus', 'Homo sapiens', 'Mus musculus']	Structure of an Anti-PrP Fab, P-Clone, in Complex with its Cognat
+29BR	2026-11-25	ELECTRON MICROSCOPY	br=0	lens=[132]	up=['P04925']	mut=[]	org=['Mus musculus']	Serial PMCA-generated prion fibril from reactions seeded with ex 
+21BQ	2026-07-22	ELECTRON MICROSCOPY	br=0	lens=[160]	up=[]	mut=[]	org=['Saccharomyces cerevisiae']	Cryo-EM structure of ex vivo Sup35 prion fibrils from yeast carry
+1Z65	2006-02-07	SOLUTION NMR	br=0	lens=[30]	up=['Q9QUG3']	mut=[]	org=['Mus musculus']	Mouse Doppel 1-30 peptide
+1YJO	2005-06-14	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P05453']	mut=[]	org=['Saccharomyces cerevisiae (strain ATCC 204508 / S288c)']	Structure of NNQQNY from yeast prion Sup35 with zinc acetate
+1Y2S	2004-12-28	SOLUTION NMR	br=0	lens=[113]	up=['P23907']	mut=[]	org=['Ovis aries']	Ovine Prion Protein Variant R168
+1Y16	2005-01-25	SOLUTION NMR	br=0	lens=[112]	up=['P04925']	mut=['S170N, N174T']	org=['Mus musculus']	mouse prion protein with mutations S170N and N174T
+1Y15	2004-12-28	SOLUTION NMR	br=0	lens=[112]	up=['P04925']	mut=['N174T']	org=['Mus musculus']	Mouse Prion Protein with mutation N174T
+1XYX	2004-11-28	SOLUTION NMR	br=0	lens=[112]	up=['P04925']	mut=[]	org=['Mus musculus']	mouse prion protein fragment 121-231
+1XYW	2004-12-28	SOLUTION NMR	br=0	lens=[111]	up=['P67986']	mut=[]	org=['Cervus canadensis nelsoni']	elk prion protein
+1XYU	2005-01-04	SOLUTION NMR	br=0	lens=[111]	up=['P23907']	mut=[]	org=['Ovis aries']	Solution structure of the sheep prion protein with polymorphism H
+1XYQ	2005-01-04	SOLUTION NMR	br=0	lens=[111]	up=['P49927']	mut=[]	org=['Sus scrofa']	NMR structure of the pig prion protein
+1XYK	2005-01-04	SOLUTION NMR	br=0	lens=[111]	up=['O46501']	mut=[]	org=['Canis lupus familiaris']	NMR Structure of the canine prion protein
+1XYJ	2005-01-04	SOLUTION NMR	br=0	lens=[111]	up=['O18754']	mut=[]	org=['Felis catus']	NMR Structure of the cat prion protein
+1XU0	2005-01-04	SOLUTION NMR	br=0	lens=[130]	up=['Q5S1W7']	mut=[]	org=['Xenopus laevis']	Solution structure of Xenopus laevis prion protein
+1UW3	2004-03-25	X-RAY DIFFRACTION	br=0	lens=[106]	up=['P23907']	mut=[]	org=['Ovis aries']	The crystal structure of the globular domain of sheep prion prote
+1U5L	2005-01-04	SOLUTION NMR	br=0	lens=[108]	up=['Q9I9C0']	mut=[]	org=['Trachemys scripta']	Solution Structure of the turtle prion protein fragment (121-226)
+1TQC	2004-07-06	X-RAY DIFFRACTION	br=0	lens=[219, 212, 102]	up=['P23907']	mut=[]	org=['Mus musculus', 'Ovis aries']	Ovine recombinant PrP(114-234), ARR variant in complex with the V
+2LV1	2012-09-19	SOLUTION NMR	br=0	lens=[147]	up=['P04156']	mut=['V210I']	org=['Homo sapiens']	Solution-state NMR structure of prion protein mutant V210I at neu
+2RMV	2007-12-18	SOLUTION NMR	br=0	lens=[26]	up=['P23907']	mut=['Y155A']	org=['Ovis aries']	Solution structure of synthetic 26-mer peptide containing 142-166
+3HJX	2010-01-12	X-RAY DIFFRACTION	br=0	lens=[106]	up=['P04156']	mut=['D178N']	org=['Homo sapiens']	Human prion protein variant D178N with V129
+3HJ5	2010-01-12	X-RAY DIFFRACTION	br=0	lens=[142]	up=['P04156']	mut=[]	org=['Homo sapiens']	Human prion protein variant V129 domain swapped dimer
+3HES	2010-01-12	X-RAY DIFFRACTION	br=0	lens=[142]	up=['P04156']	mut=['F198S']	org=['Homo sapiens']	Human prion protein variant F198S with M129
+3HER	2010-01-12	X-RAY DIFFRACTION	br=0	lens=[142]	up=['P04156']	mut=['F198S']	org=['Homo sapiens']	Human prion protein variant F198S with V129
+3HEQ	2010-01-12	X-RAY DIFFRACTION	br=0	lens=[142]	up=['P04156']	mut=['D178N']	org=['Homo sapiens']	Human prion protein variant D178N with M129
+3HAK	2010-01-12	X-RAY DIFFRACTION	br=0	lens=[103]	up=['P04156']	mut=[]	org=['Homo sapiens']	Human prion protein variant V129
+3HAF	2010-01-12	X-RAY DIFFRACTION	br=0	lens=[142]	up=['P04156']	mut=[]	org=['Homo sapiens']	Human prion protein variant V129 domain swapped dimer
+3FVA	2009-06-30	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P67986']	mut=[]	org=['Cervus canadensis nelsoni']	NNQNTF segment from elk prion
+32NH	2026-11-25	ELECTRON MICROSCOPY	br=0	lens=[132]	up=['P04925']	mut=[]	org=['Mus musculus']	MRC3 conformer 4 (MRC3-C4) mouse prion fibril from terminal infec
+2XKU	2011-02-09	SOLUTION NMR	br=0	lens=[94]	up=['P61769']	mut=[]	org=['Homo sapiens']	Prion-like conversion during amyloid formation at atomic resoluti
+2XKS	2011-02-16	SOLUTION NMR	br=0	lens=[99]	up=['P61769']	mut=[]	org=['Homo sapiens']	Prion-like conversion during amyloid formation at atomic resoluti
+2W9E	2009-02-03	X-RAY DIFFRACTION	br=0	lens=[212, 215, 113]	up=['P01837', 'P04156']	mut=[]	org=['Homo sapiens', 'Mus musculus']	Structure of ICSM 18 (anti-Prp therapeutic antibody) Fab fragment
+2W9D	2009-02-03	X-RAY DIFFRACTION	br=0	lens=[212, 215]	up=['P01837']	mut=[]	org=['Mus musculus']	Structure of Fab fragment of the ICSM 18 - anti-Prp therapeutic a
+2RU7	2014-05-21	SOLUTION NMR	br=0	lens=[12, 12]	up=['P10279']	mut=[]	org=['Bos taurus']	Refined structure of RNA aptamer in complex with the partial bind
+2RSK	2013-02-13	SOLUTION NMR	br=0	lens=[12, 12]	up=['P10279']	mut=[]	org=['Bos taurus']	RNA aptamer against prion protein in complex with the partial bin
+2RQJ	2009-11-17	SOLUTION NMR	br=0	lens=[12]	up=[]	mut=[]	org=[]	Quadruplex structure of an RNA aptamer against bovine prion prote
+2RNM	2008-04-01	SOLUTION NMR	br=0	lens=[79]	up=['Q03689']	mut=[]	org=['Podospora anserina']	Structure of The HET-s(218-289) prion in its amyloid form obtaine
+2RMW	2007-12-18	SOLUTION NMR	br=0	lens=[26]	up=['P23907']	mut=['R156A']	org=['Ovis aries']	Solution structure of synthetic 26-mer peptide containing 142-166
+2ONX	2007-02-06	X-RAY DIFFRACTION	br=0	lens=[4]	up=[]	mut=[]	org=[]	NNQQ peptide corresponding to residues 8-11 of yeast prion sup35 
+2OMM	2007-01-30	X-RAY DIFFRACTION	br=0	lens=[7]	up=['P05453']	mut=[]	org=['Saccharomyces cerevisiae (strain ATCC 204508 / S288c)']	GNNQQNY peptide corresponding to residues 7-13 of yeast prion sup
+2OLX	2007-01-30	X-RAY DIFFRACTION	br=0	lens=[4]	up=[]	mut=[]	org=[]	Structure of NNQQ Peptide from Yeast Prion SUP35
+2OL9	2007-01-30	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P04156']	mut=[]	org=['Homo sapiens']	Peptide corresponding to residues 170-175 of human prion
+2N53	2016-05-25	SOLUTION NMR	br=0	lens=[154]	up=['P23907']	mut=[]	org=['Ovis aries']	Solution structure of ovis aries prp
+2N2C	2015-12-02	SOLUTION NMR	br=0	lens=[43]	up=['Q13148']	mut=[]	org=['Homo sapiens']	NMR Structure of TDP-43 prion-like hydrophobic helix in DPC
+2MV9	2015-10-07	SOLUTION NMR	br=0	lens=[150]	up=['P23907']	mut=[]	org=['Ovis aries']	Solution structure of Ovis Aries PrP with mutation delta193-196
+2MV8	2015-10-07	SOLUTION NMR	br=0	lens=[146]	up=['P23907']	mut=[]	org=['Ovis aries']	Solution structure of Ovis Aries PrP with mutation delta190-197
+2M8T	2013-09-11	SOLUTION NMR	br=0	lens=[146]	up=['P04156']	mut=['V209M']	org=['Homo sapiens']	Solution NMR structure of the V209M variant of the human prion pr
+2M1J	2013-10-16	SOLUTION NMR	br=0	lens=[30]	up=['Q9GJY2']	mut=[]	org=['Ovis aries']	Ovine Doppel Signal peptide (1-30)
+2LSB	2012-06-27	SOLUTION NMR	br=0	lens=[142]	up=['P04156']	mut=[]	org=['Homo sapiens']	Solution-state NMR structure of the human prion protein
+2LH8	2011-09-14	SOLUTION NMR	br=0	lens=[104]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	Syrian hamster prion protein with thiamine
+2LFT	2012-06-27	SOLUTION NMR	br=0	lens=[142]	up=['P04156']	mut=['E219K']	org=['Homo sapiens']	Human prion protein with E219K protective polymorphism
+2LEJ	2011-08-17	SOLUTION NMR	br=0	lens=[147]	up=['P04156']	mut=['V210I']	org=['Homo sapiens']	human prion protein mutant HuPrP(90-231, M129, V210I)
+2LBG	2011-12-07	SOLUTION NMR	br=0	lens=[27]	up=['P04156']	mut=[]	org=['Homo sapiens']	Structure of the CHR of the Prion protein in DPC Micelles
+2L40	2011-08-10	SOLUTION NMR	br=0	lens=[114]	up=['P04925']	mut=['Y169A']	org=['Mus musculus']	Mouse prion protein (121-231) containing the substitution Y169A
+2L39	2011-08-10	SOLUTION NMR	br=0	lens=[114]	up=['P04925']	mut=[]	org=['Mus musculus']	Mouse prion protein fragment 121-231 AT 37 C
+2L1K	2011-08-10	SOLUTION NMR	br=0	lens=[114]	up=['P04925']	mut=['Y169A, Y225A, Y226A']	org=['Mus musculus']	Mouse prion protein (121-231) containing the substitutions Y169A,
+2L1H	2011-08-10	SOLUTION NMR	br=0	lens=[114]	up=['P04925']	mut=[]	org=['Mus musculus']	Mouse prion protein fragment 121-231 at 20 C
+2L1E	2011-08-10	SOLUTION NMR	br=0	lens=[114]	up=['P04925']	mut=['F175A']	org=['Mus musculus']	Mouse prion protein (121-231) containing the substitution F175A
+4KML	2014-02-19	X-RAY DIFFRACTION	br=0	lens=[130, 241]	up=['P04156']	mut=[]	org=['Homo sapiens', 'Lama glama']	Probing the N-terminal beta-sheet conversion in the crystal struc
+5K2F	2016-09-14	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[6]	up=['P05453']	mut=[]	org=['Saccharomyces cerevisiae']	Structure of NNQQNY from yeast prion Sup35 with cadmium acetate d
+5K2E	2016-09-14	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[6]	up=['P05453']	mut=[]	org=['Saccharomyces cerevisiae']	Structure of NNQQNY from yeast prion Sup35 with zinc acetate dete
+4YXL	2015-09-23	X-RAY DIFFRACTION	br=0	lens=[213, 218, 166]	up=['P04273']	mut=[]	org=['Mesocricetus auratus', 'Mus musculus']	Crystal structure of Syrian hamster prion protein complexed with 
+4YXK	2015-09-23	X-RAY DIFFRACTION	br=0	lens=[213, 218, 135]	up=['P67986']	mut=[]	org=['Cervus canadensis nelsoni', 'Mus musculus']	Crystal structure of Elk prion protein complexed with POM1 FAB
+4YXH	2015-09-23	X-RAY DIFFRACTION	br=0	lens=[213, 218, 135]	up=['P47852']	mut=[]	org=['Mus musculus', 'Odocoileus hemionus']	Crystal structure of Deer prion protein complexed with POM1 FAB
+4YX2	2015-09-23	X-RAY DIFFRACTION	br=0	lens=[213, 218, 163]	up=['P10279']	mut=[]	org=['Bos taurus', 'Mus musculus']	Crystal structure of Bovine prion protein complexed with POM1 FAB
+4WN3	2015-12-23	X-RAY DIFFRACTION	br=0	lens=[232]	up=['P13298']	mut=[]	org=['Saccharomyces cerevisiae S288C']	Crystal structure of Saccharomyces cerevisiae OMP synthase in com
+4WML	2015-12-23	X-RAY DIFFRACTION	br=0	lens=[231]	up=['P13298']	mut=[]	org=['Saccharomyces cerevisiae S288C']	Crystal structure of Saccharomyces cerevisiae OMP synthase in com
+4WBV	2015-05-27	X-RAY DIFFRACTION	br=0	lens=[6]	up=[]	mut=[]	org=['synthetic construct']	Crystal structure of a prion peptide
+4WBU	2015-05-27	X-RAY DIFFRACTION	br=0	lens=[6]	up=[]	mut=[]	org=['synthetic construct']	prion peptide
+4W71	2015-05-27	X-RAY DIFFRACTION	br=0	lens=[7]	up=[]	mut=[]	org=['synthetic construct']	Crystal structure of a prion peptide
+4W67	2015-05-27	X-RAY DIFFRACTION	br=0	lens=[7]	up=[]	mut=[]	org=['synthetic construct']	Crystal structure of Prp peptide
+4W5Y	2015-05-27	X-RAY DIFFRACTION	br=0	lens=[7]	up=[]	mut=[]	org=['synthetic construct']	Crystal structure of Prp pepttide
+4W5P	2015-05-27	X-RAY DIFFRACTION	br=0	lens=[7]	up=[]	mut=[]	org=['synthetic construct']	Prp peptide
+4W5M	2015-05-27	X-RAY DIFFRACTION	br=0	lens=[7]	up=[]	mut=[]	org=['synthetic construct']	Prp peptide
+4W5L	2015-05-27	X-RAY DIFFRACTION	br=0	lens=[7]	up=[]	mut=[]	org=['synthetic construct']	Crystal structure of a prp peptide
+4UBZ	2015-05-27	X-RAY DIFFRACTION	br=0	lens=[6]	up=[]	mut=[]	org=['synthetic construct']	Crystal structure of a prion peptide
+4UBY	2015-05-27	X-RAY DIFFRACTION	br=0	lens=[6]	up=[]	mut=[]	org=['synthetic construct']	Crystal structure of a polymorphic beta1 peptide
+4TUT	2015-05-27	X-RAY DIFFRACTION	br=0	lens=[6]	up=[]	mut=[]	org=['synthetic construct']	Structure of a Prion peptide
+4N9O	2014-01-22	X-RAY DIFFRACTION	br=0	lens=[130, 142]	up=['P04156']	mut=[]	org=['Homo sapiens', 'Lama glama']	Probing the N-terminal beta-sheet conversion in the crystal struc
+4MA8	2014-01-22	X-RAY DIFFRACTION	br=0	lens=[213, 218, 114]	up=['P04925']	mut=[]	org=['Mus musculus']	Crystal structure of mouse prion protein complexed with Chlorprom
+4MA7	2014-01-22	X-RAY DIFFRACTION	br=0	lens=[213, 218, 114]	up=['P04925']	mut=[]	org=['Mus musculus']	Crystal structure of mouse prion protein complexed with Promazine
+4J8R	2013-05-22	X-RAY DIFFRACTION	br=0	lens=[16, 220, 210]	up=['P04925']	mut=[]	org=['Mus musculus']	Structure of an octapeptide repeat of the prion protein bound to 
+4HMR	2013-05-15	X-RAY DIFFRACTION	br=0	lens=[132]	up=['Q95211']	mut=['S170N, S174N']	org=['Oryctolagus cuniculus']	Crystal structure of mutant rabbit PRP 121-230 (S170N/S174N)
+4HMM	2013-05-15	X-RAY DIFFRACTION	br=0	lens=[132]	up=['Q95211']	mut=['S174N']	org=['Oryctolagus cuniculus']	Crystal structure of mutant rabbit PRP 121-230 (S174N)
+4HLS	2013-05-15	X-RAY DIFFRACTION	br=0	lens=[132]	up=['Q95211']	mut=['S170N']	org=['Oryctolagus cuniculus']	Crystal structure of mutant rabbit PRP 121-230 (S170N)
+4H88	2013-07-31	X-RAY DIFFRACTION	br=0	lens=[213, 218, 111]	up=['P04925']	mut=[]	org=['Mus musculus']	Structure of POM1 FAB fragment complexed with mouse PrPc Fragment
+4E1I	2013-03-06	X-RAY DIFFRACTION	br=0	lens=[6, 6]	up=['P04156']	mut=[]	org=['Homo sapiens']	Fragment of human prion protein
+4E1H	2013-03-06	X-RAY DIFFRACTION	br=0	lens=[6, 6]	up=['P04156']	mut=[]	org=['Homo sapiens']	Fragment of human prion protein
+4DGI	2012-10-31	X-RAY DIFFRACTION	br=0	lens=[213, 218, 111]	up=['P04156']	mut=[]	org=['Homo sapiens', 'Mus musculus']	Structure of POM1 FAB fragment complexed with human PrPc Fragment
+3O79	2010-11-24	X-RAY DIFFRACTION	br=0	lens=[105]	up=['Q9TSF8']	mut=[]	org=['Oryctolagus cuniculus']	Crystal Structure of Wild-type Rabbit PrP 126-230
+3NVH	2011-03-02	X-RAY DIFFRACTION	br=0	lens=[7]	up=['P04925']	mut=[]	org=['Mus musculus']	MIHFGND segment 137-143 from mouse prion
+3NVG	2011-03-02	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P04925']	mut=[]	org=['Mus musculus']	MIHFGN segment 137-142 from mouse prion
+3NVF	2011-03-02	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P04156']	mut=[]	org=['Homo sapiens']	IIHFGS segment 138-143 from human prion
+3NVE	2011-03-02	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	MMHFGN segment 138-143 from Syrian Hamster prion
+3NHD	2010-08-04	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P04156']	mut=['M129V']	org=['Homo sapiens']	GYVLGS segment 127-132 from human prion with V129
+3NHC	2010-08-04	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P04156']	mut=[]	org=['Homo sapiens']	GYMLGS segment 127-132 from human prion with M129
+3MD5	2011-05-25	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P04156']	mut=[]	org=['Homo sapiens']	Prion peptide
+3MD4	2011-05-25	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P04156']	mut=[]	org=['Homo sapiens']	Prion peptide
+6LNI	2020-06-10	ELECTRON MICROSCOPY	br=0	lens=[210]	up=['P04156']	mut=[]	org=['Homo sapiens']	Cryo-EM structure of amyloid fibril formed by full-length human p
+6S47	2019-07-24	ELECTRON MICROSCOPY	br=0	lens=[243, 175, 972, 318, 151, 62, 55, 66, 81, 118, 107, 134, 296, 144, 129, 87, 120, 143, 145, 135, 142, 141, 136, 361, 150, 142, 155, 105, 196, 199, 189, 236, 224, 260, 386, 239, 253, 254, 251, 1707, 91, 105, 25, 127, 50, 252, 77, 87, 99, 119, 121, 106, 129, 112, 104, 58, 158, 148, 135, 126, 141, 155, 136, 120, 159, 172, 188, 121, 185, 183, 198, 203, 137, 198, 169, 220, 191, 233, 3149]	up=['A0A1L4AA68', 'B3RHV0', 'O13516', 'P02406', 'P02407', 'P04449', 'P04456', 'P04650', 'P05737', 'P05738', 'P05740', 'P05743', 'P05744', 'P05745', 'P05747', 'P05748', 'P05749', 'P05750', 'P05756', 'P05759', 'P06367', 'P07280', 'P0C0V8', 'P0C0W1', 'P0C2H6', 'P0C2H8', 'P0CH08', 'P0CX23', 'P0CX25', 'P0CX27', 'P0CX29', 'P0CX31', 'P0CX33', 'P0CX35', 'P0CX37', 'P0CX39', 'P0CX41', 'P0CX45', 'P0CX47', 'P0CX49', 'P0CX51', 'P0CX55', 'P0CX82', 'P0CX84', 'P0CX87', 'P10664', 'P14120', 'P14126', 'P17076', 'P25443', 'P26321', 'P26784', 'P26786', 'P32905', 'P35997', 'P36105', 'P38011', 'P38061', 'P38701', 'P39939', 'P41057', 'P41805', 'P48589', 'P49166', 'P49167', 'P87262', 'Q01855', 'Q02326', 'Q02753', 'Q08745', 'Q08972', 'Q12690', 'Q3E757', 'Q3E792', 'Q3E7X9']	mut=[]	org=['Saccharomyces cerevisiae']	Saccharomyces cerevisiae 80S ribosome bound with ABCF protein New
+7N2J	2022-06-01	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[9]	up=[]	mut=[]	org=['Homo sapiens']	MicroED structure of a mutant mammalian prion segment phased by A
+7RVF	2022-08-24	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[9]	up=['Q8VHV5']	mut=['Y169F']	org=['Myodes glareolus']	Segment from the Y169F mutant of the bank vole prion protein 168-
+7RVE	2022-08-24	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[9]	up=['P04156']	mut=['S170N']	org=['Homo sapiens']	Segment from the S170N mutant of the human prion protein 168-176 
+7RVD	2022-08-24	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[9]	up=['P04925']	mut=[]	org=['Mus musculus']	Segment from the mouse/cow prion protein 168-176 QYSNQNNFV
+7RVC	2022-08-24	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[9]	up=['P04156']	mut=[]	org=['Homo sapiens']	Segment from the human prion protein 168-176 EYSNQNNFV
+7RL4	2022-07-27	ELECTRON MICROSCOPY	br=0	lens=[126]	up=['P04156']	mut=[]	org=['Homo sapiens']	Cryo-EM structure of human PrP23-144 amyloid fibrils
+7QIG	2022-07-27	ELECTRON MICROSCOPY	br=0	lens=[132]	up=['P04925']	mut=[]	org=['Mus musculus']	Infectious mouse-adapted RML scrapie prion fibril purified from t
+7N2L	2022-06-01	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[9]	up=[]	mut=[]	org=['synthetic construct']	MicroED structure of a mutant mammalian prion segment
+7N2K	2022-06-01	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[6]	up=[]	mut=[]	org=['Saccharomyces cerevisiae']	MicroED structure of sequence variant of repeat segment of the ye
+7N2H	2022-06-01	X-RAY DIFFRACTION	br=0	lens=[6]	up=[]	mut=[]	org=['Saccharomyces cerevisiae']	X-Ray structure of a sequence variant of a repeat segment of the 
+7MKG	2021-07-28	ELECTRON MICROSCOPY	br=0	lens=[441]	up=['P10636']	mut=[]	org=['Homo sapiens']	Straight tau filament extracted from PrP-CAA Patient brain tissue
+7MKF	2021-07-28	ELECTRON MICROSCOPY	br=0	lens=[441]	up=['P10636']	mut=[]	org=['Homo sapiens']	Paired helical tau filament extracted from PrP-CAA Patient brain 
+7LNA	2021-09-01	ELECTRON MICROSCOPY	br=0	lens=[142]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	Infectious mammalian prion fibril (263K scrapie)
+7KLD	2021-09-01	X-RAY DIFFRACTION	br=0	lens=[7, 106]	up=['Q2FXS9']	mut=[]	org=['Staphylococcus aureus']	Crystal Structure of an Essential Ribosomal Processing Protease P
+7JVS	2021-09-01	X-RAY DIFFRACTION	br=0	lens=[14, 106]	up=['Q2FXS9', 'Q2FXT0']	mut=['C34S, N63Q']	org=['Staphylococcus aureus']	Crystal Structure of an Essential Ribosomal Processing Protease P
+7FHQ	2022-07-06	SOLUTION NMR	br=0	lens=[142]	up=['P04156']	mut=[]	org=['Homo sapiens']	Solution structure of the pathogenic mutant G131V of Human prion 
+7ELJ	2021-04-28	SOLUTION NMR	br=0	lens=[4, 30, 21]	up=['P01317']	mut=[]	org=['Bos taurus', 'Homo sapiens']	Prion Derived Tetrapeptide Stabilizes Thermolabile Insulin via Co
+7DWV	2021-10-13	ELECTRON MICROSCOPY	br=0	lens=[210]	up=['P04156']	mut=['E196K']	org=['Homo sapiens']	Cryo-EM structure of amyloid fibril formed by familial prion dise
+6UUR	2020-04-15	ELECTRON MICROSCOPY	br=0	lens=[85]	up=['P04156']	mut=[]	org=['Homo sapiens']	Human prion protein fibril, M129 variant
+6SV2	2020-07-29	X-RAY DIFFRACTION	br=0	lens=[113, 215, 212]	up=['P04156']	mut=[]	org=['Homo sapiens', 'Mus musculus']	Human prion protein (PrP) fragment 119-231 (G127V M129 variant) c
+6SUZ	2020-08-12	X-RAY DIFFRACTION	br=0	lens=[211, 215, 99]	up=['P04156']	mut=[]	org=['Homo sapiens', 'Mus musculus']	Human prion protein (PrP) fragment 119-231 (G127V V129 variant) c
+6PQA	2020-04-15	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P04156']	mut=[]	org=['Homo sapiens']	GAVVGG segment 119-124 from human prion
+6PQ5	2020-04-15	X-RAY DIFFRACTION	br=0	lens=[6]	up=['P04156']	mut=[]	org=['Homo sapiens']	AGAAAA segment 113-118 from human prion
+6K84	2020-04-01	SOLUTION NMR	br=0	lens=[25]	up=[]	mut=[]	org=['synthetic construct']	Structure of anti-prion RNA aptamer
+6HHD	2019-12-11	X-RAY DIFFRACTION	br=0	lens=[125, 107, 124, 108]	up=['P04925']	mut=[]	org=['Camelus dromedarius', 'Mus musculus']	Mouse Prion Protein in complex with Nanobody 484
+6HER	2019-12-04	X-RAY DIFFRACTION	br=0	lens=[124, 110]	up=['P04925']	mut=[]	org=['Camelus dromedarius', 'Mus musculus']	Mouse prion protein in complex with Nanobody 484
+6HEQ	2019-12-04	X-RAY DIFFRACTION	br=0	lens=[122]	up=[]	mut=[]	org=['Camelus dromedarius']	Prion nanobody 484
+6FNV	2019-08-28	SOLUTION NMR	br=0	lens=[140]	up=['P47852']	mut=[]	org=['Odocoileus hemionus']	Solution structure of mule deer prion protein with polymorphism S
+6EKA	2018-10-10	SOLID-STATE NMR	br=0	lens=[78]	up=['B2B1E9']	mut=[]	org=['Podospora anserina S mat+']	Solid-state MAS NMR structure of the HELLF prion amyloid fibrils
+6DU9	2019-07-03	X-RAY DIFFRACTION	br=0	lens=[141]	up=['P04156']	mut=[]	org=['Homo sapiens']	Crystal Structure of Human Prion Protein 90-231
+6BTK	2018-01-17	X-RAY DIFFRACTION	br=0	lens=[9]	up=['Q8VHV5']	mut=[]	org=['Myodes glareolus']	Segment from bank vole prion protein 168-176 QYNNQNNFV
+6AXZ	2018-01-17	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[9]	up=['Q8VHV5']	mut=[]	org=['Myodes glareolus']	Segment from bank vole prion protein 168-176 QYNNQNNFV
+6AQ7	2018-04-04	X-RAY DIFFRACTION	br=0	lens=[216, 214, 122]	up=['P04925']	mut=[]	org=['Mus musculus']	Structure of POM6 FAB fragment complexed with mouse PrPc
+5YJ5	2018-04-11	SOLUTION NMR	br=0	lens=[142]	up=['P04156']	mut=[]	org=['Homo sapiens']	structure for wildtype Human prion protein (M129)
+5YJ4	2018-04-11	SOLUTION NMR	br=0	lens=[142]	up=['P04156']	mut=[]	org=['Homo sapiens']	structure for the protective mutant G127V of Human prion protein
+5L6R	2016-10-05	SOLUTION NMR	br=0	lens=[145]	up=['P04156']	mut=[]	org=['Homo sapiens']	PrP226* - Solution-state NMR structure of truncated human prion p
+5K2H	2016-09-14	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[7]	up=['P05453']	mut=[]	org=['Saccharomyces cerevisiae']	Structure of GNNQQNY from yeast prion Sup35 in space group P21212
+5K2G	2016-09-14	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[7]	up=['P05453']	mut=[]	org=['Saccharomyces cerevisiae']	Structure of GNNQQNY from yeast prion Sup35 in space group P21 de
+7UMQ	2022-07-27	ELECTRON MICROSCOPY	br=0	lens=[62]	up=['P04156']	mut=[]	org=['Homo sapiens']	Structure of Type I Prion filaments from Gerstmann-Straussler-Sch
+9KTY	2025-12-03	ELECTRON MICROSCOPY	br=0	lens=[91]	up=['P31483']	mut=[]	org=['Homo sapiens']	Cryo-EM structure of the TIA-1 prion-like domain amyloid fibril, 
+9KTZ	2025-12-03	ELECTRON MICROSCOPY	br=0	lens=[91]	up=['P31483']	mut=['G355R']	org=['Homo sapiens']	Cryo-EM structure of the TIA-1 prion-like domain amyloid fibril, 
+9U0X	2026-11-25	ELECTRON MICROSCOPY	br=0	lens=[132]	up=['P04925']	mut=[]	org=['Mus musculus']	MRC3 conformer 1 (MRC3-C1) mouse prion fibril from terminal infec
+9U0Y	2026-11-25	ELECTRON MICROSCOPY	br=0	lens=[132]	up=['P04925']	mut=[]	org=['Mus musculus']	MRC3 conformer 2 (MRC3-C2) mouse prion fibril from terminal infec
+9U0Z	2026-11-25	ELECTRON MICROSCOPY	br=0	lens=[132]	up=['P04925']	mut=[]	org=['Mus musculus']	MRC3 conformer 3 (MRC3-C3) mouse prion fibril from terminal infec
+9U10	2026-11-25	ELECTRON MICROSCOPY	br=0	lens=[135]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	HaMRC3 conformer 1 (HaMRC3-C1) hamster prion fibril from terminal
+9U11	2026-11-25	ELECTRON MICROSCOPY	br=0	lens=[134]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	HaMRC3 conformer 2 (HaMRC3-C2) hamster prion fibril from terminal
+9U13	2026-11-25	ELECTRON MICROSCOPY	br=0	lens=[135]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	HaMRC3 conformer 4 (HaMRC3-C4) hamster prion fibril from terminal
+9U12	2026-11-25	ELECTRON MICROSCOPY	br=0	lens=[135]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	HaMRC3 conformer 3 (HaMRC3-C3) hamster prion fibril from terminal
+9U0W	2026-11-25	ELECTRON MICROSCOPY	br=0	lens=[134]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	Sc237 conformer 2 (Sc237-C2) hamster prion fibril from terminal i
+9U0V	2026-11-25	ELECTRON MICROSCOPY	br=0	lens=[135]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	Sc237 conformer 1 (Sc237-C1) hamster prion fibril from terminal i
+9LUX	2025-06-11	X-RAY DIFFRACTION	br=0	lens=[271]	up=['P27177']	mut=[]	org=['Gallus gallus', 'Mus musculus']	Single-chain Fv antibody of G2 fused with antigen peptide from ch
+9DMZ	2024-11-06	ELECTRON MICROSCOPY	br=0	lens=[256]	up=['Q7JIQ1']	mut=[]	org=['Odocoileus virginianus']	Glycosylated chronic wasting disease prion fibril
+9DMY	2024-11-06	ELECTRON MICROSCOPY	br=0	lens=[256]	up=['Q7JIQ1']	mut=[]	org=['Odocoileus virginianus']	Chronic wasting disease prion fibril
+8WZX	2024-05-01	ELECTRON MICROSCOPY	br=0	lens=[123]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	Cryo-EM structure of the hamster prion 23-144 fibril at pH 3.7
+8SPA	2024-05-08	ELECTRON MICROSCOPY	br=0	lens=[49]	up=['Q8NE35']	mut=[]	org=['Homo sapiens']	Structural insights into cellular control of the human CPEB3 prio
+8EFU	2022-11-02	ELECTRON MICROSCOPY	br=0	lens=[231]	up=['P04925']	mut=['S233Stop']	org=['Mus musculus']	a22L prion fibril
+8DJA	2022-09-07	ELECTRON MICROSCOPY	br=0	lens=[123]	up=['P04925']	mut=[]	org=['Mus musculus']	Cryo-EM structure of mouse PrP23-144 amyloid fibrils (polymorph 1
+8A00	2023-01-18	ELECTRON MICROSCOPY	br=0	lens=[136]	up=['P04925']	mut=[]	org=['Mus musculus']	Infectious mouse-adapted ME7 scrapie prion fibril purified from t
+7YAT	2022-07-27	ELECTRON MICROSCOPY	br=0	lens=[25]	up=['P04273']	mut=[]	org=['Mesocricetus auratus']	CryoEM tetra protofilament structure of the hamster prion 108-144
+7VI5	2022-09-28	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[10]	up=['P31483']	mut=[]	org=['Homo sapiens']	Electron crystallographic structure of TIA-1 prion-like domain, w
+7VI4	2022-09-28	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[10]	up=['P31483']	mut=['A381T']	org=['Homo sapiens']	Electron crystallographic structure of TIA-1 prion-like domain, A
+7UN5	2022-07-27	ELECTRON MICROSCOPY	br=0	lens=[62]	up=['P04156']	mut=[]	org=['Homo sapiens']	Structure of Type II Prion filaments from Gerstmann-Straussler-Sc
+7TD6	2022-07-20	ELECTRON MICROSCOPY	br=0	lens=[254]	up=['P04925']	mut=[]	org=['Mus musculus']	aRML prion fibril
+7RVL	2022-08-24	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[9]	up=['P04156']	mut=['Y169F']	org=['Homo sapiens']	Segment from the Y169F mutant of the human prion protein 168-176 
+7RVK	2022-08-24	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[7]	up=['P04156']	mut=['Y169G']	org=['Homo sapiens']	Segment from Y169G mutant of the human prion protein 169-175 GSNQ
+7RVJ	2022-08-24	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[7]	up=['P04156']	mut=[]	org=['Homo sapiens']	Segment from the human prion protein 169-175 YSNQNNF
+7RVI	2022-08-24	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[9]	up=['G5B4V6']	mut=[]	org=['Heterocephalus glaber']	Segment from naked mole rat (elk T174S) prion protein 168-176 QYN
+7RVH	2022-08-24	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[9]	up=['Q8VHV5']	mut=['Q172E']	org=['Myodes glareolus']	Q172E mutant of the bank vole prion protein 168-176 QYNNENNFV
+7RVG	2022-08-24	ELECTRON CRYSTALLOGRAPHY	br=0	lens=[9]	up=['Q95211']	mut=[]	org=['Oryctolagus cuniculus']	Segment from rabbit/pig prion protein 168-176 QYSNQNSFV

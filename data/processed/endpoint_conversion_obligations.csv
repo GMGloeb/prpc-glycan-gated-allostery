@@ -1,0 +1,27 @@
+pdb_id,origin,species,glycosylated_model,resolved_human_span,n_core_125_227_resolved,n_comparable_native_contacts,n_broken_native_contacts,n_persisting_native_contacts,frac_native_broken,n_nonnative_contacts_125_227,frac_broken_beta1_beta2,n_beta1_beta2,frac_broken_alpha1_to_core,n_alpha1_to_core,frac_broken_conserved_core,n_conserved_core,frac_broken_alpha2_alpha3_packing,n_alpha2_alpha3_packing,frac_broken_alpha2_alpha3_loop_contacts,n_alpha2_alpha3_loop_contacts,title
+29BR,ex_vivo_brain_or_gss,Mus musculus,Y,95-226,102,230,213,17,0.926,30,0.545,11,1.0,5,0.889,9,0.929,14,1.0,24,Serial PMCA-generated prion fibril from reactions seeded with ex vivo RML prions
+32NH,ex_vivo_brain_or_gss,Mus musculus,Y,95-226,102,230,210,20,0.913,28,0.909,11,1.0,5,0.889,9,0.857,14,1.0,24,MRC3 conformer 4 (MRC3-C4) mouse prion fibril from terminal infected mouse brain
+7LNA,ex_vivo_brain_or_gss,Mesocricetus auratus,Y,95-227,100,225,210,15,0.933,29,0.909,11,1.0,5,0.889,9,0.929,14,1.0,17,Infectious mammalian prion fibril (263K scrapie)
+7QIG,ex_vivo_brain_or_gss,Mus musculus,Y,95-226,102,230,211,19,0.917,42,0.545,11,1.0,5,0.889,9,0.786,14,0.958,24,Infectious mouse-adapted RML scrapie prion fibril purified from terminally-infec
+7TD6,ex_vivo_brain_or_gss,Mus musculus,Y,94-231,103,232,214,18,0.922,35,0.545,11,1.0,5,0.889,9,0.786,14,0.958,24,aRML prion fibril
+7UMQ,ex_vivo_brain_or_gss,Homo sapiens,Y,80-141,17,1,1,0,1.0,1,,0,,0,,0,,0,,0,Structure of Type I Prion filaments from Gerstmann-Straussler-Scheinker disease
+7UN5,ex_vivo_brain_or_gss,Homo sapiens,Y,80-141,17,1,1,0,1.0,1,,0,,0,,0,,0,,0,Structure of Type II Prion filaments from Gerstmann-Straussler-Scheinker disease
+8A00,ex_vivo_brain_or_gss,Mus musculus,Y,95-230,103,232,215,17,0.927,47,0.909,11,1.0,5,0.889,9,0.786,14,0.917,24,Infectious mouse-adapted ME7 scrapie prion fibril purified from terminally-infec
+8EFU,ex_vivo_brain_or_gss,Mus musculus,Y,95-227,103,232,216,16,0.931,32,0.818,11,1.0,5,0.889,9,0.857,14,1.0,24,a22L prion fibril
+9DMY,ex_vivo_brain_or_gss,Odocoileus virginianus,Y,88-226,102,230,213,17,0.926,41,0.909,11,1.0,5,0.889,9,0.857,14,0.917,24,Chronic wasting disease prion fibril
+9DMZ,ex_vivo_brain_or_gss,Odocoileus virginianus,Y,88-226,102,230,214,16,0.93,38,0.909,11,1.0,5,0.889,9,0.929,14,0.917,24,Glycosylated chronic wasting disease prion fibril
+9U0V,ex_vivo_brain_or_gss,Mesocricetus auratus,Y,95-229,103,232,216,16,0.931,39,0.909,11,1.0,5,0.889,9,0.929,14,1.0,24,Sc237 conformer 1 (Sc237-C1) hamster prion fibril from terminal infected hamster
+9U0W,ex_vivo_brain_or_gss,Mesocricetus auratus,Y,95-228,103,232,213,19,0.918,35,0.909,11,1.0,5,0.889,9,0.857,14,0.958,24,Sc237 conformer 2 (Sc237-C2) hamster prion fibril from terminal infected hamster
+9U0X,ex_vivo_brain_or_gss,Mus musculus,Y,95-226,102,230,213,17,0.926,28,0.909,11,1.0,5,0.889,9,0.857,14,1.0,24,MRC3 conformer 1 (MRC3-C1) mouse prion fibril from terminal infected mouse brain
+9U0Y,ex_vivo_brain_or_gss,Mus musculus,Y,95-226,102,230,216,14,0.939,31,0.909,11,1.0,5,0.889,9,0.857,14,1.0,24,MRC3 conformer 2 (MRC3-C2) mouse prion fibril from terminal infected mouse brain
+9U0Z,ex_vivo_brain_or_gss,Mus musculus,Y,95-226,102,230,213,17,0.926,31,0.909,11,1.0,5,0.889,9,0.857,14,1.0,24,MRC3 conformer 3 (MRC3-C3) mouse prion fibril from terminal infected mouse brain
+9U10,ex_vivo_brain_or_gss,Mesocricetus auratus,Y,95-229,103,232,218,14,0.94,38,0.909,11,1.0,5,0.889,9,0.929,14,1.0,24,HaMRC3 conformer 1 (HaMRC3-C1) hamster prion fibril from terminal infected hamst
+9U11,ex_vivo_brain_or_gss,Mesocricetus auratus,Y,95-228,103,232,213,19,0.918,35,0.909,11,1.0,5,0.889,9,0.857,14,0.958,24,HaMRC3 conformer 2 (HaMRC3-C2) hamster prion fibril from terminal infected hamst
+9U12,ex_vivo_brain_or_gss,Mesocricetus auratus,Y,95-229,103,232,216,16,0.931,28,1.0,11,1.0,5,0.889,9,0.857,14,0.917,24,HaMRC3 conformer 3 (HaMRC3-C3) hamster prion fibril from terminal infected hamst
+9U13,ex_vivo_brain_or_gss,Mesocricetus auratus,Y,95-229,103,232,217,15,0.935,31,1.0,11,1.0,5,0.889,9,0.929,14,1.0,24,HaMRC3 conformer 4 (HaMRC3-C4) hamster prion fibril from terminal infected hamst
+6LNI,recombinant_in_vitro,Homo sapiens,Y,170-229,58,120,112,8,0.933,19,,0,,0,0.667,6,0.857,14,1.0,23,Cryo-EM structure of amyloid fibril formed by full-length human prion protein
+6UUR,recombinant_in_vitro,Homo sapiens,Y,106-145,21,1,1,0,1.0,2,,0,,0,,0,,0,,0,"Human prion protein fibril, M129 variant"
+7DWV,recombinant_in_vitro,Homo sapiens,Y,175-217,43,88,85,3,0.966,14,,0,,0,0.833,6,1.0,10,1.0,23,Cryo-EM structure of amyloid fibril formed by familial prion disease-related mut
+7RL4,recombinant_in_vitro,Homo sapiens,Y,108-141,17,1,1,0,1.0,2,,0,,0,,0,,0,,0,Cryo-EM structure of human PrP23-144 amyloid fibrils
+8DJA,recombinant_in_vitro,Mus musculus,Y,108-141,17,1,1,0,1.0,2,,0,,0,,0,,0,,0,Cryo-EM structure of mouse PrP23-144 amyloid fibrils (polymorph 1)
+8WZX,recombinant_in_vitro,Mesocricetus auratus,Y,94-144,20,1,1,0,1.0,3,,0,,0,,0,,0,,0,Cryo-EM structure of the hamster prion 23-144 fibril at pH 3.7

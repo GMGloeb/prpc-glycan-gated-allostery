@@ -1,0 +1,495 @@
+[
+  {
+    "pmid": "37694160",
+    "title": "Neurodegeneration: 2023 update.",
+    "authors": [
+      "Crary JF"
+    ],
+    "journal": "Free neuropathology",
+    "pubdate": "2023 Jan",
+    "doi": "10.17879/freeneuropathology-2023-4899",
+    "abstract": "This paper reviews ten highly impactful studies published in the previous year selected by the author from the neurodegenerative neuropathology literature. As in previous years, the focus is to highlight human tissue-based experimentation most relevant to neuropathologists. A concerted effort was made to balance the selected studies across disease categories, approaches, and methodologies to capture the breadth of the research landscape. Studies include an integrated proteomic and transcriptomic study of Alzheimer disease (AD) and new consensus diagnostic neuropathological criteria for progressive supranuclear palsy. A number of studies looking at TAR DNA-binding protein 43 (TDP-43) are highlighted. One examined interaction between AD and limbic age-related TDP-43 encephalopathy (LATE) and yet another demonstrated how TDP-43 represses cryptic exon inclusion in UNC13A, suggesting a novel pathogenic mechanism. Most surprisingly, three cryogenic electron microscopy (cryo-EM) studies showed that TMEM106B filaments form the core of TDP-43-positive inclusions. Cryo-EM revealed a prion protein amyloid structure from aggregates in Gerstmann-Str\u00e4ussler-Scheinker disease. There was an elegant functional genomic study cataloging microglial gene expression in the human brain. A study shed light on how APOE influences chronic traumatic encephalopathy. A pathoanatomical study tested the dual hit hypothesis of Lewy body progression throughout the nervous system. And finally, deep learning continues to show its promise with application of a weakly supervised multiple instance learning paradigm to assess aging post-mortem brains."
+  },
+  {
+    "pmid": "39161653",
+    "title": "\"Prion-like\" seeding and propagation of oligomeric protein assemblies in neurodegenerative disorders.",
+    "authors": [
+      "Zampar S",
+      "Di Gregorio SE",
+      "Grimmer G",
+      "Watts JC",
+      "Ingelsson M"
+    ],
+    "journal": "Frontiers in neuroscience",
+    "pubdate": "2024",
+    "doi": "10.3389/fnins.2024.1436262",
+    "abstract": "Intra- or extracellular aggregates of proteins are central pathogenic features in most neurodegenerative disorders. The accumulation of such proteins in diseased brains is believed to be the end-stage of a stepwise aggregation of misfolded monomers to insoluble cross-\u03b2 fibrils via a series of differently sized soluble oligomers/protofibrils. Several studies have shown how \u03b1-synuclein, amyloid-\u03b2, tau and other amyloidogenic proteins can act as nucleating particles and thereby share properties with misfolded forms, or strains, of the prion protein. Although the roles of different protein assemblies in the respective aggregation cascades remain unclear, oligomers/protofibrils are considered key pathogenic species. Numerous observations have demonstrated their neurotoxic effects and a growing number of studies have indicated that they also possess seeding properties, enabling their propagation within cellular networks in the nervous system. The seeding behavior of oligomers differs between the proteins and is also affected by various factors, such as size, shape and epitope presentation. Here, we are providing an overview of the current state of knowledge with respect to the \"prion-like\" behavior of soluble oligomers for several of the amyloidogenic proteins involved in neurodegenerative diseases. In addition to providing new insight into pathogenic mechanisms, research in this field is leading to novel diagnostic and therapeutic opportunities for neurodegenerative diseases."
+  },
+  {
+    "pmid": "32213939",
+    "title": "PrPSc with Seeding Activity Extensively Overlaps with Proteinase-Resistant PrPSc Rather than Infectious PrPSc.",
+    "authors": [
+      "Iwamaru Y",
+      "Matsuura Y",
+      "Miyazawa K"
+    ],
+    "journal": "Pathogens (Basel, Switzerland)",
+    "pubdate": "2020 Mar 24",
+    "doi": "10.3390/pathogens9030241",
+    "abstract": "The disease-associated prion protein (PrPSc) has the ability to seed the conformational conversion of normal prion proteins into the amyloid fibril form. This prion seeding activity can be measured using an in vitro amplification assay termed real-time quaking-induced conversion (RT-QuIC). There is a strong correlation between RT-QuIC positivity and prion infection; however, the relationship between seeding activity and infectivity remains elusive. In this study, we used endpoint dilution RT-QuIC on the brain homogenates from wild-type mice with mouse-adopted bovine spongiform encephalopathy (mBSE) at defined intervals during the incubation period and evaluated the temporal relationship among prion seeding dose, levels of proteinase-resistant PrPSc (PrPres), and infectious titer. We found that the infectious titer reached a plateau by 100 days postinfection, whereas seeding dose and PrPres levels were continuously elevated. Our calculation showed that the doubling time (dt) for seeding dose from 40 to 100 days postinoculation was closer to the dt for PrPres levels than to the dt for prion titer. Although an uncoupling of seeding doses and PrPres levels was observed at end-stage disease in this model, our findings suggest that there is substantial but not complete overlap between PrPSc with seeding activity and PrPres rather than infectious PrPSc."
+  },
+  {
+    "pmid": "38157152",
+    "title": "Roles of astrocytes and prions in Alzheimer's disease: insights from mathematical modeling.",
+    "authors": [
+      "Maji M",
+      "Khajanchi S"
+    ],
+    "journal": "Journal of biological physics",
+    "pubdate": "2024 Jun",
+    "doi": "10.1007/s10867-023-09652-0",
+    "abstract": "We present a mathematical model that explores the progression of Alzheimer's disease, with a particular focus on the involvement of disease-related proteins and astrocytes. Our model consists of a coupled system of differential equations that delineates the dynamics of amyloid beta plaques, amyloid beta protein, tau protein, and astrocytes. Amyloid beta plaques can be considered fibrils that depend on both the plaque size and time. We change our mathematical model to a temporal system by applying an integration operation with respect to the plaque size. Theoretical analysis including existence, uniqueness, positivity, and boundedness is performed in our model. We extend our mathematical model by adding two populations, namely prion protein and amyloid beta-prion complex. We characterize the system dynamics by locating biologically feasible steady states and their local stability analysis for both models. The characterization of the proposed model can help inform in advancing our understanding of the development of Alzheimer's disease as well as its complicated dynamics. We investigate the global stability analysis around the interior equilibrium point by constructing a suitable Lyapunov function. We validate our theoretical analysis with the aid of extensive numerical illustrations."
+  },
+  {
+    "pmid": "35287553",
+    "title": "Recombinant pro-CTSD (cathepsin D) enhances SNCA/\u03b1-Synuclein degradation in \u03b1-Synucleinopathy models.",
+    "authors": [
+      "Prieto Huarcaya S",
+      "Drobny A",
+      "Marques ARA",
+      "Di Spiezio A",
+      "Dobert JP",
+      "Balta D",
+      "Werner C",
+      "Rizo T",
+      "Gallwitz L",
+      "Bub S",
+      "Stojkovska I",
+      "Belur NR",
+      "Fogh J",
+      "Mazzulli JR",
+      "Xiang W",
+      "Fulzele A",
+      "Dejung M",
+      "Sauer M",
+      "Winner B",
+      "Rose-John S",
+      "Arnold P",
+      "Saftig P",
+      "Zunke F"
+    ],
+    "journal": "Autophagy",
+    "pubdate": "2022 May",
+    "doi": "10.1080/15548627.2022.2045534",
+    "abstract": "Parkinson disease (PD) is a neurodegenerative disorder characterized by the abnormal intracellular accumulation of SNCA/\u03b1-synuclein. While the exact mechanisms underlying SNCA pathology are not fully understood, increasing evidence suggests the involvement of autophagy as well as lysosomal deficiencies. Because CTSD (cathepsin D) has been proposed to be the major lysosomal protease involved in SNCA degradation, its deficiency has been linked to the presence of insoluble SNCA conformers in the brain of mice and humans as well as to the transcellular transmission of SNCA aggregates. We here postulate that SNCA degradation can be enhanced by the application of the recombinant human proform of CTSD (rHsCTSD). Our results reveal that rHsCTSD is efficiently endocytosed by neuronal cells, correctly targeted to lysosomes and matured to an enzymatically active protease. In dopaminergic neurons derived from induced pluripotent stem cells (iPSC) of PD patients harboring the A53T mutation within the SNCA gene, we confirm the reduction of insoluble SNCA after treatment with rHsCTSD. Moreover, we demonstrate a decrease of pathological SNCA conformers in the brain and within primary neurons of a ctsd-deficient mouse model after dosing with rHsCTSD. Boosting lysosomal CTSD activity not only enhanced SNCA clearance in human and murine neurons as well as tissue, but also restored endo-lysosome and autophagy function. Our findings indicate that CTSD is critical for SNCA clearance and function. Thus, enzyme replacement strategies utilizing CTSD may also be of therapeutic interest for the treatment of PD and other synucleinopathies aiming to decrease the SNCA burden.Abbreviations: aa: amino acid; SNCA/\u03b1-synuclein: synuclein alpha; APP: amyloid beta precursor protein; BBB: blood brain barrier; BF: basal forebrain; CBB: Coomassie Brilliant Blue; CLN: neuronal ceroid lipofuscinosis; CNL10: neuronal ceroid lipofuscinosis type 10; Corr.: corrected; CTSD: cathepsin D; CTSB: cathepsin B; DA: dopaminergic; DA-iPSn: induced pluripotent stem cell-derived dopaminergic neurons; dox: doxycycline; ERT: enzyme replacement therapy; Fx: fornix, GBA/\u03b2-glucocerebrosidase: glucosylceramidase beta; h: hour; HC: hippocampus; HT: hypothalamus; i.c.: intracranially; IF: immunofluorescence; iPSC: induced pluripotent stem cell; KO: knockout; LAMP1: lysosomal associated membrane protein 1; LSDs: lysosomal storage disorders; MAPT: microtubule associated protein tau; M6P: mannose-6-phosphate; M6PR: mannose-6-phosphate receptor; MB: midbrain; mCTSD: mature form of CTSD; neurofil.: neurofilament; PD: Parkinson disease; proCTSD: proform of CTSD; PRNP: prion protein; RFU: relative fluorescence units; rHsCTSD: recombinant human proCTSD; SAPC: Saposin C; SIM: structured illumination microscopy; T-insol: Triton-insoluble; T-sol: Triton-soluble; TEM: transmission electron microscopy, TH: tyrosine hydroxylase; Thal: thalamus."
+  },
+  {
+    "pmid": "35806088",
+    "title": "A New Bistable Switch Model of Alzheimer's Disease Pathogenesis.",
+    "authors": [
+      "Burlando B",
+      "Losacco S",
+      "Villa V",
+      "Fedele E",
+      "Ricciarelli R"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2022 Jun 25",
+    "doi": "10.3390/ijms23137061",
+    "abstract": "We propose a model to explain the pathogenesis of Alzheimer's disease (AD) based on the theory that any disease affecting a healthy organism originates from a bistable feedback loop that shifts the system from a physiological to a pathological condition. We focused on the known double inhibitory loop involving the cellular prion protein (PrPC) and the enzyme BACE1 that produces amyloid-beta (A\u03b2) peptides. BACE1 is inhibited by PrPC, but its inhibitory activity is lost when PrPC binds to A\u03b2 oligomers (A\u03b2o). Excessive A\u03b2o formation would switch the loop to a pathogenic condition involving the A\u03b2o-PrPC-mGluR5 complex, Fyn kinase activation, tau, and NMDAR phosphorylation, ultimately leading to neurodegeneration. Based on the emerging role of cyclic nucleotides in A\u03b2 production, and thereby in synaptic plasticity and cognitive processes, cAMP and cGMP can be considered as modulatory factors capable of inducing the transition from a physiological steady state to a pathogenic one. This would imply that critical pharmacological targets for AD treatment lie within pathways that lead to an imbalance of cyclic nucleotides in neurons. If this hypothesis is confirmed, it will provide precise indications for the development of preventive or therapeutic treatments for the disease."
+  },
+  {
+    "pmid": "40739343",
+    "title": "Diffusing protein binders to intrinsically disordered proteins.",
+    "authors": [
+      "Liu C",
+      "Wu K",
+      "Choi H",
+      "Han HL",
+      "Zhang X",
+      "Watson JL",
+      "Ahn G",
+      "Zhang JZ",
+      "Shijo S",
+      "Good LL",
+      "Fischer CM",
+      "Bera AK",
+      "Kang A",
+      "Brackenbrough E",
+      "Coventry B",
+      "Hick DR",
+      "Qamar S",
+      "Li X",
+      "Decarreau J",
+      "Gerben SR",
+      "Yang W",
+      "Goreshnik I",
+      "Vafeados D",
+      "Wang X",
+      "Lamb M",
+      "Murray A",
+      "Kenny S",
+      "Bauer MS",
+      "Hoofnagle AN",
+      "Zhu P",
+      "Knowles TPJ",
+      "Baker D"
+    ],
+    "journal": "Nature",
+    "pubdate": "2025 Aug",
+    "doi": "10.1038/s41586-025-09248-9",
+    "abstract": "Proteins that bind to intrinsically disordered proteins (IDPs) and intrinsically disordered regions (IDRs) with high affinity and specificity could be useful for therapeutic and diagnostic applications1-4. However, a general methodology for targeting IDPs or IDRs has yet to be developed. Here we show that starting only from the target sequence of the input, and freely sampling both target and binding protein conformations, RFdiffusion5 can generate binders to IDPs and IDRs in a wide range of conformations. We used this approach to generate binders to the IDPs amylin, C-peptide, VP48 and BRCA1_ARATH in diverse conformations with a dissociation constant (Kd) ranging from 3 to 100\u2009nM. For the IDRs G3BP1, common cytokine receptor \u03b3-chain (IL-2RG) and prion protein, we diffused binders to \u03b2-strand conformations of the targets, obtaining Kd between 10 and 100\u2009nM. Fluorescence imaging experiments show that the binders bind to their respective targets in cells. The G3BP1 binder disrupts stress granule formation in cells, and the amylin binder inhibits amyloid fibril formation and dissociates existing fibres, enables targeting of both monomeric and fibrillar amylin to lysosomes, and increases the sensitivity of mass spectrometry-based amylin detection. Our approach should be useful for creating binders to flexible IDPs or IDRs spanning a wide range of intrinsic conformational preferences."
+  },
+  {
+    "pmid": "34516293",
+    "title": "Noncanonical Metabotropic Glutamate Receptor 5 Signaling in Alzheimer's Disease.",
+    "authors": [
+      "Abd-Elrahman KS",
+      "Ferguson SSG"
+    ],
+    "journal": "Annual review of pharmacology and toxicology",
+    "pubdate": "2022 Jan 06",
+    "doi": "10.1146/annurev-pharmtox-021821-091747",
+    "abstract": "Metabotropic glutamate receptor 5 (mGluR5) is ubiquitously expressed in brain regions responsible for memory and learning. It plays a key role in modulating rapid changes in synaptic transmission and plasticity. mGluR5 supports long-term changes in synaptic strength by regulating the transcription and translation of essential synaptic proteins. \u03b2-Amyloid 42 (A\u03b242) oligomers interact with a mGluR5/cellular prion protein (PrPC) complex to disrupt physiological mGluR5 signal transduction. Aberrant mGluR5 signaling and associated synaptic failure are considered an emerging pathophysiological mechanism of Alzheimer's disease (AD). Therefore, mGluR5 represents an attractive therapeutic target for AD, and recent studies continue to validate the efficacy of various mGluR5 allosteric modulators in improving memory deficits and mitigating disease pathology. However, sex-specific differences in the pharmacology of mGluR5 and activation of noncanonical signaling downstream of the receptor suggest that its utility as a therapeutic target in female AD patients needs to be reconsidered."
+  },
+  {
+    "pmid": "39353038",
+    "title": "Amyloid-\u03b2 oligomers trigger sex-dependent inhibition of GIRK channel activity in hippocampal neurons in mice.",
+    "authors": [
+      "Luo H",
+      "Marron Fernandez de Velasco E",
+      "Gansemer B",
+      "Frederick M",
+      "Aguado C",
+      "Luj\u00e1n R",
+      "Thayer SA",
+      "Wickman K"
+    ],
+    "journal": "Science signaling",
+    "pubdate": "2024 Oct",
+    "doi": "10.1126/scisignal.ado4132",
+    "abstract": "Alzheimer's disease (AD) is a progressive neurodegenerative disease characterized by amyloid plaques and cognitive decline, the latter of which is thought to be driven by soluble oligomeric amyloid-\u03b2 (oA\u03b2). The dysregulation of G protein-gated inwardly rectifying K+ (GIRK; also known as Kir3) channels has been implicated in rodent models of AD. Here, seeking mechanistic insights, we uncovered a sex-dependent facet of GIRK-dependent signaling in AD-related amyloid pathophysiology. Synthetic oA\u03b21-42 suppressed GIRK-dependent signaling in hippocampal neurons from male mice, but not from female mice. This effect required cellular prion protein, the receptor mGluR5, and production of arachidonic acid by the phospholipase PLA2. Although oA\u03b2 suppressed GIRK channel activity only in male hippocampal neurons, intrahippocampal infusion of oA\u03b2 or genetic suppression of GIRK channel activity in hippocampal pyramidal neurons impaired performance on a memory test in both male and female mice. Moreover, genetic enhancement of GIRK channel activity in hippocampal pyramidal neurons blocked oA\u03b2-induced cognitive impairment in both male and female mice. In APP/PS1 AD model mice, GIRK-dependent signaling was diminished in hippocampal CA1 pyramidal neurons from only male mice before cognitive deficit was detected. However, enhancing GIRK channel activity rescued cognitive deficits in older APP/PS1 mice of both sexes. Thus, whereas diminished GIRK channel activity contributes to cognitive deficits in male mice with increased oA\u03b2 burden, enhancing its activity may have therapeutic potential for both sexes."
+  },
+  {
+    "pmid": "36421708",
+    "title": "Essential Components of Synthetic Infectious Prion Formation De Novo.",
+    "authors": [
+      "Jack K",
+      "Jackson GS",
+      "Bieschke J"
+    ],
+    "journal": "Biomolecules",
+    "pubdate": "2022 Nov 16",
+    "doi": "10.3390/biom12111694",
+    "abstract": "Prion diseases are a class of neurodegenerative diseases that are uniquely infectious. Whilst their general replication mechanism is well understood, the components required for the formation and propagation of highly infectious prions are poorly characterized. The protein-only hypothesis posits that the prion protein (PrP) is the only component of the prion; however, additional co-factors are required for its assembly into infectious prions. These can be provided by brain homogenate, but synthetic lipids and non-coding RNA have also been used in vitro. Here, we review a range of experimental approaches, which generate PrP amyloid assemblies de novo. These synthetic PrP assemblies share some, but not necessarily all, properties of genuine infectious prions. We will discuss the different experimental approaches, how a prion is defined, the non-protein requirements of a prion, and provide an overview of the current state of prion amplification and generation in vitro."
+  },
+  {
+    "pmid": "32856798",
+    "title": "Advancing medicine for Alzheimer's disease: A plasma neural exosome platform.",
+    "authors": [
+      "Goetzl EJ"
+    ],
+    "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+    "pubdate": "2020 Oct",
+    "doi": "10.1096/fj.202001655",
+    "abstract": "Enrichment of neurally derived extracellular vesicles of several cell-types from plasma for protein quantification longitudinally in living patients with Alzheimer's disease has permitted the development of a tentative temporal framework of initiating events, progression mechanisms, and amplification processes. Interactions of beta-amyloid peptides with an elevated level of their normal prion protein dendritic receptor and of phospho-tau species with their synaptogyrin-3 synaptic vesicle receptor replace excessive production and accumulation of neuropathic proteins as the major initiating events. Synaptic dysfunction and microvascular angiopathy are confirmed as early progression mechanisms of decreased neuronal network connectivity, hypoxia, altered blood-brain barrier, and neurocellular degeneration. Neurally derived extracellular vesicle protein abnormalities also reveal a range of later amplification processes that encompasses insulin resistance, lysosomal defects, decreased survival factors, increased reactive oxygen species, and excessive neuroinflammation. New potential therapeutic targets also are suggested as well as the likely timing of their pathogenic engagement."
+  },
+  {
+    "pmid": "34864675",
+    "title": "Prions and Neurodegenerative Diseases: A Focus on Alzheimer's Disease.",
+    "authors": [
+      "Crestini A",
+      "Santilli F",
+      "Martellucci S",
+      "Carbone E",
+      "Sorice M",
+      "Piscopo P",
+      "Mattei V"
+    ],
+    "journal": "Journal of Alzheimer's disease : JAD",
+    "pubdate": "2022",
+    "doi": "10.3233/JAD-215171",
+    "abstract": "Specific protein misfolding and aggregation are mechanisms underlying various neurodegenerative diseases such as prion disease and Alzheimer's disease (AD). The misfolded proteins are involved in prions, amyloid-\u03b2 (A\u03b2), tau, and \u03b1-synuclein disorders; they share common structural, biological, and biochemical characteristics, as well as similar mechanisms of aggregation and self-propagation. Pathological features of AD include the appearance of plaques consisting of deposition of protein A\u03b2 and neurofibrillary tangles formed by the hyperphosphorylated tau protein. Although it is not clear how protein aggregation leads to AD, we are learning that the cellular prion protein (PrPC) plays an important role in the pathogenesis of AD. Herein, we first examined the pathogenesis of prion and AD with a focus on the contribution of PrPC to the development of AD. We analyzed the mechanisms that lead to the formation of a high affinity bond between A\u03b2 oligomers (A\u03b2Os) and PrPC. Also, we studied the role of PrPC as an A\u03b2O receptor that initiates an A\u03b2O-induced signal cascade involving mGluR5, Fyn, Pyk2, and eEF2K linking A\u03b2 and tau pathologies, resulting in the death of neurons in the central nervous system. Finally, we have described how the PrPC-A\u03b2Os interaction can be used as a new potential therapeutic target for the treatment of PrPC-dependent AD."
+  },
+  {
+    "pmid": "36146752",
+    "title": "Anti-Prion Systems in ",
+    "authors": [
+      "Son M",
+      "Wickner RB"
+    ],
+    "journal": "Viruses",
+    "pubdate": "2022 Sep 01",
+    "doi": "10.3390/v14091945",
+    "abstract": "Prions are infectious proteins, mostly having a self-propagating amyloid (filamentous protein polymer) structure consisting of an abnormal form of a normally soluble protein. These prions arise spontaneously in the cell without known reason, and their effects were generally considered to be fatal based on prion diseases in humans or mammals. However, the wide array of prion studies in yeast including filamentous fungi revealed that their effects can range widely, from lethal to very mild (even cryptic) or functional, depending on the nature of the prion protein and the specific prion variant (or strain) made by the same prion protein but with a different conformation. This prion biology is affected by an array of molecular chaperone systems, such as Hsp40, Hsp70, Hsp104, and combinations of them. In parallel with the systems required for prion propagation, yeast has multiple anti-prion systems, constantly working in the normal cell without overproduction of or a deficiency in any protein, which have negative effects on prions by blocking their formation, curing many prions after they arise, preventing prion infections, and reducing the cytotoxicity produced by prions. From the protectors of nascent polypeptides (Ssb1/2p, Zuo1p, and Ssz1p) to the protein sequesterase (Btn2p), the disaggregator (Hsp104), and the mysterious Cur1p, normal levels of each can cure the prion variants arising in its absence. The controllers of mRNA quality, nonsense-mediated mRNA decay proteins (Upf1, 2, 3), can cure newly formed prion variants by association with a prion-forming protein. The regulator of the inositol pyrophosphate metabolic pathway (Siw14p) cures certain prion variants by lowering the levels of certain organic compounds. Some of these proteins have other cellular functions (e.g., Btn2), while others produce an anti-prion effect through their primary role in the normal cell (e.g., ribosomal chaperones). Thus, these anti-prion actions are the innate defense strategy against prions. Here, we outline the anti-prion systems in yeast that produce innate immunity to prions by a multi-layered operation targeting each step of prion development."
+  },
+  {
+    "pmid": "35328330",
+    "title": "Propagation and Dissemination Strategies of Transmissible Spongiform Encephalopathy Agents in Mammalian Cells.",
+    "authors": [
+      "Heum\u00fcller SE",
+      "Hornberger AC",
+      "Hebestreit AS",
+      "Hossinger A",
+      "Vorberg IM"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2022 Mar 08",
+    "doi": "10.3390/ijms23062909",
+    "abstract": "Transmissible spongiform encephalopathies or prion disorders are fatal infectious diseases that cause characteristic spongiform degeneration in the central nervous system. The causative agent, the so-called prion, is an unconventional infectious agent that propagates by converting the host-encoded cellular prion protein PrP into ordered protein aggregates with infectious properties. Prions are devoid of coding nucleic acid and thus rely on the host cell machinery for propagation. While it is now established that, in addition to PrP, other cellular factors or processes determine the susceptibility of cell lines to prion infection, exact factors and cellular processes remain broadly obscure. Still, cellular models have uncovered important aspects of prion propagation and revealed intercellular dissemination strategies shared with other intracellular pathogens. Here, we summarize what we learned about the processes of prion invasion, intracellular replication and subsequent dissemination from ex vivo cell models."
+  },
+  {
+    "pmid": "37922348",
+    "title": "Copper drives prion protein phase separation and modulates aggregation.",
+    "authors": [
+      "do Amaral MJ",
+      "Mohapatra S",
+      "Passos AR",
+      "Lopes da Silva TS",
+      "Carvalho RS",
+      "da Silva Almeida M",
+      "Pinheiro AS",
+      "Wegmann S",
+      "Cordeiro Y"
+    ],
+    "journal": "Science advances",
+    "pubdate": "2023 Nov 03",
+    "doi": "10.1126/sciadv.adi7347",
+    "abstract": "Prion diseases are characterized by prion protein (PrP) transmissible aggregation and neurodegeneration, which has been linked to oxidative stress. The physiological function of PrP seems related to sequestering of redox-active Cu2+, and Cu2+ dyshomeostasis is observed in prion disease brain. It is unclear whether Cu2+ contributes to PrP aggregation, recently shown to be mediated by PrP condensation. This study indicates that Cu2+ promotes PrP condensation in live cells at the cell surface and in vitro through copartitioning. Molecularly, Cu2+ inhibited PrP \u03b2-structure and hydrophobic residues exposure. Oxidation, induced by H2O2, triggered liquid-to-solid transition of PrP:Cu2+ condensates and promoted amyloid-like PrP aggregation. In cells, overexpression of PrPC initially protected against Cu2+ cytotoxicity but led to PrPC aggregation upon extended copper exposure. Our data suggest that PrP condensates function as a buffer for copper that prevents copper toxicity but can transition into PrP aggregation at prolonged oxidative stress."
+  },
+  {
+    "pmid": "32906758",
+    "title": "Mechanisms for Curing Yeast Prions.",
+    "authors": [
+      "Greene LE",
+      "Saba F",
+      "Silberman RE",
+      "Zhao X"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2020 Sep 07",
+    "doi": "10.3390/ijms21186536",
+    "abstract": "Prions are infectious proteins that self-propagate by changing from their normal folded conformation to a misfolded conformation. The misfolded conformation, which is typically rich in \u03b2-sheet, serves as a template to convert the prion protein into its misfolded conformation. In yeast, the misfolded prion proteins are assembled into amyloid fibers or seeds, which are constantly severed and transmitted to daughter cells. To cure prions in yeast, it is necessary to eliminate all the prion seeds. Multiple mechanisms of curing have been found including inhibiting severing of the prion seeds, gradual dissolution of the prion seeds, asymmetric segregation of the prion seeds between mother and daughter cells during cell division, and degradation of the prion seeds. These mechanisms, achieved by using different protein quality control machinery, are not mutually exclusive; depending on conditions, multiple mechanisms may work simultaneously to achieve curing. This review discusses the various methods that have been used to differentiate between these mechanisms of curing."
+  },
+  {
+    "pmid": "37047224",
+    "title": "Sigma-2 Receptors-From Basic Biology to Therapeutic Target: A Focus on Age-Related Degenerative Diseases.",
+    "authors": [
+      "Lizama BN",
+      "Kahle J",
+      "Catalano SM",
+      "Caggiano AO",
+      "Grundman M",
+      "Hamby ME"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2023 Mar 26",
+    "doi": "10.3390/ijms24076251",
+    "abstract": "There is a large unmet medical need to develop disease-modifying treatment options for individuals with age-related degenerative diseases of the central nervous system. The sigma-2 receptor (S2R), encoded by TMEM97, is expressed in brain and retinal cells, and regulates cell functions via its co-receptor progesterone receptor membrane component 1 (PGRMC1), and through other protein-protein interactions. Studies describing functions of S2R involve the manipulation of expression or pharmacological modulation using exogenous small-molecule ligands. These studies demonstrate that S2R modulates key pathways involved in age-related diseases including autophagy, trafficking, oxidative stress, and amyloid-\u03b2 and \u03b1-synuclein toxicity. Furthermore, S2R modulation can ameliorate functional deficits in cell-based and animal models of disease. This review summarizes the current evidence-based understanding of S2R biology and function, and its potential as a therapeutic target for age-related degenerative diseases of the central nervous system, including Alzheimer's disease, \u03b1-synucleinopathies, and dry age-related macular degeneration."
+  },
+  {
+    "pmid": "37035915",
+    "title": "Seed to Bleed: Iatrogenic Cerebral Amyloid Angiopathy.",
+    "authors": [
+      "Greenberg SM",
+      "Charidimou A"
+    ],
+    "journal": "Stroke",
+    "pubdate": "2023 May",
+    "doi": "10.1161/STROKEAHA.123.042583",
+    "abstract": null
+  },
+  {
+    "pmid": "32560672",
+    "title": "A novel mechanism of phenotypic heterogeneity in Creutzfeldt-Jakob disease.",
+    "authors": [
+      "Nemani SK",
+      "Xiao X",
+      "Cali I",
+      "Cracco L",
+      "Puoti G",
+      "Nigro M",
+      "Lavrich J",
+      "Bharara Singh A",
+      "Appleby BS",
+      "Sim VL",
+      "Notari S",
+      "Surewicz WK",
+      "Gambetti P"
+    ],
+    "journal": "Acta neuropathologica communications",
+    "pubdate": "2020 Jun 19",
+    "doi": "10.1186/s40478-020-00966-x",
+    "abstract": "One of remarkable features of sporadic Creutzfeldt-Jakob disease (sCJD) is the great phenotypic variability. Understanding the molecular basis of this variability has important implications for the development of therapeutic approaches. It is well established that, in many cases, phenotypic heterogeneity of sCJD is under control of two determinants: the genotype at the methionine (M)/valine (V) polymorphic codon 129 of the human prion protein gene and the type, 1 or 2, of the pathogenic and disease-related form of the prion protein, PrPD. However, this scenario fails to explain the existence of distinct heterozygous sCJDMV2 subtypes, where heterogeneity occurs without any variation of the 129 allotype and PrPD type. One of these subtypes, denoted sCJDMV2C, associated with PrPD type 2, is characterized by widespread spongiform degeneration of the cerebral cortex (C). The second variant, denoted sCJDMV2K, features prominent deposition of PrPD amyloid forming kuru type (K) plaques. Here we used a mass spectrometry based approach to test the hypothesis that phenotypic variability within the sCJDMV2 subtype is at least partly determined by the abundance of 129\u2009M and 129\u2009V polymorphic forms of proteinase K-resistant PrPD (resPrPD). Consistent with this hypothesis, our data demonstrated a strong correlation of the MV2C and MV2K phenotypes with the relative populations of protease-resistant forms of the pathogenic prion proteins, resPrPD-129\u2009M and resPrPD-129\u2009V, where resPrPD-129\u2009M dominated in the sCJDMV2C variant and resPrPD-129\u2009V in the sCJDMV2K variant. This finding suggests an important, previously unrecognized mechanism for phenotypic determination in human prion diseases."
+  },
+  {
+    "pmid": "37511898",
+    "title": "Realization of Amyloid-like Aggregation as a Common Cause for Pathogenesis in Diseases.",
+    "authors": [
+      "Naskar S",
+      "Gour N"
+    ],
+    "journal": "Life (Basel, Switzerland)",
+    "pubdate": "2023 Jul 07",
+    "doi": "10.3390/life13071523",
+    "abstract": "Amyloids were conventionally referred to as extracellular and intracellular accumulation of A\u03b242 peptide, which causes the formation of plaques and neurofibrillary tangles inside the brain leading to the pathogenesis in Alzheimer's disease. Subsequently, amyloid-like deposition was found in the etiology of prion diseases, Parkinson's disease, type II diabetes, and cancer, which was attributed to the aggregation of prion protein, \u03b1-Synuclein, islet amyloid polypeptide protein, and p53 protein, respectively. Hence, traditionally amyloids were considered aggregates formed exclusively by proteins or peptides. However, since the last decade, it has been discovered that other metabolites, like single amino acids, nucleobases, lipids, glucose derivatives, etc., have a propensity to form amyloid-like toxic assemblies. Several studies suggest direct implications of these metabolite assemblies in the patho-physiology of various inborn errors of metabolisms like phenylketonuria, tyrosinemia, cystinuria, and Gaucher's disease, to name a few. In this review, we present a comprehensive literature overview that suggests amyloid-like structure formation as a common phenomenon for disease progression and pathogenesis in multiple syndromes. The review is devoted to providing readers with a broad knowledge of the structure, mode of formation, propagation, and transmission of different extracellular amyloids and their implications in the pathogenesis of diseases. We strongly believe a review on this topic is urgently required to create awareness about the understanding of the fundamental molecular mechanism behind the origin of diseases from an amyloid perspective and possibly look for a common therapeutic strategy for the treatment of these maladies by designing generic amyloid inhibitors."
+  },
+  {
+    "pmid": "32872280",
+    "title": "N-Terminal Regions of Prion Protein: Functions and Roles in Prion Diseases.",
+    "authors": [
+      "Hara H",
+      "Sakaguchi S"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2020 Aug 28",
+    "doi": "10.3390/ijms21176233",
+    "abstract": "The normal cellular isoform of prion protein, designated PrPC, is constitutively converted to the abnormally folded, amyloidogenic isoform, PrPSc, in prion diseases, which include Creutzfeldt-Jakob disease in humans and scrapie and bovine spongiform encephalopathy in animals. PrPC is a membrane glycoprotein consisting of the non-structural N-terminal domain and the globular C-terminal domain. During conversion of PrPC to PrPSc, its 2/3 C-terminal region undergoes marked structural changes, forming a protease-resistant structure. In contrast, the N-terminal region remains protease-sensitive in PrPSc. Reverse genetic studies using reconstituted PrPC-knockout mice with various mutant PrP molecules have revealed that the N-terminal domain has an important role in the normal function of PrPC and the conversion of PrPC to PrPSc. The N-terminal domain includes various characteristic regions, such as the positively charged residue-rich polybasic region, the octapeptide repeat (OR) region consisting of five repeats of an octapeptide sequence, and the post-OR region with another positively charged residue-rich polybasic region followed by a stretch of hydrophobic residues. We discuss the normal functions of PrPC, the conversion of PrPC to PrPSc, and the neurotoxicity of PrPSc by focusing on the roles of the N-terminal regions in these topics."
+  },
+  {
+    "pmid": "35754278",
+    "title": "Noninvasive Antemortem Detection of Retinal Prions by a Fluorescent Tracer.",
+    "authors": [
+      "Aguilar-Calvo P",
+      "Sevillano AM",
+      "Rasool S",
+      "Cao KJ",
+      "Randolph LM",
+      "Rissman RA",
+      "Sarraf ST",
+      "Yang J",
+      "Sigurdson CJ"
+    ],
+    "journal": "Journal of Alzheimer's disease : JAD",
+    "pubdate": "2022",
+    "doi": "10.3233/JAD-220314",
+    "abstract": "BACKGROUND: Neurodegenerative diseases are widespread yet challenging to diagnose and stage antemortem. As an extension of the central nervous system, the eye harbors retina ganglion cells vulnerable to degeneration, and visual symptoms are often an early manifestation of neurodegenerative disease.\nOBJECTIVE: Here we test whether prion protein aggregates could be detected in the eyes of live mice using an amyloid-binding fluorescent probe and high-resolution retinal microscopy.\nMETHODS: We performed retinal imaging on an experimental mouse model of prion-associated cerebral amyloid angiopathy in a longitudinal study. An amyloid-binding fluorophore was intravenously administered, and retinal imaging was performed at timepoints corresponding to early, mid-, and terminal prion disease. Retinal amyloid deposits were quantified and compared to the amyloid load in the brain.\nRESULTS: We report that by early prion disease (50% timepoint), discrete fluorescent foci appeared adjacent to the optic disc. By later timepoints, the fluorescent foci surrounded the optic disc and tracked along retinal vasculature.\nCONCLUSION: The progression of perivascular amyloid can be directly monitored in the eye by live imaging, illustrating the utility of this technology for diagnosing and monitoring the progression of cerebral amyloid angiopathy."
+  },
+  {
+    "pmid": "36740790",
+    "title": "Acridine: A Scaffold for the Development of Drugs for Alzheimer's Disease.",
+    "authors": [
+      "Sharma A",
+      "Piplani P"
+    ],
+    "journal": "Current topics in medicinal chemistry",
+    "pubdate": "2023",
+    "doi": "10.2174/1568026623666230203141543",
+    "abstract": "Alzheimer's disease (AD) is drawing scientists' consideration, being one of the gravest diseases mankind will have to battle against in the near future. The number of people with AD is expected to triple in the next 40 years. It is a most common age-related multifactorial neurodegenerative disease and characterized by two histopathological hallmarks; the formation of senile plaques composed of the amyloid-\u03b2 (A\u03b2) peptide and neurofibrillary tangles composed of hyperphosphorylated tau protein. Discovery and development of rationally designed multi-targeted ligands for the management of AD could be more beneficial than classical single targeted molecules. Acridine, a heterocyclic nucleus is a sole moiety in various existing drug molecules such as quinacrine (antimalarial), acriflavine and proflavine (antiseptics), ethacridine (abortifacient), amsacrine and nitracine (anticancer) and tacrine (anti-Alzheimer). It is proposed that acridine may combat the AD by acting on several targets like acetylcholinesterase (AChE), butyrylcholinesterase (BuChE), dual specificity tyrosine kinase 1A (Dyrk 1A), amyloid and prion protein (PrPC) etc. involved in its pathogenesis. The main aim of this compilation is to review the most promising therapeutic developments within the vast research area dealing with acridine derivatives. Further research is required to evaluate the effectiveness of the acridine derivatives with various substitutions in the treatment of AD. In conclusion, our review will suggest the potentiality of the versatile acridine framework for drug designing and developing novel multi-target inhibitors for the Alzheimer's disease."
+  },
+  {
+    "pmid": "34864229",
+    "title": "Excitation energy migration to study protein oligomerization and amyloid formation.",
+    "authors": [
+      "Majumdar A",
+      "Mukhopadhyay S"
+    ],
+    "journal": "Biophysical chemistry",
+    "pubdate": "2022 Feb",
+    "doi": "10.1016/j.bpc.2021.106719",
+    "abstract": "Excitation energy migration via homo-FRET (F\u00f6rster resonance energy transfer) is a unique variant of traditional FRET that involves a non-radiative energy transfer between the dipoles of two or more chemical identical fluorophores in close proximity and with an overlap between its excitation and emission spectra. Such energy migrations between chemically identical fluorophores within the F\u00f6rster distance having their dipoles oriented over a wide angular spread results in the depolarization of fluorescence anisotropy depending on the local density of the fluorophores. Therefore, this methodology can be employed to study protein oligomerization and amyloid fibril formation. The conceptual framework involves extracting structural information by identifying proximal and distal locations in supramolecular assemblies by monitoring the efficiency of homo-FRET between fluorophore-conjugated protein molecules within these supramolecular assemblies. This review highlights two such cases in which excitation energy migration via homo-FRET was used to characterize the formation of membrane-mediated \u03b2-sheet rich oligomers of the prion protein as well as to construct a site-specific 2D-proximity correlation map to probe inter-residue proximities within the highly organized amyloid fibrils of \u03b1-synuclein. Energy migration studies will find applications in studying a wide range of biomolecular assemblies such as lipid-protein complexes, oligomers, amyloids, and phase-separated condensates."
+  },
+  {
+    "pmid": "40768577",
+    "title": "Soluble N-terminal region of prion protein causes rapid neurodegeneration in prion disease.",
+    "authors": [
+      "Yan R",
+      "Zhang Y",
+      "Zhang J",
+      "Zhang X",
+      "Han Y",
+      "Wang M",
+      "Wang D",
+      "Huang S",
+      "Liu W",
+      "Shi Q",
+      "Dong X",
+      "Zou WQ",
+      "Li Z",
+      "Ma J"
+    ],
+    "journal": "Science advances",
+    "pubdate": "2025 Aug 08",
+    "doi": "10.1126/sciadv.adw6867",
+    "abstract": "Rapid neurodegeneration distinguishes prion disease from other neurodegenerative disorders. Notably, normal prion protein (PrPC) is essential for prion-induced rapid neurodegeneration, but the underlying mechanism remains unknown. Here, we show that the unstructured N-terminal region of PrPC induces rapid and lethal neurodegeneration in mice, accompanied by the hallmark of prion disease, spongiosis. The neurotoxic N-terminal PrP is soluble, associates peripherally with lipid membranes, and induces neurotoxicity only when a critical threshold is exceeded. Both the N-terminally localized KKRPKP sequence and octarepeats contribute to neurotoxicity, with KKRPKP being essential. Without it, the N-terminal PrP is innocuous but exacerbates either neurodegeneration caused by N-terminal PrP or neurodegeneration in prion disease induced by intracerebral prion inoculation in mice. Our findings establish that soluble N-terminal PrP causes rapid neurodegeneration in prion disease and is a target for intervention."
+  },
+  {
+    "pmid": "38102121",
+    "title": "Prion protein conversion at two distinct cellular sites precedes fibrillisation.",
+    "authors": [
+      "Ribes JM",
+      "Patel MP",
+      "Halim HA",
+      "Berretta A",
+      "Tooze SA",
+      "Kl\u00f6hn PC"
+    ],
+    "journal": "Nature communications",
+    "pubdate": "2023 Dec 15",
+    "doi": "10.1038/s41467-023-43961-1",
+    "abstract": "The self-templating nature of prions plays a central role in prion pathogenesis and is associated with infectivity and transmissibility. Since propagation of proteopathic seeds has now been acknowledged a principal pathogenic process in many types of dementia, more insight into the molecular mechanism of prion replication is vital to delineate specific and common disease pathways. By employing highly discriminatory anti-PrP antibodies and conversion-tolerant PrP chimera, we here report that de novo PrP conversion and formation of fibril-like PrP aggregates are distinct in mechanistic and kinetic terms. De novo PrP conversion occurs within minutes after infection at two subcellular locations, while fibril-like PrP aggregates are formed exclusively at the plasma membrane, hours after infection. Phenotypically distinct pools of abnormal PrP at perinuclear sites and the plasma membrane show differences in N-terminal processing, aggregation state and fibril formation and are linked by exocytic transport via synaptic and large-dense core vesicles."
+  },
+  {
+    "pmid": "33711434",
+    "title": "Tunneling nanotubes: A novel pharmacological target for neurodegenerative diseases?",
+    "authors": [
+      "Wang XT",
+      "Sun H",
+      "Chen NH",
+      "Yuan YH"
+    ],
+    "journal": "Pharmacological research",
+    "pubdate": "2021 Aug",
+    "doi": "10.1016/j.phrs.2021.105541",
+    "abstract": "Diversiform ways of intercellular communication are vital links in maintaining homeostasis and disseminating physiological states. Among intercellular bridges, tunneling nanotubes (TNTs) discovered in 2004 were recognized as potential pharmacology targets related to the pathogenesis of common or infrequent neurodegenerative disorders. The neurotoxic aggregates in neurodegenerative diseases including scrapie prion protein (PrPSc), mutant tau protein, amyloid-beta (A\u03b2) protein, alpha-synuclein (\u03b1-syn) as well as mutant Huntington (mHTT) protein could promote TNT formation via certain physiological mechanisms, in turn, mediating the intercellular transmission of neurotoxicity. In this review, we described in detail the skeleton, the formation, the physicochemical properties, and the functions of TNTs, while paying particular attention to the key role of TNTs in the transport of pathological proteins during neurodegeneration."
+  },
+  {
+    "pmid": "38001943",
+    "title": "Characterization of a Human Neuronal Culture System for the Study of Cofilin-Actin Rod Pathology.",
+    "authors": [
+      "Tahtamouni LH",
+      "Alderfer SA",
+      "Kuhn TB",
+      "Minamide LS",
+      "Chanda S",
+      "Ruff MR",
+      "Bamburg JR"
+    ],
+    "journal": "Biomedicines",
+    "pubdate": "2023 Oct 31",
+    "doi": "10.3390/biomedicines11112942",
+    "abstract": "Cofilactin rod pathology, which can initiate synapse loss, has been extensively studied in rodent neurons, hippocampal slices, and in vivo mouse models of human neurodegenerative diseases such as Alzheimer's disease (AD). In these systems, rod formation induced by disease-associated factors, such as soluble oligomers of Amyloid-\u03b2 (A\u03b2) in AD, utilizes a pathway requiring cellular prion protein (PrPC), NADPH oxidase (NOX), and cytokine/chemokine receptors (CCR5 and/or CXCR4). However, rod pathways have not been systematically assessed in a human neuronal model. Here, we characterize glutamatergic neurons differentiated from human-induced pluripotent stem cells (iPSCs) for the formation of rods in response to activators of the PrPC-dependent pathway. Optimization of substratum, cell density, and use of glial-conditioned medium yielded a robust system for studying the development of A\u03b2-induced rods in the absence of glia, suggesting a cell-autonomous pathway. Rod induction in younger neurons requires ectopic expression of PrPC, but this dependency disappears by Day 55. The quantification of proteins within the rod-inducing pathway suggests that increased PrPC and CXCR4 expression may be factors in the doubling of the rod response to A\u03b2 between Days 35 and 55. FDA-approved antagonists to CXCR4 and CCR5 inhibit the rod response. Rods were predominantly observed in dendrites, although severe cytoskeletal disruptions prevented the assignment of over 40% of the rods to either an axon or dendrite. In the absence of glia, a condition in which rods are more readily observed, neurons mature and fire action potentials but do not form functional synapses. However, PSD95-containing dendritic spines associate with axonal regions of pre-synaptic vesicles containing the glutamate transporter, VGLUT1. Thus, our results identified stem cell-derived neurons as a robust model for studying cofilactin rod formation in a human cellular environment and for developing effective therapeutic strategies for the treatment of dementias arising from multiple proteinopathies with different rod initiators."
+  },
+  {
+    "pmid": "37507020",
+    "title": "N-glycosylation is a potent regulator of prion protein neurotoxicity.",
+    "authors": [
+      "Schilling KM",
+      "Jorwal P",
+      "Ubilla-Rodriguez NC",
+      "Assafa TE",
+      "Gatdula JRP",
+      "Vultaggio JS",
+      "Harris DA",
+      "Millhauser GL"
+    ],
+    "journal": "The Journal of biological chemistry",
+    "pubdate": "2023 Sep",
+    "doi": "10.1016/j.jbc.2023.105101",
+    "abstract": "The C-terminal domain of the cellular prion protein (PrPC) contains two N-linked glycosylation sites, the occupancy of which impacts disease pathology. In this study, we demonstrate that glycans at these sites are required to maintain an intramolecular interaction with the N-terminal domain, mediated through a previously identified copper-histidine tether, which suppresses the neurotoxic activity of PrPC. NMR and electron paramagnetic resonance spectroscopy demonstrate that the glycans refine the structure of the protein's interdomain interaction. Using whole-cell patch-clamp electrophysiology, we further show that cultured cells expressing PrP molecules with mutated glycosylation sites display large, spontaneous inward currents, a correlate of PrP-induced neurotoxicity. Our findings establish a structural basis for the role of N-linked glycans in maintaining a nontoxic, physiological fold of PrPC."
+  },
+  {
+    "pmid": "37298227",
+    "title": "Conformation-Specific Association of Prion Protein Amyloid Aggregates with Tau Protein Monomers.",
+    "authors": [
+      "Ziaunys M",
+      "Mikalauskaite K",
+      "Krasauskas L",
+      "Smirnovas V"
+    ],
+    "journal": "International journal of molecular sciences",
+    "pubdate": "2023 May 25",
+    "doi": "10.3390/ijms24119277",
+    "abstract": "Protein aggregation into amyloid fibrils is associated with several amyloidoses, including neurodegenerative Alzheimer's and Parkinson's diseases. Despite years of research and numerous studies, the process is still not fully understood, which significantly impedes the search for cures of amyloid-related disorders. Recently, there has been an increase in reports of amyloidogenic protein cross-interactions during the fibril formation process, which further complicates the already intricate process of amyloid aggregation. One of these reports displayed an interaction involving Tau and prion proteins, which prompted a need for further investigation into the matter. In this work, we generated five populations of conformationally distinct prion protein amyloid fibrils and examined their interaction with Tau proteins. We observed that there was a conformation-specific association between Tau monomers and prion protein fibrils, which increased the aggregate self-association and amyloidophilic dye binding capacity. We also determined that the interaction did not induce the formation of Tau protein amyloid aggregates, but rather caused their electrostatic adsorption to the prion protein fibril surface."
+  }
+]

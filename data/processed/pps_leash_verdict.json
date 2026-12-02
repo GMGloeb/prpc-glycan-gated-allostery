@@ -1,0 +1,33 @@
+{
+  "ligand": "Pentosan polysulfate (PubChem CID 92043424)",
+  "check1_ensemble_two_surface_bridging": false,
+  "check2_shifts_core_coupling_coordinate": false,
+  "check3_retained_in_N181_N197_glycan_model": false,
+  "check4_distinct_from_monovalent_control": false,
+  "check5_confounded_by_electrostatics_LLPS_cofactor": true,
+  "classification": "mechanistic probe",
+  "rationale": "PPS (q=-10, span ~20 A) bridges bare PrPC poses across NMR ensembles and damps anti-correlated a1-a3 motions in ENM, but fails Check 3 (steric/electrostatic competition at N181/N197 glycans in Pose 1/2) and Check 5 (nonspecific polyanion binding to polybasic/His patches also nucleates LLPS and diverse infectious strains in Lorenzo et al. 2025 / Liu et al. 2024). Classified strictly as a mechanistic probe, never therapeutic.",
+  "enm_leash_shifts": {
+    "Pose1_a2end_a1b2": {
+      "base_a1_a3_dccm": -0.2439,
+      "tether_a1_a3_dccm": -0.2441,
+      "delta_a1_a3_dccm": -0.0002,
+      "base_b1_l23_dccm": -0.2328,
+      "tether_b1_l23_dccm": -0.2391
+    },
+    "Pose2_mida2_preb1": {
+      "base_a1_a3_dccm": -0.2439,
+      "tether_a1_a3_dccm": -0.2439,
+      "delta_a1_a3_dccm": 0.0,
+      "base_b1_l23_dccm": -0.2328,
+      "tether_b1_l23_dccm": -0.2344
+    },
+    "Pose3_a3_b1a1": {
+      "base_a1_a3_dccm": -0.2439,
+      "tether_a1_a3_dccm": -0.2446,
+      "delta_a1_a3_dccm": -0.0007,
+      "base_b1_l23_dccm": -0.2328,
+      "tether_b1_l23_dccm": -0.2328
+    }
+  }
+}

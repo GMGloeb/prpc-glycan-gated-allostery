@@ -1,0 +1,252 @@
+{
+  "variant_id": "13398",
+  "allele_info": {
+    "chromosome": "20",
+    "position_start": "4686456",
+    "position_stop": "4701588",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "20p13",
+    "dbsnp_rsid": "rs28933385"
+  },
+  "conditions": [
+    {
+      "name": "PRNP-related disorder",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Spongiform encephalopathy with neuropsychiatric features",
+      "medgen_cui": "C1847650",
+      "omim_id": "606688",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Kuru, susceptibility to",
+      "medgen_cui": "C1855588",
+      "omim_id": "245300",
+      "orphanet_id": "454745",
+      "hpo_terms": []
+    },
+    {
+      "name": "Fatal familial insomnia",
+      "medgen_cui": "C0206042",
+      "omim_id": "600072",
+      "orphanet_id": "466",
+      "hpo_terms": []
+    },
+    {
+      "name": "Gerstmann-Straussler-Scheinker syndrome",
+      "medgen_cui": "C0017495",
+      "omim_id": "137440",
+      "orphanet_id": "356",
+      "hpo_terms": []
+    },
+    {
+      "name": "Huntington disease-like 1",
+      "medgen_cui": "C1864112",
+      "omim_id": "603218",
+      "orphanet_id": "157941",
+      "hpo_terms": []
+    },
+    {
+      "name": "Inherited Creutzfeldt-Jakob disease",
+      "medgen_cui": "C0751254",
+      "omim_id": "123400",
+      "orphanet_id": "454700",
+      "hpo_terms": []
+    },
+    {
+      "name": "not provided",
+      "medgen_cui": "C3661900",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "CREUTZFELDT-JAKOB DISEASE",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "FATAL FAMILIAL INSOMNIA",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": null,
+      "omim_id": "123400",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not Provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "PRNP-related disorders",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "10090891",
+    "10360778",
+    "10665501",
+    "10889050",
+    "11756597",
+    "11839833",
+    "1351274",
+    "1404799",
+    "1469441",
+    "14967768",
+    "15366237",
+    "1684755",
+    "1684758",
+    "17494694",
+    "1798423",
+    "1975028",
+    "2008182",
+    "20139714",
+    "20301407",
+    "20514992",
+    "20593190",
+    "21298055",
+    "22072968",
+    "22318125",
+    "2253724",
+    "22584955",
+    "23132868",
+    "23296137",
+    "23723004",
+    "24330864",
+    "25064618",
+    "25279981",
+    "25522698",
+    "2572450",
+    "27803826",
+    "29887139",
+    "7916462",
+    "7936296",
+    "7999318",
+    "8105682",
+    "8618678",
+    "9279329",
+    "9813003"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2014-10-02"
+    },
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2014-10-02"
+    },
+    {
+      "submitter_name": "Fulgent Genetics, Fulgent Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-05-01"
+    },
+    {
+      "submitter_name": "Revvity Omics, Revvity",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2023-10-13"
+    },
+    {
+      "submitter_name": "Juno Genomics, Hangzhou Juno Genomics, Inc",
+      "classification": "Pathogenic",
+      "curator_notes": "Absent from controls (or at extremely low frequency if recessive) in Genome Aggregation Database, Exome Sequencing Project, 1000 Genomes Project, or Exome Aggregation Consortium.;The prevalence of the variant in affected individuals is significantly increased compared to the prevalence in controls.;Patient's phenotype or family history is highly specific for a disease with a single genetic etiology.;Well-established in vitro or in vivo functional studies supportive of a damaging effect on the gene or gene product.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "3billion",
+      "classification": "Pathogenic",
+      "curator_notes": "The variant is observed at an extremely low frequency in the gnomAD v4.0.0 dataset (total allele frequency: <0.001%). Predicted Consequence/Location: Missense changes are a common disease-causing mechanism. In silico tool predictions suggest damaging effect of the variant on gene or gene product [REVEL: 0.76 (>=0.6, sensitivity 0.68 and specificity 0.92); 3Cnet: 0.95 (>=0.6, sensitivity 0.72 and precision 0.9)]. The same nucleotide change resulting in the same amino acid change has been previously reported as pathogenic/likely pathogenic with strong evidence (ClinVar ID: VCV000013398 /PMID: 2572450). The variant has been observed in multiple (>3) similarly affected unrelated individuals (PMID: 11839833, 14967768, 15366237, 20514992, 22584955). A different missense change at the same codon (p.Glu200Gly) has been reported to be associated with PRNP related disorder (PMID: 24330864). Therefore, this variant is classified as Pathogenic according to the recommendation of ACMG/AMP guideline.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-08-06"
+    },
+    {
+      "submitter_name": "ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories",
+      "classification": "Pathogenic",
+      "curator_notes": "The PRNP c.598G>A; p.Glu200Lys variant (rs28933385) is one of a limited-number of missense variants in PRNP definitively associated with familial Creutzfeldt-Jakob disease (fCJD) and is the identified in over 70% of fCJD cases worldwide (Lee 1999, Colombo 2000). First described in 1989, this variant was found to underlie the relatively high incidence of fCJD in individuals of Sephardic Jewish/Iberian ancestry; although it has been observed in other populations (selected references: Goldgaber 1989, Goldfarb 1991, Meiner 1997, Lee 1999). This variant is present on a single Latino chromosome in the Genome Aggregation Database, and is often be inherited from an asymptomatic parent. However, while the penetrance of this allele is age-dependent, it reaches 100% by age 80 (Minikel 2016). The precise molecular nature of how this variant imparts pathogenicity is not fully understood; nonetheless, functional studies have demonstrated that transgenic expression of the p.Glu200Lys variant in mice leads to the development of neurological and histological features of CJD similar to human patients (Friedman-Levi 2011). Based on these observations, this variant is considered pathogenic with age-dependent penetrance. References: Goldgaber D et al. Mutations in familial Creutzfeldt-Jakob disease and Gerstmann-Str\u00c3\u00a4ussler-Scheinker's syndrome. Exp Neurol. 1989 Nov;106(2):204-6. Goldfarb LG et al. Creutzfeldt-Jacob disease associated with the PRNP codon 200Lys mutation: an analysis of 45 families. Eur J Epidemiol. 1991 Sep;7(5):477-86. Lee HS et al. Ancestral origins and worldwide distribution of the PRNP 200K mutation causing familial Creutzfeldt-Jakob disease. Am J Hum Genet. 1999 Apr;64(4):1063-70. Colombo R. Age and origin of the PRNP E200K mutation causing familial Creutzfeldt-Jacob disease in Libyan Jews. Am J Hum Genet. 2000 Aug;67(2):528-31. Meiner Z et al. Familial Creutzfeldt-Jakob disease. Codon 200 prion disease in Libyan Jews. Medicine (Baltimore). 1997 Jul;76(4):227-37. Minikel EV et al. Quantifying prion disease penetrance using large population control cohorts. Sci Transl Med. 2016 Jan 20;8(322):322ra9. Friedman-Levi Y et al. Fatal prion disease in a mouse model of genetic E200K Creutzfeldt-Jakob disease. PLoS Pathog. 2011 Nov;7(11):e1002350.",
+      "assertion_criteria": "ARUP Molecular Germline Variant Investigation Process",
+      "date_last_evaluated": "2020-06-11"
+    },
+    {
+      "submitter_name": "Mayo Clinic Laboratories, Mayo Clinic",
+      "classification": "Pathogenic",
+      "curator_notes": "PS3, PM2, PS4_moderate, PP4, PP5",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2019-05-06"
+    },
+    {
+      "submitter_name": "GeneReviews",
+      "classification": "not provided",
+      "curator_notes": "Associated with genetic Creutzfeldt-Jakob disease phenotype. One of the five most common variants that account for 85% of genetic prion disease.",
+      "assertion_criteria": "no classification provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "GeneDx",
+      "classification": "Pathogenic",
+      "curator_notes": "The most common pathogenic variant reported in association with Creutzfeldt-Jakob disease (CJD) (PMID: 1684755, 8614527, 23555862, 8618678, 22584955); Published functional studies demonstrate the variant results in PrP aggregates in brain extracts from transgeneic mice carrying this variant (PMID: 22072968); Mice that were inoculated with brain extract from affected individuals carrying this variant developed prion disease (PMID: 8614527); Not observed at significant frequency in large population cohorts (gnomAD); In silico analysis indicates that this missense variant does not alter protein structure/function; This variant is associated with the following publications: (PMID: 2572450, 20593190, 10360778, 20514992, 10079068, 25149502, 23723004, 25064618, 21094273, 22584955, 25522698, 17494694, 14761942, 23132868, 9813003, 21689662, 22318125, 23966072, 8618678, 20730466, 21552571, 21298055, 23555862, 19543376, 22912570, 20139714, 15366237, 23296137, 14967768, 11756597, 26791950, 27803826, 11839833, 8780103, 19822779, 18176009, 10090891, 19597763, 12197632, 17285519, 30369525, 30369528, 30755683, 30817871, 8614527, 31589614, 31965421, 25279981, 9864731, 32367297, 15459517, 1404799, 36939723, 36975162, 33159724, 37161596, 1684755, 22072968)",
+      "assertion_criteria": "GeneDx Variant Classification Process June 2021",
+      "date_last_evaluated": "2024-09-18"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Pathogenic",
+      "curator_notes": "This sequence change replaces glutamic acid, which is acidic and polar, with lysine, which is basic and polar, at codon 200 of the PRNP protein (p.Glu200Lys). This variant is present in population databases (rs28933385, gnomAD 0.003%). This missense change has been observed in individuals with Creutzfeldt-Jakob disease (CJD) (PMID: 2572450, 10360778, 11839833, 14967768, 15366237, 20514992, 20593190, 22584955, 23296137, 25064618, 25522698, 27803826). It has also been observed to segregate with disease in related individuals. ClinVar contains an entry for this variant (Variation ID: 13398). Advanced modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) performed at Invitae indicates that this missense variant is not expected to disrupt PRNP protein function with a negative predictive value of 80%. Experimental studies have shown that this missense change affects PRNP function (PMID: 9813003, 11756597, 17494694, 20139714, 21298055, 22072968, 22318125, 23132868, 23723004). For these reasons, this variant has been classified as Pathogenic.",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2024-06-13"
+    },
+    {
+      "submitter_name": "Blueprint Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-10-18"
+    },
+    {
+      "submitter_name": "CeGaT Center for Human Genetics Tuebingen",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "CeGaT Center For Human Genetics Tuebingen Variant Classification Criteria Version 2",
+      "date_last_evaluated": "2020-11-01"
+    }
+  ]
+}

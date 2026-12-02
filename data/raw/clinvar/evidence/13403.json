@@ -1,0 +1,138 @@
+{
+  "variant_id": "13403",
+  "allele_info": {
+    "chromosome": "20",
+    "position_start": "4686456",
+    "position_stop": "4701588",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "20p13",
+    "dbsnp_rsid": "rs74315407"
+  },
+  "conditions": [
+    {
+      "name": "Inborn genetic diseases",
+      "medgen_cui": "C0950123",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Kuru, susceptibility to",
+      "medgen_cui": "C1855588",
+      "omim_id": "245300",
+      "orphanet_id": "454745",
+      "hpo_terms": []
+    },
+    {
+      "name": "Huntington disease-like 1",
+      "medgen_cui": "C1864112",
+      "omim_id": "603218",
+      "orphanet_id": "157941",
+      "hpo_terms": []
+    },
+    {
+      "name": "Spongiform encephalopathy with neuropsychiatric features",
+      "medgen_cui": "C1847650",
+      "omim_id": "606688",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Gerstmann-Straussler-Scheinker syndrome",
+      "medgen_cui": "C0017495",
+      "omim_id": "137440",
+      "orphanet_id": "356",
+      "hpo_terms": []
+    },
+    {
+      "name": "Fatal familial insomnia",
+      "medgen_cui": "C0206042",
+      "omim_id": "600072",
+      "orphanet_id": "466",
+      "hpo_terms": []
+    },
+    {
+      "name": "Inherited Creutzfeldt-Jakob disease",
+      "medgen_cui": "C0751254",
+      "omim_id": "123400",
+      "orphanet_id": "454700",
+      "hpo_terms": []
+    },
+    {
+      "name": "CREUTZFELDT-JAKOB DISEASE",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": "C1864112",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "10079068",
+    "10526198",
+    "11756597",
+    "14761942",
+    "17494694",
+    "20301407",
+    "20932979",
+    "21839748",
+    "21909425",
+    "22947063",
+    "24583440",
+    "26268049",
+    "26578040",
+    "26740554",
+    "26791950",
+    "29704165",
+    "29887139",
+    "32998248",
+    "7902693",
+    "8880705"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "1999-10-15"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Pathogenic, low penetrance",
+      "curator_notes": "This sequence change replaces valine, which is neutral and non-polar, with isoleucine, which is neutral and non-polar, at codon 210 of the PRNP protein (p.Val210Ile). This variant is present in population databases (rs74315407, gnomAD 0.002%). This variant has been reported in many cases of sporadic and familial Creutzfeldt-Jakob disease (CJD) (PMID: 26268049, 26578040, 24583440, 10526198, 7902693). In several cases, this variant has also been identified in unaffected family members, indicating that it is an incompletely penetrant allele (PMID: 26791950, 10526198, 7902693). A large case control study confirmed this finding, and reported that individuals carrying this variant have a life-time risk of developing prion disease of approximately 10% (PMID: 26791950). ClinVar contains an entry for this variant (Variation ID: 13403). Invitae Evidence Modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) indicates that this missense variant is not expected to disrupt PRNP protein function with a negative predictive value of 80%. Experimental studies have shown that this missense change leads to functional and structural changes in the PRNP protein (PMID: 21839748, 21909425, 22947063, 10079068, 14761942). In addition, mice with a chimeric human\u2013mouse PRNP transgene that were inoculated with brain extract from affected individuals carrying this variant developed prion disease (PMID: 11756597). In summary, this variant is reported to cause disease. However, as this variant is associated with a lower penetrance than other pathogenic alleles in the PRNP gene, it has been classified as Pathogenic (low penetrance).",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2025-03-30"
+    },
+    {
+      "submitter_name": "GeneReviews",
+      "classification": "not provided",
+      "curator_notes": "Associated with genetic Creutzfeldt-Jakob disease phenotype. One of the five most common variants that account for 85% of genetic prion disease.",
+      "assertion_criteria": "no classification provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Fulgent Genetics, Fulgent Genetics",
+      "classification": "Likely pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2021-10-26"
+    },
+    {
+      "submitter_name": "Ambry Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": "The c.628G>A (p.V210I) alteration is located in exon 2 (coding exon 1) of the PRNP gene. This alteration results from a G to A substitution at nucleotide position 628, causing the valine (V) at amino acid position 210 to be replaced by an isoleucine (I). Based on data from gnomAD, the A allele has an overall frequency of 0.001% (2/251460) total alleles studied. The highest observed frequency was 0.002% (2/113744) of European (non-Finnish) alleles. This variant was reported in multiple individuals who met clinical criteria for genetic prion disease (Mastrianni, 2001; Renard, 2018; Xiao, 2020), and multiple individuals with features consistent with genetic prion disease (Pocchiari, 1993; Mouillet-Richard, 1999; Furukawa, 1996; Mastrianni, 2001; Tajima, 2014; Conte, 2015; Imbriani, 2016; Xiao, 2020). This variant was also reported in unaffected family members suggesting reduced penetrance (Pocchiari, 1993; Mouillet-Richard, 1999). This amino acid position is well conserved in available vertebrate species. Based on internal structural analysis, p.V210I is moderately destabilizing to the local structure (van der Kamp, 2010; Jodoin, 2007). In multiple assays testing PRNP function, this variant showed functionally abnormal results (Peters, 2016; Jodoin, 2007). Based on the available evidence, this alteration is classified as pathogenic.",
+      "assertion_criteria": "Ambry Variant Classification Scheme 2023",
+      "date_last_evaluated": "2024-01-29"
+    }
+  ]
+}

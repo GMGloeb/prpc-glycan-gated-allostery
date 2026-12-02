@@ -1,0 +1,72 @@
+{
+  "variant_id": "13410",
+  "allele_info": {
+    "chromosome": "20",
+    "position_start": "4686456",
+    "position_stop": "4701588",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "20p13",
+    "dbsnp_rsid": "rs74315410"
+  },
+  "conditions": [
+    {
+      "name": "Gerstmann-Straussler-Scheinker syndrome",
+      "medgen_cui": "C0017495",
+      "omim_id": "137440",
+      "orphanet_id": "356",
+      "hpo_terms": []
+    },
+    {
+      "name": "Huntington disease-like 1",
+      "medgen_cui": "C1864112",
+      "omim_id": "603218",
+      "orphanet_id": "157941",
+      "hpo_terms": []
+    },
+    {
+      "name": "GERSTMANN-STRAUSSLER DISEASE",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": null,
+      "omim_id": "137440",
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "11709001",
+    "29458424",
+    "32986314"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "OMIM",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "no assertion criteria provided",
+      "date_last_evaluated": "2001-11-01"
+    },
+    {
+      "submitter_name": "Suna and Inan Kirac Foundation Neurodegeneration Research Laboratory, Koc University",
+      "classification": "Likely pathogenic",
+      "curator_notes": "This case has this variant as heterozygous",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2023-03-21"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Pathogenic",
+      "curator_notes": "This sequence change replaces glycine, which is neutral and non-polar, with valine, which is neutral and non-polar, at codon 131 of the PRNP protein (p.Gly131Val). This variant is present in population databases (rs74315410, gnomAD 0.01%). This missense change has been observed in individuals with PRNP-related conditions (PMID: 11709001, 29458424, 32986314). It has also been observed to segregate with disease in related individuals. ClinVar contains an entry for this variant (Variation ID: 13410). Advanced modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) performed at Invitae indicates that this missense variant is not expected to disrupt PRNP protein function. Experimental studies have shown that this missense change affects PRNP function (PMID: 29458424). For these reasons, this variant has been classified as Pathogenic.",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2023-10-16"
+    }
+  ]
+}

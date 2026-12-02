@@ -1,0 +1,190 @@
+{
+  "variant_id": "39359",
+  "allele_info": {
+    "chromosome": "20",
+    "position_start": "4686456",
+    "position_stop": "4701588",
+    "reference_allele": null,
+    "alternate_allele": null,
+    "cytogenetic_band": "20p13",
+    "dbsnp_rsid": "rs74315403"
+  },
+  "conditions": [
+    {
+      "name": "Spongiform encephalopathy with neuropsychiatric features",
+      "medgen_cui": "C1847650",
+      "omim_id": "606688",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Gerstmann-Straussler-Scheinker syndrome",
+      "medgen_cui": "C0017495",
+      "omim_id": "137440",
+      "orphanet_id": "356",
+      "hpo_terms": []
+    },
+    {
+      "name": "Huntington disease-like 1",
+      "medgen_cui": "C1864112",
+      "omim_id": "603218",
+      "orphanet_id": "157941",
+      "hpo_terms": []
+    },
+    {
+      "name": "PRNP-related disorder",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "not provided",
+      "medgen_cui": "C3661900",
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Fatal familial insomnia",
+      "medgen_cui": "C0206042",
+      "omim_id": "600072",
+      "orphanet_id": "466",
+      "hpo_terms": []
+    },
+    {
+      "name": "Unknown",
+      "medgen_cui": null,
+      "omim_id": "600072",
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "severely reduced total sleep time",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "Not Provided",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    },
+    {
+      "name": "PRNP-related disorders",
+      "medgen_cui": null,
+      "omim_id": null,
+      "orphanet_id": null,
+      "hpo_terms": []
+    }
+  ],
+  "functional_consequences": [],
+  "structural_variant_details": null,
+  "citation_references": [
+    "10050890",
+    "10588836",
+    "12420099",
+    "1346517",
+    "1439789",
+    "16227536",
+    "16313190",
+    "1671440",
+    "17013786",
+    "17494694",
+    "20038778",
+    "20301407",
+    "23132868",
+    "26488179",
+    "26791950",
+    "27350609",
+    "29887139",
+    "29887141",
+    "32775516",
+    "7552317",
+    "9270595",
+    "9531435",
+    "9813003"
+  ],
+  "submissions": [
+    {
+      "submitter_name": "Institute of Human Genetics, University Hospital of Duesseldorf",
+      "classification": "Likely pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "3billion",
+      "classification": "Pathogenic",
+      "curator_notes": "The variant is not observed in the gnomAD v2.1.1 dataset. Predicted Consequence/Location: Missense changes are a common disease-causing mechanism. Functional studies provide moderate evidence of the variant having a damaging effect on the gene or gene product (PMID: 16313190, 23132868). In silico tool predictions suggest damaging effect of the variant on gene or gene product [REVEL: 0.73 (>=0.6, sensitivity 0.68 and specificity 0.92); 3Cnet: 0.98 (>=0.6, sensitivity 0.72 and precision 0.9)]. Same nucleotide change resulting in same amino acid change has been previously reported as pathogenic/likely pathogenic with strong evidence (ClinVar ID: VCV000039359 /PMID: 1671440 /3billion dataset). The variant has been observed in multiple (>3) similarly affected unrelated individuals (PMID: 16227536, 26488179, 9270595, 9531435). The variant has been reported to co-segregate with the disease in at least 7 similarly affected relatives/individuals in at least two unrelated families (PMID: 10588836, 20038778). Therefore, this variant is classified as Pathogenic according to the recommendation of ACMG/AMP guideline.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-02-25"
+    },
+    {
+      "submitter_name": "Department of Traditional Chinese Medicine, Fujian Provincial Hospital",
+      "classification": "Pathogenic",
+      "curator_notes": "We identified a 38-year-old male patient who was diagnosed with Fatal Familial Insomnia (FFI). Full-length PRNP sequencing revealed the c.532G>A (p.Asp178Asn) variant. ACMG Classification and Pathogenicity: This is a known pathogenic variant, fulfilling criteria PS4 + PM2_Supporting + PP1_Strong + PP3, and is classified as \"Pathogenic\". The coexistence of the PRNP p.D178N mutation with the methionine allele at codon 129 is the classic molecular basis for FFI (PMID: 1346517, 7552317). This case supports the hypothesis that SARS-CoV-2 may act as a trigger or accelerator for such hereditary prion diseases.",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "GeneReviews",
+      "classification": "not provided",
+      "curator_notes": "Associated with Fatal Familial Insomnia phenotype; 1 of the 5 most common variants that account for 85% of genetic prion disease when in cis with Met129Val.",
+      "assertion_criteria": "no classification provided",
+      "date_last_evaluated": null
+    },
+    {
+      "submitter_name": "Mayo Clinic Laboratories, Mayo Clinic",
+      "classification": "Pathogenic",
+      "curator_notes": "PP1_strong, PP4, PM2, PS4",
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-06-10"
+    },
+    {
+      "submitter_name": "Institute of Medical Genetics and Applied Genomics, University Hospital T\u00fcbingen",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2020-10-23"
+    },
+    {
+      "submitter_name": "Labcorp Genetics (formerly Invitae), Labcorp",
+      "classification": "Pathogenic",
+      "curator_notes": "This sequence change replaces aspartic acid, which is acidic and polar, with asparagine, which is neutral and polar, at codon 178 of the PRNP protein (p.Asp178Asn). This variant is not present in population databases (gnomAD no frequency). This missense change has been observed in individuals with genetic prion diseases (PMID: 1439789, 1671440, 9270595, 9531435, 10588836, 16227536, 17013786, 20038778, 26488179, 26791950). It has also been observed to segregate with disease in related individuals. ClinVar contains an entry for this variant (Variation ID: 39359). Invitae Evidence Modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) indicates that this missense variant is not expected to disrupt PRNP protein function with a negative predictive value of 80%. Experimental studies have shown that this missense change affects PRNP function (PMID: 9813003, 16313190, 17494694, 23132868, 27350609). For these reasons, this variant has been classified as Pathogenic.",
+      "assertion_criteria": "Invitae Variant Classification Sherloc (09022015)",
+      "date_last_evaluated": "2025-12-22"
+    },
+    {
+      "submitter_name": "GeneDx",
+      "classification": "Pathogenic",
+      "curator_notes": "Previous studies have suggested that PRNP D178N-129M haplotype is associated with Fatal Familial Insomnia (FFI), while the D178N-129V haplotype is associated with Creutzfeldt-Jakob disease (CJD) (PMID: 1439789, 10588836); Published functional studies demonstrate a damaging effect by accelerated misfolding and forming oligomers faster than wild-type protein (PMID: 25959220); In silico analysis suggests that this missense variant does not alter protein structure/function; Not observed at significant frequency in large population cohorts (gnomAD); This variant is associated with the following publications: (PMID: 26617725, 10588836, 1439789, 32775516, 39843441, 19996123, 1671440, 16313190, 19571725, 20872767, 25281825, 18062918, 10079068, 24118545, 23723004, 25473397, 20096809, 17494694, 14761942, 23132868, 9813003, 21689662, 23430483, 20038778, 21552571, 19543376, 22912570, 23276223, 19565837, 20104755, 15623717, 27056979, 26791950, 26074146, 17013786, 9855529, 9270595, 9531435, 19228673, 29718878, 16227536, 10050890, 24340298, 32946318, 8105681, 30012679, 10787305, 15459517, 33726816, 28549449, 29569252, 25959220)",
+      "assertion_criteria": "GeneDx Variant Classification Process June 2021",
+      "date_last_evaluated": "2026-07-10"
+    },
+    {
+      "submitter_name": "Blueprint Genetics",
+      "classification": "Pathogenic",
+      "curator_notes": null,
+      "assertion_criteria": "ACMG Guidelines, 2015",
+      "date_last_evaluated": "2024-11-21"
+    },
+    {
+      "submitter_name": "CeGaT Center for Human Genetics Tuebingen",
+      "classification": "Pathogenic",
+      "curator_notes": "PRNP: PS3:Very Strong, PS4, PM2",
+      "assertion_criteria": "CeGaT Center For Human Genetics Tuebingen Variant Classification Criteria Version 2",
+      "date_last_evaluated": "2023-03-01"
+    }
+  ]
+}
